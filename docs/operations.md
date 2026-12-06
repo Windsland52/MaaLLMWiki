@@ -145,7 +145,8 @@ inventories alone, and the machine-layer extractor reads the pinned blobs from t
 ### Classification branches
 
 After checking out the catalog branch and the four upstream clones, each run re-indexes every stable
-MaaFramework 5.x tag (`CATALOG_MAJOR`, currently `5`) plus every stable Go, Rust and C# binding tag,
+MaaFramework tag of every already-registered major line plus `CATALOG_MAJOR` (currently `6`, so 5.x
+and 6.x) and every stable Go, Rust and C# binding tag,
 regenerates schemas, runs the machine-catalog gate, and then classifies the catalog state:
 
 1. **Working tree changed** (`git status --porcelain` non-empty): `changed=true`, `publish=true`.
@@ -293,7 +294,7 @@ Most publish failures are deliberate guards asking for a decision rather than br
 
 | Guard / failing step | Meaning | Action |
 | --- | --- | --- |
-| `Sync Maa source indexes` | Upstream has a higher MaaFramework major than `CATALOG_MAJOR`, or the upstream tag list shrank. | Raise `CATALOG_MAJOR` in the workflow after review; confirm removed tags really disappeared, and only then use the explicit `--prune` flag by hand. The workflow never passes `--prune`. |
+| `Sync Maa source indexes` | Upstream has a higher MaaFramework major than `CATALOG_MAJOR`, or an already-registered release/tag disappeared from the clone. | Raise `CATALOG_MAJOR` in the workflow after review (this adds the new major and keeps the old ones); if a registered tag really disappeared upstream, confirm it and only then use the explicit `--prune` flag by hand. The workflow never passes `--prune`. |
 | `Check machine change catalog is current` | The committed `machine-changes.yaml` or `upstream-commits.yaml` does not match a fresh extraction from the upstream clone. | Re-run `maa-wiki-sync-maafw-history` and commit the regenerated files; never hand-edit them. |
 | `Guard hand-authored catalogs` | Synchronization wrote `sources/maa-framework/source-map.yaml`, the only hand-authored catalog. | Treat as a defect in sync/extraction; the source map is committed explicitly by maintainers or agents. |
 | `Validate generated source indexes` | One of the required checks failed. | The step log names the failing check; fix code or data and re-run. |
@@ -336,7 +337,7 @@ Put the upstream clones under `tmp/` exactly as the publish workflow does:
 
 ```powershell
 uv sync --locked
-uv run maa-wiki-sync-maafw-history --repository tmp/MaaFramework --major 5
+uv run maa-wiki-sync-maafw-history --repository tmp/MaaFramework --major 6
 uv run maa-wiki-sync-bindings-history `
   --repository maa-framework-go=tmp/maa-framework-go `
   --repository maa-framework-rs=tmp/maa-framework-rs `
@@ -351,7 +352,8 @@ uv run maa-wiki-release-notes --root . --version <tag> [--previous <previous tag
 `vX.Y.Z` and `<40-char SHA>` are placeholders.
 
 - `maa-wiki-sync-maafw-history` is the only MaaFramework sync. It re-indexes every stable release of
-  the given major, rewrites the release and prerelease registry (`releases.yaml`) and the pinned
+  every already-registered major line plus the `--major` line (so bumping the major adds a line while
+  the previous lines stay indexed), rewrites the release and prerelease registry (`releases.yaml`) and the pinned
   revision in `sources/repositories.yaml`, writes every per-release inventory, `inventory.yaml`
   (the latest release), `machine-changes.yaml` and `upstream-commits.yaml`, and renders every page
   under `generated/maa-framework/`. It reads `source-map.yaml` to render `topics.md` and never

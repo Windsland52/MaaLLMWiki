@@ -73,9 +73,11 @@ def generate_schemas_main() -> int:
 
 @_error_boundary
 def sync_maafw_history_main() -> int:
-    parser = _root_parser("Index all stable releases for a MaaFramework major version")
+    parser = _root_parser(
+        "Index stable releases for a MaaFramework major line; registered majors stay indexed"
+    )
     parser.add_argument("--repository", type=Path, required=True)
-    parser.add_argument("--major", type=int, default=5)
+    parser.add_argument("--major", type=int, default=6)
     parser.add_argument(
         "--prune",
         action="store_true",

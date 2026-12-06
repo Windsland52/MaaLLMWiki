@@ -894,16 +894,26 @@ def sync_maafw_history(
             f"Upstream has MaaFramework {newer_releases[-1].version} but --major {major} was "
             "requested; update the workflow's CATALOG_MAJOR"
         )
+
+    # ``major`` is the newest major line the workflow is allowed to introduce. Every major that is
+    # already registered stays indexed, so bumping CATALOG_MAJOR adds the new line instead of
+    # replacing the old one: a 6.x release does not drop the 5.x versions from the catalog.
+    release_catalog = load_release_catalog(root)
+    tracked_majors = {int(release.version.split(".", 1)[0]) for release in release_catalog.releases}
+    tracked_majors.add(major)
     releases = [
         release
         for release in all_releases
-        if (version := parse_stable_tag(release.tag)) is not None and version[0] == major
+        if (version := parse_stable_tag(release.tag)) is not None and version[0] in tracked_majors
     ]
     if not releases:
         raise ValueError(f"MaaFramework repository contains no stable release for major {major}")
-    prereleases = discover_prereleases(repository, major=major)
+    prereleases = [
+        prerelease
+        for prerelease in discover_prereleases(repository)
+        if int(prerelease.version.split(".", 1)[0]) in tracked_majors
+    ]
 
-    release_catalog = load_release_catalog(root)
     source_map = load_source_map(root)
     guard_registry_shrink(
         {release.version for release in release_catalog.releases},

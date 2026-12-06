@@ -364,6 +364,36 @@ def test_sync_maafw_history_rejects_newer_upstream_major(tmp_path: Path) -> None
     assert "CATALOG_MAJOR" in str(error.value)
 
 
+def test_sync_maafw_history_adds_new_major_without_dropping_registered(
+    tmp_path: Path,
+) -> None:
+    repository = _init_repository(tmp_path / "upstream")
+    first = _commit_files(repository, {"docs/test.md": "# Test\n\nSome documentation.\n"})
+    _git(repository, "tag", "v1.0.0")
+    _commit_files(repository, {"docs/test.md": "# Test\n\nSome documentation.\n\nBeta.\n"})
+    _git(repository, "tag", "v2.0.0-beta.1")
+    _commit_files(repository, {"docs/test.md": "# Test\n\nSome documentation.\n\nRelease.\n"})
+    _git(repository, "tag", "v2.0.0")
+    root = _write_maafw_root(
+        tmp_path,
+        [ReleaseRecord(version="1.0.0", tag="v1.0.0", commit=first, released_at=FIXED_DATE)],
+        revision=first,
+    )
+
+    # Bumping --major to 2 adds the 2.x line while the already-registered 1.x line stays indexed.
+    releases, prereleases = sync_maafw_history(root=root, repository=repository, major=2)
+
+    assert [release.version for release in releases] == ["1.0.0", "2.0.0"]
+    assert [prerelease.version for prerelease in prereleases] == ["2.0.0-beta.1"]
+    catalog = ReleaseCatalog.model_validate(
+        yaml.safe_load((root / "sources" / "maa-framework" / "releases.yaml").read_text("utf-8"))
+    )
+    assert [release.version for release in catalog.releases] == ["1.0.0", "2.0.0"]
+    for version in ("1.0.0", "2.0.0"):
+        assert (root / "sources" / "maa-framework" / "inventories" / f"{version}.yaml").is_file()
+        assert (root / "generated" / "maa-framework" / version / "index.md").is_file()
+
+
 def test_sync_maafw_history_rejects_dropping_registered_prereleases(tmp_path: Path) -> None:
     repository = _init_repository(tmp_path / "upstream")
     first = _commit(repository)

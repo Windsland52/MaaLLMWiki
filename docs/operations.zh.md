@@ -120,8 +120,7 @@ artifact 记录其 git blob id（`blob`，40 位 SHA），因此同一文件跨 
 
 ### 状态分类分支
 
-检出目录分支与四个上游克隆后，每次运行都会重新索引 MaaFramework 5.x 的全部稳定 tag（`CATALOG_MAJOR`，当前
-为 `5`）以及 Go、Rust 与 C# 绑定的全部稳定 tag，重新生成 schema，运行机器目录门禁，然后分类目录状态：
+检出目录分支与四个上游克隆后，每次运行都会重新索引所有已登记主版本线以及 `CATALOG_MAJOR`（当前为 `6`，即 5.x 与 6.x）的 MaaFramework 全部稳定 tag，以及 Go、Rust 与 C# 绑定的全部稳定 tag，重新生成 schema，运行机器目录门禁，然后分类目录状态：
 
 1. **工作树有变化**（`git status --porcelain` 非空）：`changed=true`、`publish=true`。该分支下
    `force=true` 是错误。
@@ -245,7 +244,7 @@ attestation。
 
 | 护栏 / 失败步骤 | 含义 | 处置 |
 | --- | --- | --- |
-| `Sync Maa source indexes` | 上游出现高于 `CATALOG_MAJOR` 的 MaaFramework 主版本，或上游 tag 列表缩水。 | review 后在 workflow 中提升 `CATALOG_MAJOR`；确认被删除的 tag 确实消失，然后才手动使用显式 `--prune`。workflow 绝不传 `--prune`。 |
+| `Sync Maa source indexes` | 上游出现高于 `CATALOG_MAJOR` 的 MaaFramework 主版本，或某个已登记的版本/tag 在克隆里消失。 | review 后在 workflow 中提升 `CATALOG_MAJOR`（这会新增主版本并保留旧主版本）；若确实是上游删了已登记的 tag，确认后才手动使用显式 `--prune`。workflow 绝不传 `--prune`。 |
 | `Check machine change catalog is current` | 已提交的 `machine-changes.yaml` 或 `upstream-commits.yaml` 与从上游克隆重新抽取的结果不一致。 | 重新运行 `maa-wiki-sync-maafw-history` 并提交重新生成的文件；不要手改。 |
 | `Guard hand-authored catalogs` | 同步写入了 `sources/maa-framework/source-map.yaml`，即唯一的手写目录。 | 视为同步/抽取缺陷；source map 由维护者或 agent 显式提交。 |
 | `Validate generated source indexes` | 某项必需检查失败。 | 步骤日志会点名失败的检查；修代码或数据后重跑。 |
@@ -285,7 +284,7 @@ Python 通过 `requires-python` 固定为 3.13。
 
 ```powershell
 uv sync --locked
-uv run maa-wiki-sync-maafw-history --repository tmp/MaaFramework --major 5
+uv run maa-wiki-sync-maafw-history --repository tmp/MaaFramework --major 6
 uv run maa-wiki-sync-bindings-history `
   --repository maa-framework-go=tmp/maa-framework-go `
   --repository maa-framework-rs=tmp/maa-framework-rs `

@@ -268,8 +268,9 @@ Guaranteed for bundles published by the current workflow:
 
 Not guaranteed (measured coverage in §8):
 
-- Completeness or correctness of upstream coverage. The catalog tracks MaaFramework 5.x plus the
-  independently pinned Go, Rust and C# bindings; it does not infer or verify upstream behavior changes.
+- Completeness or correctness of upstream coverage. The catalog tracks every MaaFramework major line
+  up to `CATALOG_MAJOR` (currently 5.x and 6.x) plus the independently pinned Go, Rust and C#
+  bindings; it does not infer or verify upstream behavior changes.
 - That every upstream behaviour change is visible as a declared API element. The machine layer
   compares declarations, so a change of runtime behaviour behind an unchanged declaration appears
   only as an upstream commit (§7.1) and in the file's `Changed since` entry; see §8.1.
@@ -406,7 +407,7 @@ data files. If a number disagrees with the files, the files win.
   whose subject ends with `[skip changelog]` (automated formatting and submodule updates) are left
   out, as the upstream changelog leaves them out.
 - The synthetic `vX.Y.Z` snapshot versions of this repository are not upstream MaaFramework
-  releases; only the 5.x numbers are.
+  releases; only the numbers that match an indexed MaaFramework stable tag (5.x, 6.x) are.
 
 ### 8.2 Source-map coverage is partial and version-pinned
 
@@ -441,9 +442,11 @@ its framework version in
 
 ### 8.4 Version scope and upstream change detection
 
-- The publish workflow indexes **MaaFramework 5.x only** (`CATALOG_MAJOR`); a higher upstream major
-  makes the sync fail loudly instead of silently freezing the catalog. The catalog stays on 5.x
-  until a maintainer deliberately bumps `CATALOG_MAJOR`.
+- The publish workflow indexes **every MaaFramework major line up to `CATALOG_MAJOR`** (currently
+  5.x and 6.x); a higher upstream major makes the sync fail loudly instead of silently freezing the
+  catalog. Bumping `CATALOG_MAJOR` **adds** the new major while the already-registered majors stay
+  indexed — it never drops history. A new major only enters the catalog when a maintainer bumps
+  `CATALOG_MAJOR` deliberately.
 - Upstream tag mutation is not detected: the sync re-reads tags and rewrites the release catalogs,
   so a moved or deleted upstream tag changes the next snapshot silently unless a source-map variant
   still references it. Take release identity from the pinned 40-character commit SHA, never from the

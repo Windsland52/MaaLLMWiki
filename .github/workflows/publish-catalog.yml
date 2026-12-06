@@ -23,9 +23,10 @@ concurrency:
 env:
   CATALOG_BRANCH: ${{ github.event.repository.default_branch }}
   CATALOG_TOKEN: ${{ secrets.CATALOG_PUSH_TOKEN || github.token }}
-  # MaaFramework major line that the catalog tracks. A higher upstream major now makes the sync
-  # fail loudly instead of silently freezing the catalog; bump this deliberately when 6.x ships.
-  CATALOG_MAJOR: "5"
+  # Newest MaaFramework major line the catalog may introduce. A higher upstream major makes the
+  # sync fail loudly instead of silently freezing the catalog. Bumping this adds the new line
+  # while every already-registered major (currently 5.x) stays indexed; it never drops history.
+  CATALOG_MAJOR: "6"
   HAND_AUTHORED_PATHS: sources/maa-framework/source-map.yaml
 
 jobs:
