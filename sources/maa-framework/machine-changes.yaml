@@ -23334,3 +23334,3020 @@ changes:
   quote: '{"type": "string"}'
   paths:
   - tools/interface_config.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: struct-field
+  symbol: BindTargetParam.bind_timeout
+  quote: int32_t bind_timeout = 20000;
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: struct-field
+  symbol: BindTargetParam.win32
+  quote: struct Win32 win32;
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: struct-field
+  symbol: BindTargetParam::Win32.class_regex
+  quote: std::string class_regex;
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: struct-field
+  symbol: BindTargetParam::Win32.method
+  quote: std::string method = "Window";
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: struct-field
+  symbol: BindTargetParam::Win32.window_regex
+  quote: std::string window_regex;
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: type-definition
+  symbol: BindTargetParam
+  quote: struct BindTargetParam
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: type-definition
+  symbol: BindTargetParam::Win32
+  quote: struct Win32
+  paths:
+  - include/MaaControlUnit/BindTargetParam.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: BindableUnit::bind_target
+  quote: virtual bool bind_target(const BindTargetParam& target, const std::atomic_bool&
+    stop) = 0;
+  paths:
+  - include/MaaControlUnit/ControlUnitAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaControlUnitGetVersion
+  quote: extern "C" MAA_CONTROL_UNIT_TYPES_API const char* MaaControlUnitGetVersion();
+  paths:
+  - include/MaaControlUnit/ControlUnitAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: type-definition
+  symbol: BindableUnit
+  quote: class MAA_CONTROL_UNIT_TYPES_API BindableUnit
+  paths:
+  - include/MaaControlUnit/ControlUnitAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: unclassified
+  symbol: include/MaaControlUnit/IOSControlUnitAPI.h
+  quote: include/MaaControlUnit/IOSControlUnitAPI.h changed without changing any declared
+    element
+  paths:
+  - include/MaaControlUnit/IOSControlUnitAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: IOSDeviceAPI::discover
+  quote: virtual MaaBool discover( MaaIOSConnectionMethod connection_method, const
+    char* options_json, MaaToolkitIOSDeviceCancelCallback cancel_callback, void* userdata,
+    MaaStringBuffer* result) = 0;
+  paths:
+  - include/MaaControlUnit/IOSDeviceAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaIOSControlUnitGetDeviceAPI
+  quote: extern "C" MAA_CONTROL_UNIT_API MAA_CTRL_UNIT_NS::IOSDeviceAPI* MaaIOSControlUnitGetDeviceAPI();
+  paths:
+  - include/MaaControlUnit/IOSDeviceAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: type-definition
+  symbol: IOSDeviceAPI
+  quote: class MAA_CONTROL_UNIT_TYPES_API IOSDeviceAPI
+  paths:
+  - include/MaaControlUnit/IOSDeviceAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: unclassified
+  symbol: include/MaaControlUnit/MaaControlUnitAPI.h
+  quote: include/MaaControlUnit/MaaControlUnitAPI.h changed without changing any declared
+    element
+  paths:
+  - include/MaaControlUnit/MaaControlUnitAPI.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaGlobalFlushPlugins
+  quote: MAA_FRAMEWORK_API MaaBool MaaGlobalFlushPlugins(void);
+  paths:
+  - include/MaaFramework/Global/MaaGlobal.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaGlobalGetPluginList
+  quote: MAA_FRAMEWORK_API MaaBool MaaGlobalGetPluginList(MaaStringListBuffer* buffer);
+  paths:
+  - include/MaaFramework/Global/MaaGlobal.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaGlobalShutdownPlugins
+  quote: MAA_FRAMEWORK_API MaaBool MaaGlobalShutdownPlugins(void);
+  paths:
+  - include/MaaFramework/Global/MaaGlobal.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaCustomControllerCreateFromLibrary
+  quote: MAA_FRAMEWORK_API MaaController* MaaCustomControllerCreateFromLibrary(const
+    char* library_path, const char* config_json);
+  paths:
+  - include/MaaFramework/Instance/MaaController.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaCustomControllerCreateV2
+  quote: MAA_FRAMEWORK_API MaaController* MaaCustomControllerCreateV2( const MaaCustomControllerCallbacks*
+    controller, void* controller_arg, uint32_t abi_version, MaaSize struct_size);
+  paths:
+  - include/MaaFramework/Instance/MaaController.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: unclassified
+  symbol: include/MaaFramework/Instance/MaaCustomController.h
+  quote: include/MaaFramework/Instance/MaaCustomController.h changed without changing
+    any declared element
+  paths:
+  - include/MaaFramework/Instance/MaaCustomController.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaResourceGetLoadDetail
+  quote: MAA_FRAMEWORK_API MaaBool MaaResourceGetLoadDetail(const MaaResource* res,
+    MaaResId res_id, MaaStringBuffer* buffer);
+  paths:
+  - include/MaaFramework/Instance/MaaResource.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: public-function
+  symbol: MaaTaskerGetRecognitionImageStatus
+  quote: MAA_FRAMEWORK_API MaaBool MaaTaskerGetRecognitionImageStatus(const MaaTasker*
+    tasker, MaaRecoId reco_id, MaaStringBuffer* buffer);
+  paths:
+  - include/MaaFramework/Instance/MaaTasker.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: constant
+  symbol: MaaLinuxScreencapMethod_Weston
+  quote: '#define MaaLinuxScreencapMethod_Weston (1ULL << 3)'
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaGlobalOption_CaptureConfig
+  quote: MaaGlobalOption_CaptureConfig = 13
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaGlobalOption_RecoImageCacheBytes
+  quote: MaaGlobalOption_RecoImageCacheBytes = 12
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaGlobalOption_RecoImageDraws
+  quote: MaaGlobalOption_RecoImageDraws = 11
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaGlobalOption_RecoImageRaw
+  quote: MaaGlobalOption_RecoImageRaw = 10
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaResOption_WeChatOCR
+  quote: MaaResOption_WeChatOCR = 3
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: enum-value
+  symbol: MaaStatus_Cancelled
+  quote: MaaStatus_Cancelled = 6000
+  paths:
+  - include/MaaFramework/MaaDef.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Context_Task_Cancelled
+  quote: '#define MaaMsg_Context_Task_Cancelled ("Context.Task.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Context_Task_Failed
+  quote: '#define MaaMsg_Context_Task_Failed ("Context.Task.Failed")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Context_Task_Starting
+  quote: '#define MaaMsg_Context_Task_Starting ("Context.Task.Starting")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Context_Task_Succeeded
+  quote: '#define MaaMsg_Context_Task_Succeeded ("Context.Task.Succeeded")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Controller_Created
+  quote: '#define MaaMsg_Controller_Created ("Controller.Created")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Controller_Destroying
+  quote: '#define MaaMsg_Controller_Destroying ("Controller.Destroying")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_ActionNode_Cancelled
+  quote: '#define MaaMsg_Node_ActionNode_Cancelled ("Node.ActionNode.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_Action_Cancelled
+  quote: '#define MaaMsg_Node_Action_Cancelled ("Node.Action.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_NextList_Cancelled
+  quote: '#define MaaMsg_Node_NextList_Cancelled ("Node.NextList.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_PipelineNode_Cancelled
+  quote: '#define MaaMsg_Node_PipelineNode_Cancelled ("Node.PipelineNode.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_RecognitionNode_Cancelled
+  quote: '#define MaaMsg_Node_RecognitionNode_Cancelled ("Node.RecognitionNode.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_Recognition_Cancelled
+  quote: '#define MaaMsg_Node_Recognition_Cancelled ("Node.Recognition.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_Transition
+  quote: '#define MaaMsg_Node_Transition ("Node.Transition")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Node_WaitFreezes_Cancelled
+  quote: '#define MaaMsg_Node_WaitFreezes_Cancelled ("Node.WaitFreezes.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Resource_Created
+  quote: '#define MaaMsg_Resource_Created ("Resource.Created")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Resource_Destroying
+  quote: '#define MaaMsg_Resource_Destroying ("Resource.Destroying")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Tasker_Created
+  quote: '#define MaaMsg_Tasker_Created ("Tasker.Created")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Tasker_Destroying
+  quote: '#define MaaMsg_Tasker_Destroying ("Tasker.Destroying")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: callback-message
+  symbol: MaaMsg_Tasker_Task_Cancelled
+  quote: '#define MaaMsg_Tasker_Task_Cancelled ("Tasker.Task.Cancelled")'
+  paths:
+  - include/MaaFramework/MaaMsg.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.LinuxScreencapMethod
+  quote: 'const LinuxScreencapMethod: Record< | ''Wlr'' | ''ExtImage'' | ''PipeWire''
+    | ''Weston'', ScreencapOrInputMethods >'
+  previous_quote: 'const LinuxScreencapMethod: Record< | ''Wlr'' | ''ExtImage'' |
+    ''PipeWire'', ScreencapOrInputMethods >'
+  paths:
+  - source/binding/NodeJS/src/apis/constant.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Status
+  quote: 'const Status: Record<''Invalid'' | ''Pending'' | ''Running'' | ''Succeeded''
+    | ''Failed'' | ''Cancelled'', Status> | type Status = number & { __brand: ''Status''
+    }'
+  previous_quote: 'const Status: Record<''Invalid'' | ''Pending'' | ''Running'' |
+    ''Succeeded'' | ''Failed'', Status> | type Status = number & { __brand: ''Status''
+    }'
+  paths:
+  - source/binding/NodeJS/src/apis/constant.d.ts
+  - source/binding/NodeJS/src/apis/types.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: unclassified
+  symbol: source/binding/NodeJS/src/apis/context.d.ts
+  quote: source/binding/NodeJS/src/apis/context.d.ts changed without changing any
+    declared element
+  paths:
+  - source/binding/NodeJS/src/apis/context.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionParam
+  quote: type ActionParam = | {} | ClickParam | LongPressParam | SwipeParam | MultiSwipeParam
+    | TouchParam | ClickKeyParam | LongPressKeyParam | InputTextParam | BindTargetParam
+    | AppParam | ScrollParam | RelativeMoveParam | ShellParam
+  previous_quote: type ActionParam = | {} | ClickParam | LongPressParam | SwipeParam
+    | MultiSwipeParam | TouchParam | ClickKeyParam | LongPressKeyParam | InputTextParam
+    | AppParam | ScrollParam | RelativeMoveParam | ShellParam
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.BindTargetParam
+  quote: 'type BindTargetParam = { win32: { method: ''Window'' | ''Desktop''; class_regex:
+    string; window_regex: string } bind_timeout: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.BindTargetParam.bind_timeout
+  quote: 'bind_timeout: number'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.BindTargetParam.win32
+  quote: 'win32: { method: ''Window'' | ''Desktop''; class_regex: string; window_regex:
+    string }'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ControllerNotify
+  quote: '…m: null } | { action: ''inactive'' param: null } | { action: ''bind_target''
+    param: BindTargetParam } | { action: ''start_app'' | ''stop_app'' param: AppParam
+    } | { action: ''scroll'' param: ScrollParam } | { action: ''shell'' param: ShellParam
+    } )'
+  previous_quote: '…m: null } | { action: ''inactive'' param: null } | { action: ''start_app''
+    | ''stop_app'' param: AppParam } | { action: ''scroll'' param: ScrollParam } |
+    { action: ''shell'' param: ShellParam } )'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.CustomController.constructor
+  quote: 'constructor(actor: CustomControllerActor) | constructor(library_path: string,
+    config?: string)'
+  previous_quote: 'constructor(actor: CustomControllerActor)'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Win32Controller.constructor
+  quote: 'constructor( hwnd: DesktopHandle | null, screencap_method: ScreencapOrInputMethods,
+    mouse_method: ScreencapOrInputMethods, keyboard_method: ScreencapOrInputMethods,
+    )'
+  previous_quote: 'constructor( hwnd: DesktopHandle, screencap_method: ScreencapOrInputMethods,
+    mouse_method: ScreencapOrInputMethods, keyboard_method: ScreencapOrInputMethods,
+    )'
+  paths:
+  - source/binding/NodeJS/src/apis/controller.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.capture_config
+  quote: 'set capture_config(value: boolean)'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.flush_plugins
+  quote: 'flush_plugins(): boolean'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.get_plugin_list
+  quote: 'get_plugin_list(): string[] | null'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.reco_image_cache_bytes
+  quote: 'set reco_image_cache_bytes(value: string)'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Global.reco_image_cache_limit
+  quote: 'set reco_image_cache_limit(value: string)'
+  previous_quote: 'set reco_image_cache_limit(value: number)'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.reco_image_draws
+  quote: 'set reco_image_draws(value: boolean)'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.reco_image_raw
+  quote: 'set reco_image_raw(value: boolean)'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Global.shutdown_plugins
+  quote: 'shutdown_plugins(): boolean'
+  paths:
+  - source/binding/NodeJS/src/apis/global.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Action
+  quote: 'type Action<Mode> = | RemoveIfDump< { action?: { type?: never param?: never
+    } }, Mode > | MixAct<''DoNothing'', ActionDoNothing, Mode> | MixAct<''Click'',
+    ActionClick<Mode>, Mode> | MixAct<''LongPress'', ActionLongPress<Mode>, Mode>
+    | MixAct<''Swipe'', ActionSwipe<Mode>, Mode> | MixAct<''MultiSwipe'', ActionM'
+  previous_quote: 'type Action<Mode> = | RemoveIfDump< { action?: { type?: never param?:
+    never } }, Mode > | MixAct<''DoNothing'', ActionDoNothing, Mode> | MixAct<''Click'',
+    ActionClick, Mode> | MixAct<''LongPress'', ActionLongPress, Mode> | MixAct<''Swipe'',
+    ActionSwipe, Mode> | MixAct<''MultiSwipe'', ActionMultiSwipe<Mode>, M'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ActionBindTarget
+  quote: 'type ActionBindTarget<Mode> = Mode extends ModeDump ? BindTargetParam :
+    { win32?: Partial<BindTargetParam[''win32'']>; bind_timeout?: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionClick
+  quote: 'type ActionClick<Mode = ModeFragment> = { target?: ActionTarget<Mode> target_offset?:
+    Rect target_method?: PointMethod contact?: number pressure?: number }'
+  previous_quote: 'type ActionClick = { target?: true | NodeName | Rect target_offset?:
+    Rect contact?: number pressure?: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionClick.contact
+  quote: 'contact?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionClick.pressure
+  quote: 'pressure?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionClick.target
+  quote: 'target?: true | NodeName | Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionClick.target_offset
+  quote: 'target_offset?: Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionLongPress
+  quote: 'type ActionLongPress<Mode = ModeFragment> = { target?: ActionTarget<Mode>
+    target_offset?: Rect target_method?: PointMethod duration?: number contact?: number
+    pressure?: number }'
+  previous_quote: 'type ActionLongPress = { target?: true | NodeName | Rect target_offset?:
+    Rect duration?: number contact?: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionLongPress.contact
+  quote: 'contact?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionLongPress.duration
+  quote: 'duration?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionLongPress.target
+  quote: 'target?: true | NodeName | Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionLongPress.target_offset
+  quote: 'target_offset?: Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionMultiSwipe
+  quote: 'type ActionMultiSwipe<Mode> = RequiredIfStrict< { swipes?: (ActionSwipe<Mode>
+    & { starting?: number })[] }, ''swipes'', Mode >'
+  previous_quote: 'type ActionMultiSwipe<Mode> = RequiredIfStrict< { swipes?: { starting?:
+    number begin?: true | NodeName | Rect begin_offset?: Rect end?: true | NodeName
+    | Rect | (true | NodeName | Rect)[] end_offset?: Rect | Rect[] duration?: number
+    | number[] end_hold?: number | number[] only_hover?: boolean contac'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionScroll
+  quote: 'type ActionScroll<Mode = ModeFragment> = { target?: ActionTarget<Mode> target_offset?:
+    Rect target_method?: PointMethod dx?: number dy?: number }'
+  previous_quote: 'type ActionScroll = { target?: true | NodeName | Rect target_offset?:
+    Rect dx?: number dy?: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionScroll.dx
+  quote: 'dx?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionScroll.dy
+  quote: 'dy?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionScroll.target
+  quote: 'target?: true | NodeName | Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionScroll.target_offset
+  quote: 'target_offset?: Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionSwipe
+  quote: 'type ActionSwipe<Mode = ModeFragment> = { begin?: ActionTarget<Mode> begin_offset?:
+    Rect begin_method?: PointMethod end?: MaybeArray<ActionTarget<Mode>, Mode> end_offset?:
+    Rect | Rect[] end_method?: PointMethod duration?: number | number[] end_hold?:
+    number | number[] only_hover?: boolean contact?: '
+  previous_quote: 'type ActionSwipe = { begin?: true | NodeName | Rect begin_offset?:
+    Rect end?: true | NodeName | Rect | (true | NodeName | Rect)[] end_offset?: Rect
+    | Rect[] duration?: number | number[] end_hold?: number | number[] only_hover?:
+    boolean contact?: number }'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.begin
+  quote: 'begin?: true | NodeName | Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.begin_offset
+  quote: 'begin_offset?: Rect'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.contact
+  quote: 'contact?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.duration
+  quote: 'duration?: number | number[]'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.end
+  quote: 'end?: true | NodeName | Rect | (true | NodeName | Rect)[]'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.end_hold
+  quote: 'end_hold?: number | number[]'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.end_offset
+  quote: 'end_offset?: Rect | Rect[]'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.ActionSwipe.only_hover
+  quote: 'only_hover?: boolean'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ActionTarget
+  quote: type ActionTarget<Mode> = true | NodeName | Rect | RemoveIfDump<Point, Mode>
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionTouch
+  quote: 'type ActionTouch<Mode> = RequiredIfStrict< { contact?: number target?: ActionTarget<Mode>
+    target_offset?: Rect target_method?: PointMethod pressure?: number auto_up?: boolean
+    }, never, Mode >'
+  previous_quote: 'type ActionTouch<Mode> = RequiredIfStrict< { contact?: number target?:
+    true | NodeName | Rect target_offset?: Rect pressure?: number auto_up?: boolean
+    }, never, Mode >'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.ActionType
+  quote: type ActionType = | 'DoNothing' | 'Click' | 'LongPress' | 'Swipe' | 'MultiSwipe'
+    | 'TouchDown' | 'TouchMove' | 'TouchUp' | 'Key' | 'ClickKey' | 'LongPressKey'
+    | 'KeyDown' | 'KeyUp' | 'InputText' | 'BindTarget' | 'StartApp' | 'StopApp' |
+    'Scroll' | 'StopTask' | 'Command' | 'Shell' | 'Screencap' | 'Cu
+  previous_quote: type ActionType = | 'DoNothing' | 'Click' | 'LongPress' | 'Swipe'
+    | 'MultiSwipe' | 'TouchDown' | 'TouchMove' | 'TouchUp' | 'Key' | 'ClickKey' |
+    'LongPressKey' | 'KeyDown' | 'KeyUp' | 'InputText' | 'StartApp' | 'StopApp' |
+    'Scroll' | 'StopTask' | 'Command' | 'Shell' | 'Screencap' | 'Custom'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.PointMethod
+  quote: type PointMethod = 'Gaussian' | 'Uniform' | 'UniformInset' | 'Center'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RecognitionOCR.condition
+  quote: 'condition?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RecognitionOCR.engine
+  quote: 'engine?: ''Default'' | ''WeChatOCR'''
+  paths:
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Plugin.add_controller_sink
+  quote: 'add_controller_sink( cb: (ctrl: Controller, msg: ControllerNotify | PluginLifecycleNotify)
+    => MaybePromise<void>, ): void'
+  previous_quote: 'add_controller_sink( cb: (ctrl: Controller, msg: ControllerNotify)
+    => MaybePromise<void>, ): void'
+  paths:
+  - source/binding/NodeJS/src/apis/plugin.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Plugin.add_resource_sink
+  quote: 'add_resource_sink(cb: (res: Resource, msg: ResourceNotify | PluginLifecycleNotify)
+    => MaybePromise<void>): void'
+  previous_quote: 'add_resource_sink(cb: (res: Resource, msg: ResourceNotify) => MaybePromise<void>):
+    void'
+  paths:
+  - source/binding/NodeJS/src/apis/plugin.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.Plugin.add_tasker_sink
+  quote: 'add_tasker_sink(cb: (tsk: Tasker, msg: TaskerNotify | PluginLifecycleNotify)
+    => MaybePromise<void>): void'
+  previous_quote: 'add_tasker_sink(cb: (tsk: Tasker, msg: TaskerNotify) => MaybePromise<void>):
+    void'
+  paths:
+  - source/binding/NodeJS/src/apis/plugin.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.PluginLifecycleNotify
+  quote: 'type PluginLifecycleNotify = { msg: ''Created'' | ''Destroying'' }'
+  paths:
+  - source/binding/NodeJS/src/apis/plugin.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.PluginLifecycleNotify.msg
+  quote: 'msg: ''Created'' | ''Destroying'''
+  paths:
+  - source/binding/NodeJS/src/apis/plugin.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Resource.configure_wechat_ocr
+  quote: 'configure_wechat_ocr(config?: WeChatOCRConfig | string): boolean'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Resource.get_load_detail
+  quote: 'get_load_detail(id: ResId): ResourceLoadDetail | null'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail
+  quote: 'type ResourceLoadDetail = { res_id: number path: string type: ''Bundle''
+    | ''OcrModel'' | ''Pipeline'' | ''Image'' hash: string status: Status errors:
+    ResourceLoadError[] }'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.errors
+  quote: 'errors: ResourceLoadError[]'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.hash
+  quote: 'hash: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.path
+  quote: 'path: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.res_id
+  quote: 'res_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.status
+  quote: 'status: Status'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadDetail.type
+  quote: 'type: ''Bundle'' | ''OcrModel'' | ''Pipeline'' | ''Image'''
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError
+  quote: 'type ResourceLoadError = { code: string file?: string node?: string pointer?:
+    string field?: string target?: string }'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.code
+  quote: 'code: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.field
+  quote: 'field?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.file
+  quote: 'file?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.node
+  quote: 'node?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.pointer
+  quote: 'pointer?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceLoadError.target
+  quote: 'target?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceNotify.errors
+  quote: 'errors?: ResourceLoadError[]'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ResourceNotify.status
+  quote: 'status?: Status'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig
+  quote: 'type WeChatOCRConfig = { sdk_path?: string runtime_dir?: string ocr_path?:
+    string worker_path?: string temp_dir?: string protocol?: 0 | 3 | 4 startup_timeout_ms?:
+    number request_timeout_ms?: number max_pending_requests?: number search_roots?:
+    string[] scan_system?: boolean }'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.max_pending_requests
+  quote: 'max_pending_requests?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.ocr_path
+  quote: 'ocr_path?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.protocol
+  quote: 'protocol?: 0 | 3 | 4'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.request_timeout_ms
+  quote: 'request_timeout_ms?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.runtime_dir
+  quote: 'runtime_dir?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.scan_system
+  quote: 'scan_system?: boolean'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.sdk_path
+  quote: 'sdk_path?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.search_roots
+  quote: 'search_roots?: string[]'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.startup_timeout_ms
+  quote: 'startup_timeout_ms?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.temp_dir
+  quote: 'temp_dir?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.WeChatOCRConfig.worker_path
+  quote: 'worker_path?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/resource.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.ContextTaskNotify
+  quote: 'type ContextTaskNotify = RuntimeNotify & { msg: NotifyMessage<''Context.Task''>
+    task_id: number entry: string }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.NodeTransitionNotify
+  quote: 'type NodeTransitionNotify = RuntimeNotify & { msg: ''Transition'' task_id:
+    number from_node_id: number to_node_id: number from: string to: string reason:
+    ''entry'' | ''next'' | ''on_error'' | ''jump_back'' }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify
+  quote: 'type RuntimeNotify = { context_id?: number parent_task_id?: number task_parent?:
+    { kind: string; id: number } | null parent?: { kind: string; id: number } | null
+    reason?: string }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify.context_id
+  quote: 'context_id?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify.parent
+  quote: 'parent?: { kind: string; id: number } | null'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify.parent_task_id
+  quote: 'parent_task_id?: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify.reason
+  quote: 'reason?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.RuntimeNotify.task_parent
+  quote: 'task_parent?: { kind: string; id: number } | null'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.Tasker.recognition_image_status
+  quote: 'recognition_image_status(id: RecoId): | ''available'' | ''not_captured''
+    | ''disabled'' | ''budget_exceeded'' | ''evicted'' | null'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify
+  quote: 'type TaskerContextActionNodeNotify = RuntimeNotify & { msg: NotifyMessage<''ActionNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  previous_quote: 'type TaskerContextActionNodeNotify = { msg: NotifyMessage<''ActionNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify.msg
+  quote: 'msg: NotifyMessage<''ActionNode''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify.node_id
+  quote: 'node_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNodeNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify
+  quote: 'type TaskerContextActionNotify = RuntimeNotify & { msg: NotifyMessage<''Action''>
+    reco_id?: number task_id: number action_id: number name: string focus: unknown
+    pipeline?: Record<string, unknown> }'
+  previous_quote: 'type TaskerContextActionNotify = { msg: NotifyMessage<''Action''>
+    task_id: number action_id: number name: string focus: unknown }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify.action_id
+  quote: 'action_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify.msg
+  quote: 'msg: NotifyMessage<''Action''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextActionNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify
+  quote: 'type TaskerContextNextListNotify = RuntimeNotify & { msg: NotifyMessage<''NextList''>
+    list_id?: number node_id?: number round?: number list_type?: ''entry'' | ''next''
+    | ''on_error'' selected_index?: number reco_id?: number task_id: number name:
+    string list: { name: string jump_back: boolean anchor: boolean'
+  previous_quote: 'type TaskerContextNextListNotify = { msg: NotifyMessage<''NextList''>
+    task_id: number name: string list: { name: string jump_back: boolean anchor: boolean
+    }[] focus: unknown }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify.list
+  quote: 'list: { name: string jump_back: boolean anchor: boolean }[]'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify.msg
+  quote: 'msg: NotifyMessage<''NextList''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextNextListNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextNotify
+  quote: type TaskerContextNotify = | TaskerContextWaitFreezesNotify | ContextTaskNotify
+    | NodeTransitionNotify | TaskerContextPipelineNodeNotify | TaskerContextRecognitionNodeNotify
+    | TaskerContextActionNodeNotify | TaskerContextNextListNotify | TaskerContextRecognitionNotify
+    | TaskerContextActionNotify
+  previous_quote: type TaskerContextNotify = | TaskerContextPipelineNodeNotify | TaskerContextRecognitionNodeNotify
+    | TaskerContextActionNodeNotify | TaskerContextNextListNotify | TaskerContextRecognitionNotify
+    | TaskerContextActionNotify
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify
+  quote: 'type TaskerContextPipelineNodeNotify = RuntimeNotify & { msg: NotifyMessage<''PipelineNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  previous_quote: 'type TaskerContextPipelineNodeNotify = { msg: NotifyMessage<''PipelineNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify.msg
+  quote: 'msg: NotifyMessage<''PipelineNode''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify.node_id
+  quote: 'node_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextPipelineNodeNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify
+  quote: 'type TaskerContextRecognitionNodeNotify = RuntimeNotify & { msg: NotifyMessage<''RecognitionNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  previous_quote: 'type TaskerContextRecognitionNodeNotify = { msg: NotifyMessage<''RecognitionNode''>
+    task_id: number node_id: number name: string focus: unknown }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify.msg
+  quote: 'msg: NotifyMessage<''RecognitionNode''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify.node_id
+  quote: 'node_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNodeNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify
+  quote: 'type TaskerContextRecognitionNotify = RuntimeNotify & { msg: NotifyMessage<''Recognition''>
+    task_id: number reco_id: number name: string focus: unknown anchor?: string pipeline?:
+    Record<string, unknown> }'
+  previous_quote: 'type TaskerContextRecognitionNotify = { msg: NotifyMessage<''Recognition''>
+    task_id: number reco_id: number name: string focus: unknown anchor?: string }'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.anchor
+  quote: 'anchor?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.focus
+  quote: 'focus: unknown'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.msg
+  quote: 'msg: NotifyMessage<''Recognition''>'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.name
+  quote: 'name: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.reco_id
+  quote: 'reco_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: binding-api
+  symbol: maa.TaskerContextRecognitionNotify.task_id
+  quote: 'task_id: number'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.TaskerContextWaitFreezesNotify
+  quote: 'type TaskerContextWaitFreezesNotify = RuntimeNotify & { msg: NotifyMessage<''WaitFreezes''>
+    task_id: number wf_id: number name: string phase: ''pre'' | ''post'' | ''repeat''
+    | ''context'' roi: Rect param: { time: number; threshold: number; method: number;
+    rate_limit: number; timeout: number } reco_ids?: numbe'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.TaskerNotify.reason
+  quote: 'reason?: string'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.TaskerNotify.status
+  quote: 'status?: Status'
+  paths:
+  - source/binding/NodeJS/src/apis/tasker.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.NotifyMessage
+  quote: type NotifyMessage<Category extends string> = | `${Category}.Starting` |
+    `${Category}.Succeeded` | `${Category}.Failed` | `${Category}.Cancelled`
+  previous_quote: type NotifyMessage<Category extends string> = | `${Category}.Starting`
+    | `${Category}.Succeeded` | `${Category}.Failed`
+  paths:
+  - source/binding/NodeJS/src/apis/types.d.ts
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail
+  quote: '@dataclass class ContextTaskDetail'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.entry
+  quote: 'entry: str'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.task_id
+  quote: 'task_id: int'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.ContextTaskDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.pipeline
+  quote: 'pipeline: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.reco_id
+  quote: 'reco_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionNodeDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionNodeDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionNodeDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionNodeDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeActionNodeDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.list_id
+  quote: 'list_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.list_type
+  quote: 'list_type: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.node_id
+  quote: 'node_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.reco_id
+  quote: 'reco_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.round
+  quote: 'round: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.selected_index
+  quote: 'selected_index: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeNextListDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodePipelineNodeDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodePipelineNodeDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodePipelineNodeDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodePipelineNodeDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodePipelineNodeDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.pipeline
+  quote: 'pipeline: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionNodeDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionNodeDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeRecognitionNodeDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeWaitFreezesDetail.context_id
+  quote: 'context_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeWaitFreezesDetail.parent
+  quote: 'parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeWaitFreezesDetail.parent_task_id
+  quote: 'parent_task_id: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeWaitFreezesDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.NodeWaitFreezesDetail.task_parent
+  quote: 'task_parent: Optional[dict[str, Any]] = None'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.on_context_task
+  quote: 'def on_context_task(self, context: Context, noti_type: NotificationType,
+    detail: ContextTaskDetail)'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.context:ContextEventSink.on_node_transition
+  quote: 'def on_node_transition(self, context: Context, details: dict[str, Any])'
+  paths:
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.controller:CustomController.from_library
+  quote: '@staticmethod def from_library(library_path: Union[str, Path], config: Optional[dict[str,
+    Any]] = None) -> Controller'
+  paths:
+  - source/binding/Python/maa/controller.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:ActionEnum.BindTarget
+  quote: BindTarget = "BindTarget"
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.define:ActionResult
+  quote: ActionResult = Union[ ClickActionResult, LongPressActionResult, SwipeActionResult,
+    MultiSwipeActionResult, ClickKeyActionResult, LongPressKeyActionResult, InputTextActionResult,
+    BindTargetActionResult, AppActionResult, ScrollActionResult, TouchActionResult,
+    ShellActionResult, None, ]
+  previous_quote: ActionResult = Union[ ClickActionResult, LongPressActionResult,
+    SwipeActionResult, MultiSwipeActionResult, ClickKeyActionResult, LongPressKeyActionResult,
+    InputTextActionResult, AppActionResult, ScrollActionResult, TouchActionResult,
+    ShellActionResult, None, ]
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.define:ActionResultDict
+  quote: '…lt, ActionEnum.InputText: InputTextActionResult, ActionEnum.BindTarget:
+    BindTargetActionResult, ActionEnum.StartApp: AppActionResult, ActionEnum.StopApp:
+    AppActionResult, ActionEnum.Scroll: ScrollActionResult, ActionEnum.TouchDown:
+    TouchActionResult, ActionEnum.TouchMove: TouchActionResult, ActionE'
+  previous_quote: '…lt, ActionEnum.InputText: InputTextActionResult, ActionEnum.StartApp:
+    AppActionResult, ActionEnum.StopApp: AppActionResult, ActionEnum.Scroll: ScrollActionResult,
+    ActionEnum.TouchDown: TouchActionResult, ActionEnum.TouchMove: TouchActionResult,
+    ActionEnum.TouchUp: TouchActionResult, ActionEnum.KeyD'
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:BindTargetActionResult
+  quote: '@dataclass class BindTargetActionResult'
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:BindTargetActionResult.bind_timeout
+  quote: 'bind_timeout: int'
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:BindTargetActionResult.win32
+  quote: 'win32: dict[str, str]'
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaCustomControllerCallbacks.ABI_VERSION
+  quote: ABI_VERSION = 1
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaGlobalOptionEnum.CaptureConfig
+  quote: CaptureConfig = 13
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaGlobalOptionEnum.RecoImageCacheBytes
+  quote: RecoImageCacheBytes = 12
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaGlobalOptionEnum.RecoImageDraws
+  quote: RecoImageDraws = 11
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaGlobalOptionEnum.RecoImageRaw
+  quote: RecoImageRaw = 10
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaLinuxScreencapMethodEnum.Weston
+  quote: Weston = 1 << 3
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaResOptionEnum.WeChatOCR
+  quote: WeChatOCR = 3
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:MaaStatusEnum.cancelled
+  quote: cancelled = 6000
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.define:Status.cancelled
+  quote: '@property def cancelled(self) -> bool'
+  paths:
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.event_sink:NotificationType.Cancelled
+  quote: Cancelled = 4
+  paths:
+  - source/binding/Python/maa/event_sink.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: binding-api
+  symbol: maa.pipeline:JActionParam
+  quote: JActionParam = Union[ JDoNothing, JClick, JLongPress, JSwipe, JMultiSwipe,
+    JTouch, JTouchUp, JClickKey, JLongPressKey, JKey, JInputText, JBindTarget, JStartApp,
+    JStopApp, JStopTask, JScroll, JCommand, JShell, JScreencap, JCustomAction, ]
+  previous_quote: JActionParam = Union[ JDoNothing, JClick, JLongPress, JSwipe, JMultiSwipe,
+    JTouch, JTouchUp, JClickKey, JLongPressKey, JKey, JInputText, JStartApp, JStopApp,
+    JStopTask, JScroll, JCommand, JShell, JScreencap, JCustomAction, ]
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JActionType.BindTarget
+  quote: BindTarget = "BindTarget"
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JBindTarget
+  quote: '@dataclass class JBindTarget'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JBindTarget.bind_timeout
+  quote: 'bind_timeout: int = 20000'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JBindTarget.win32
+  quote: 'win32: dict[str, str] = field(default_factory=dict)'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JClick.target_method
+  quote: 'target_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JLongPress.target_method
+  quote: 'target_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JOCR.condition
+  quote: 'condition: str = ""'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JOCR.engine
+  quote: 'engine: str = "Default"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JPointMethod
+  quote: JPointMethod = Literal["Gaussian", "Uniform", "UniformInset", "Center"]
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JScroll.target_method
+  quote: 'target_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JSwipe.begin_method
+  quote: 'begin_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JSwipe.end_method
+  quote: 'end_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.pipeline:JTouch.target_method
+  quote: 'target_method: JPointMethod = "Gaussian"'
+  paths:
+  - source/binding/Python/maa/pipeline.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.resource:Resource.configure_wechat_ocr
+  quote: 'def configure_wechat_ocr(self, config: Optional[dict[str, Any]] = None)
+    -> bool'
+  paths:
+  - source/binding/Python/maa/resource.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.resource:Resource.get_load_detail
+  quote: 'def get_load_detail(self, res_id: int) -> Optional[dict[str, Any]]'
+  paths:
+  - source/binding/Python/maa/resource.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.resource:ResourceEventSink.ResourceLoadingDetail.errors
+  quote: 'errors: Optional[list[dict[str, Any]]] = None'
+  paths:
+  - source/binding/Python/maa/resource.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.resource:ResourceEventSink.ResourceLoadingDetail.status
+  quote: 'status: Optional[int] = None'
+  paths:
+  - source/binding/Python/maa/resource.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.flush_plugins
+  quote: '@staticmethod def flush_plugins() -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.get_plugin_list
+  quote: '@staticmethod def get_plugin_list() -> list[str]'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.get_recognition_image_status
+  quote: 'def get_recognition_image_status(self, reco_id: int) -> Optional[str]'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.set_capture_config
+  quote: '@staticmethod def set_capture_config(enabled: bool) -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.set_reco_image_cache_bytes
+  quote: '@staticmethod def set_reco_image_cache_bytes(limit: int) -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.set_reco_image_draws
+  quote: '@staticmethod def set_reco_image_draws(enabled: bool) -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.set_reco_image_raw
+  quote: '@staticmethod def set_reco_image_raw(enabled: bool) -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:Tasker.shutdown_plugins
+  quote: '@staticmethod def shutdown_plugins() -> bool'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: binding-api
+  symbol: maa.tasker:TaskerEventSink.TaskerTaskDetail.reason
+  quote: 'reason: Optional[str] = None'
+  paths:
+  - source/binding/Python/maa/tasker.py
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: definitions.controllerItem.custom.config
+  quote: '{}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: definitions.controllerItem.if.type = "Custom"
+  quote: '"Custom"'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: definitions.controllerItem.linux.screencap = "ExtImage"
+  quote: '"ExtImage"'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: definitions.controllerItem.type = "Custom"
+  quote: '"Custom"'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: definitions.controllerItem.custom
+  quote: '{"additionalProperties": false, "required": ["library"], "title": "自定义控制器配置",
+    "type": "object"}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: definitions.controllerItem.custom.config
+  quote: '{"default": {}, "description": "创建控制器时作为 JSON 对象传给动态库，字段由项目定义", "title":
+    "控制器初始化参数", "type": "object"}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: definitions.controllerItem.custom.library
+  quote: '{"description": "相对于入口 interface.json 所在目录的动态库文件路径，包含文件名和平台扩展名", "minLength":
+    1, "title": "控制器动态库", "type": "string"}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: definitions.controllerItem.if.type
+  quote: '{"const": "Custom"}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: definitions.controllerItem.linux.wlr_socket_path
+  quote: '{"description": "可选。Wayland socket 路径（如 /run/user/1000/wayland-0）。当 screencap
+    为 Wlr 或 ExtImage，或 input 为 Wlr 时必须提供", "title": "Wayland Socket 路径", "type": "string"}'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-required
+  symbol: definitions.controllerItem.custom.library
+  quote: '"library"'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-required
+  symbol: definitions.controllerItem.then.custom
+  quote: '"custom"'
+  paths:
+  - tools/interface.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: controller.type = "Custom"
+  quote: '"Custom"'
+  paths:
+  - tools/interface_config.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: linux.weston_socket_path
+  quote: '{"title": "Weston Wayland Socket 路径", "type": "string"}'
+  paths:
+  - tools/interface_config.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.ActionV1.anyOf[#/$defs/BindTargetV1]
+  quote: '{"$ref": "#/$defs/BindTargetV1"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.ActionV2.action.anyOf[#/$defs/BindTargetV2]
+  quote: '{"$ref": "#/$defs/BindTargetV2"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.BindTargetV1.allOf[#/$defs/BindTarget]
+  quote: '{"$ref": "#/$defs/BindTarget"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.BindTargetV2.param.allOf[#/$defs/BindTarget]
+  quote: '{"$ref": "#/$defs/BindTarget"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.BindTargetV2.param.allOf[#/$defs/jsonComments]
+  quote: '{"$ref": "#/$defs/jsonComments"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-branch
+  symbol: $defs.RecognitionPropertyFields.engine.anyOf[#/$defs/Ocr/properties/engine]
+  quote: '{"$ref": "#/$defs/Ocr/properties/engine"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: $defs.BindTarget.bind_timeout
+  quote: '20000'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: $defs.BindTarget.win32.method
+  quote: '"Window"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: $defs.Ocr.condition
+  quote: '""'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: $defs.Ocr.engine
+  quote: '"Default"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-default
+  symbol: $defs.jsonPointMethod
+  quote: '"Gaussian"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: removed
+  kind: schema-default
+  symbol: $defs.jsonTargetList
+  quote: '[]'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-definition
+  symbol: $defs.BindTarget
+  quote: '{"type": "object"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-definition
+  symbol: $defs.BindTargetV1
+  quote: '{}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-definition
+  symbol: $defs.BindTargetV2
+  quote: '{}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-definition
+  symbol: $defs.jsonPointMethod
+  quote: '{"default": "Gaussian", "enum": ["Gaussian", "Uniform", "UniformInset",
+    "Center"], "enumDescriptions": ["中心附近命中概率更高的高斯随机点。", "矩形内每个像素等概率。", "左右各留出四分之一宽度，上下各留出四分之一高度（向下取整），在剩余矩形内均匀取点。",
+    "矩形中心像素。"], "type": "string"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: modified
+  kind: schema-definition
+  symbol: $defs.jsonTargetList
+  quote: '{"minItems": 1, "type": "array"}'
+  previous_quote: '{"default": [], "type": "array"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.ActionEnum = "BindTarget"
+  quote: '"BindTarget"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.BindTarget.win32.method = "Desktop"
+  quote: '"Desktop"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.BindTarget.win32.method = "Window"
+  quote: '"Window"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.BindTargetV1.action = "BindTarget"
+  quote: '"BindTarget"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.BindTargetV2.type = "BindTarget"
+  quote: '"BindTarget"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.Ocr.engine = "Default"
+  quote: '"Default"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.Ocr.engine = "WeChatOCR"
+  quote: '"WeChatOCR"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.Ocr.if.engine = "WeChatOCR"
+  quote: '"WeChatOCR"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.Ocr.then.model = ""
+  quote: '""'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.Ocr.then.only_rec = false
+  quote: 'false'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.jsonPointMethod = "Center"
+  quote: '"Center"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.jsonPointMethod = "Gaussian"
+  quote: '"Gaussian"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.jsonPointMethod = "Uniform"
+  quote: '"Uniform"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-enum
+  symbol: $defs.jsonPointMethod = "UniformInset"
+  quote: '"UniformInset"'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.ActionPropertyFields.begin_method
+  quote: '{"$ref": "#/$defs/Swipe/properties/begin_method"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.ActionPropertyFields.bind_timeout
+  quote: '{"$ref": "#/$defs/BindTarget/properties/bind_timeout"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.ActionPropertyFields.end_method
+  quote: '{"$ref": "#/$defs/Swipe/properties/end_method"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.ActionPropertyFields.target_method
+  quote: '{"$ref": "#/$defs/Click/properties/target_method"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.ActionPropertyFields.win32
+  quote: '{"$ref": "#/$defs/BindTarget/properties/win32"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTarget.bind_timeout
+  quote: '{"$ref": "#/$defs/jsonNInt32", "default": 20000, "description": "等待目标出现的最长毫秒数。0
+    表示只查找一次。", "title": "Bind Timeout"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTarget.win32
+  quote: '{"$ref": "#/$defs/jsonComments", "title": "Win32 Target", "type": "object",
+    "unevaluatedProperties": false}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTarget.win32.class_regex
+  quote: '{"$ref": "#/$defs/jsonRegex", "description": "用于搜索窗口类名的正则表达式。", "title":
+    "Window Class Regex"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTarget.win32.method
+  quote: '{"default": "Window", "description": "Window 按正则表达式查找窗口，Desktop 绑定整个桌面。",
+    "enum": ["Window", "Desktop"], "title": "Win32 Target Method"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTarget.win32.window_regex
+  quote: '{"$ref": "#/$defs/jsonRegex", "description": "用于搜索窗口标题的正则表达式。", "title":
+    "Window Title Regex"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTargetV1.action
+  quote: '{"const": "BindTarget"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTargetV2.param
+  quote: '{"unevaluatedProperties": false}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.BindTargetV2.type
+  quote: '{"const": "BindTarget"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Click.target_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认
+    Gaussian。", "title": "Target Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.LongPress.target_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认
+    Gaussian。", "title": "Target Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Ocr.condition
+  quote: '{"default": "", "description": "数值比较条件，如 $2 > 50 或 $1 == $2。$0 为整个正则匹配，$1、$2
+    等为捕获组。可选，空字符串表示不比较。", "examples": ["$2 > 50", "$1 == $2", "$0 >= -1.5"], "markdownDescription":
+    "*string*\n\n数值比较条件，格式为 `数字或捕获组 比较符 数字或捕获组`，支持 `>`、`>=`、`<`、`<=`、`==`、`!=`。可选，空字符串表示不比较。\n\n`$0`
+    为整个正则匹配，`$1`、`$2` 等为捕获组；未设置 `e'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Ocr.engine
+  quote: '{"default": "Default", "description": "OCR 引擎。可选，默认 Default（PPOCR），推荐用于常规场景。WeChatOCR
+    在大多数场景下效果不如 PPOCR，仅供少数特殊场景按实际效果尝试。", "enum": ["Default", "WeChatOCR"], "markdownDescription":
+    "*string*\n\nOCR 引擎。可选，默认 `Default`（PPOCR），推荐用于常规场景。`WeChatOCR` 在大多数场景下效果不如 PPOCR，仅供少数特殊场景按实际效果尝试。\n\n`WeChatOCR`
+    支持 Win'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Ocr.if.engine
+  quote: '{"const": "WeChatOCR"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Ocr.then.model
+  quote: '{"const": ""}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Ocr.then.only_rec
+  quote: '{"const": false}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.RecognitionPropertyFields.engine
+  quote: '{}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Scroll.target_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认
+    Gaussian。", "title": "Target Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Swipe.begin_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在滑动起点矩形内取点的方法。默认
+    Gaussian。", "title": "Begin Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Swipe.end_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在滑动的所有途经点和终点矩形内使用同一种方法取点。默认
+    Gaussian。", "title": "End Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-property
+  symbol: $defs.Touch.target_method
+  quote: '{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认
+    Gaussian。", "title": "Target Method Property"}'
+  paths:
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  change: added
+  kind: schema-required
+  symbol: $defs.Ocr.if.engine
+  quote: '"engine"'
+  paths:
+  - tools/pipeline.schema.json

@@ -5,26 +5,34 @@ Every declared element that changed in at least one release pair, with the relea
 
 [← Version index](./index.md) · [Machine changes](./machine-changes.md) · [Upstream commits](./upstream-commits.md)
 
-2285 elements. Source of truth: `sources/maa-framework/machine-changes.yaml`.
+2567 elements. Source of truth: `sources/maa-framework/machine-changes.yaml`.
 
 | Symbol | Kind | File | Introduced | Later changes |
 | --- | --- | --- | --- | --- |
 | `$defs.$comments` | schema-definition | `tools/pipeline.schema.json` | [5.6.0](./5.6.0/index.md) |  |
+| `$defs.ActionEnum = "BindTarget"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.ActionEnum = "Screencap"` | schema-enum | `tools/pipeline.schema.json` | [5.8.0](./5.8.0/index.md) |  |
 | `$defs.ActionEnum = "Scroll"` | schema-enum | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.ActionEnum = "Shell"` | schema-enum | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.ActionPropertyFields.auto_up` | schema-property | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
 | `$defs.ActionPropertyFields.auto_up.anyOf[#/$defs/KeyDown/properties/auto_up]` | schema-branch | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
 | `$defs.ActionPropertyFields.auto_up.anyOf[#/$defs/Touch/properties/auto_up]` | schema-branch | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
+| `$defs.ActionPropertyFields.begin_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.ActionPropertyFields.bind_timeout` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.ActionPropertyFields.cmd` | schema-property | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.ActionPropertyFields.cmd.anyOf[#/$defs/Shell/properties/cmd]` | schema-branch | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.ActionPropertyFields.end_hold` | schema-property | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.ActionPropertyFields.end_hold.anyOf[#/$defs/Swipe/properties/end_hold]` | schema-branch | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
+| `$defs.ActionPropertyFields.end_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.ActionPropertyFields.only_hover` | schema-property | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.ActionPropertyFields.only_hover.anyOf[#/$defs/Swipe/properties/only_hover]` | schema-branch | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
+| `$defs.ActionPropertyFields.target_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.ActionPropertyFields.win32` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.ActionV1.anyOf[#/$defs/BindTargetV1]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.ActionV1.anyOf[#/$defs/ScreencapV1]` | schema-branch | `tools/pipeline.schema.json` | [5.8.0](./5.8.0/index.md) |  |
 | `$defs.ActionV1.anyOf[#/$defs/ScrollV1]` | schema-branch | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.ActionV1.anyOf[#/$defs/ShellV1]` | schema-branch | `tools/pipeline.schema.json` | [5.2.1](./5.2.1/index.md) |  |
+| `$defs.ActionV2.action.anyOf[#/$defs/BindTargetV2]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.ActionV2.action.anyOf[#/$defs/ScreencapV2]` | schema-branch | `tools/pipeline.schema.json` | [5.8.0](./5.8.0/index.md) |  |
 | `$defs.ActionV2.action.anyOf[#/$defs/ScrollV2]` | schema-branch | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.ActionV2.action.anyOf[#/$defs/ShellV2]` | schema-branch | `tools/pipeline.schema.json` | [5.2.1](./5.2.1/index.md) |  |
@@ -42,8 +50,29 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.AndV2.param.allOf[#/$defs/jsonComments]` | schema-branch | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.AndV2.type` | schema-property | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.AndV2.type = "And"` | schema-enum | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
+| `$defs.BindTarget` | schema-definition | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.bind_timeout` | schema-default | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.bind_timeout` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.class_regex` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.method` | schema-default | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.method = "Desktop"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.method = "Window"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTarget.win32.window_regex` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV1` | schema-definition | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV1.action` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV1.action = "BindTarget"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV1.allOf[#/$defs/BindTarget]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2` | schema-definition | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2.param` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2.param.allOf[#/$defs/BindTarget]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2.param.allOf[#/$defs/jsonComments]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2.type` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.BindTargetV2.type = "BindTarget"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Click.pressure` | schema-default | `tools/pipeline.schema.json` | [5.4.0](./5.4.0/index.md) |  |
 | `$defs.Click.pressure` | schema-property | `tools/pipeline.schema.json` | [5.4.0](./5.4.0/index.md) |  |
+| `$defs.Click.target_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.CustomRecognition.index` | schema-property | `tools/pipeline.schema.json` | [5.15.0](./5.15.0/index.md) |  |
 | `$defs.DirectHit.roi` | schema-property | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.DirectHit.roi_offset` | schema-property | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
@@ -122,6 +151,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.KeyUp.auto_up` | schema-property | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
 | `$defs.LongPress.pressure` | schema-default | `tools/pipeline.schema.json` | [5.4.0](./5.4.0/index.md) |  |
 | `$defs.LongPress.pressure` | schema-property | `tools/pipeline.schema.json` | [5.4.0](./5.4.0/index.md) |  |
+| `$defs.LongPress.target_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.NeuralNetworkClassify.anyOf[required=expected,model]` | schema-branch | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.6.0](./5.6.0/index.md) removed |
 | `$defs.NeuralNetworkClassify.anyOf[required=expected,model].expected` | schema-required | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.6.0](./5.6.0/index.md) removed |
 | `$defs.NeuralNetworkClassify.anyOf[required=expected,model].model` | schema-required | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.6.0](./5.6.0/index.md) removed |
@@ -182,7 +212,20 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.Ocr.anyOf[required=expected_code]` | schema-branch | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.6.0](./5.6.0/index.md) removed |
 | `$defs.Ocr.anyOf[required=expected_code].expected_code` | schema-required | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.6.0](./5.6.0/index.md) removed |
 | `$defs.Ocr.color_filter` | schema-property | `tools/pipeline.schema.json` | [5.8.0](./5.8.0/index.md) |  |
+| `$defs.Ocr.condition` | schema-default | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.condition` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.engine` | schema-default | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.engine` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.engine = "Default"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.engine = "WeChatOCR"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.if.engine` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.if.engine` | schema-required | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.if.engine = "WeChatOCR"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Ocr.order_by = "Expected"` | schema-enum | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
+| `$defs.Ocr.then.model` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.then.model = ""` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.then.only_rec` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.Ocr.then.only_rec = false` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Or` | schema-definition | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.Or.any_of` | schema-property | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.Or.any_of` | schema-required | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
@@ -198,6 +241,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.OrV2.type = "Or"` | schema-enum | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.RecognitionEnum = "And"` | schema-enum | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.RecognitionEnum = "Or"` | schema-enum | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
+| `$defs.RecognitionPropertyFields.engine` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.RecognitionPropertyFields.engine.anyOf[#/$defs/Ocr/properties/engine]` | schema-branch | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.RecognitionV1.anyOf[#/$defs/AndV1]` | schema-branch | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.RecognitionV1.anyOf[#/$defs/OrV1]` | schema-branch | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `$defs.RecognitionV2.recognition.anyOf[#/$defs/AndV2]` | schema-branch | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) |  |
@@ -227,6 +272,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.Scroll.dy` | schema-default | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.Scroll.dy` | schema-property | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.Scroll.target` | schema-property | `tools/pipeline.schema.json` | [5.5.0](./5.5.0/index.md) |  |
+| `$defs.Scroll.target_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Scroll.target_offset` | schema-property | `tools/pipeline.schema.json` | [5.5.0](./5.5.0/index.md) |  |
 | `$defs.ScrollV1` | schema-definition | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.ScrollV1.action` | schema-property | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
@@ -261,9 +307,11 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.SubRecognition.sub_name` | schema-property | `tools/pipeline.schema.json` | [5.3.0](./5.3.0/index.md) | [5.7.0](./5.7.0/index.md) removed |
 | `$defs.SubRecognitionInline` | schema-definition | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
 | `$defs.SubRecognitionInline.sub_name` | schema-property | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
+| `$defs.Swipe.begin_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Swipe.duration` | schema-property | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.3.1](./5.3.1/index.md) modified |
 | `$defs.Swipe.end_hold` | schema-default | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.Swipe.end_hold` | schema-property | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
+| `$defs.Swipe.end_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.Swipe.end_offset` | schema-property | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.3.1](./5.3.1/index.md) modified |
 | `$defs.Swipe.only_hover` | schema-property | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.Swipe.pressure` | schema-default | `tools/pipeline.schema.json` | [5.4.0](./5.4.0/index.md) |  |
@@ -271,6 +319,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.TemplateMatch.method = 10001` | schema-enum | `tools/pipeline.schema.json` | [5.2.1](./5.2.1/index.md) |  |
 | `$defs.Touch.auto_up` | schema-default | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
 | `$defs.Touch.auto_up` | schema-property | `tools/pipeline.schema.json` | [5.14.0](./5.14.0/index.md) |  |
+| `$defs.Touch.target_method` | schema-property | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.WaitFreezes.timeout` | schema-property | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.5.0](./5.5.0/index.md) modified |
 | `$defs.jsonDocument..*_doc$\|^doc$` | schema-property | `tools/pipeline.schema.json` | ≤ 5.0.0 | [5.7.0](./5.7.0/index.md) removed |
 | `$defs.jsonDocument..*_doc$\|^doc$\|.*_desc$\|^desc$` | schema-property | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
@@ -291,6 +340,12 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.jsonNodeOrList.anyOf[#/$defs/NodeAttr]` | schema-branch | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.jsonNodeOrList.anyOf[#/$defs/jsonNodeList]` | schema-branch | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
 | `$defs.jsonNodeOrList.anyOf[type="string"]` | schema-branch | `tools/pipeline.schema.json` | [5.1.0](./5.1.0/index.md) |  |
+| `$defs.jsonPointMethod` | schema-default | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.jsonPointMethod` | schema-definition | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.jsonPointMethod = "Center"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.jsonPointMethod = "Gaussian"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.jsonPointMethod = "Uniform"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `$defs.jsonPointMethod = "UniformInset"` | schema-enum | `tools/pipeline.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `$defs.jsonRectList` | schema-default | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.jsonRectList` | schema-definition | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.jsonRectOrList` | schema-default | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
@@ -302,6 +357,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `$defs.jsonStringOrListOrMap.anyOf[#/$defs/jsonStringList]` | schema-branch | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
 | `$defs.jsonStringOrListOrMap.anyOf[type="object"]` | schema-branch | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
 | `$defs.jsonStringOrListOrMap.anyOf[type="string"]` | schema-branch | `tools/pipeline.schema.json` | [5.7.0](./5.7.0/index.md) |  |
+| `$defs.jsonTargetList` | schema-default | `tools/pipeline.schema.json` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) removed |
+| `$defs.jsonTargetList` | schema-definition | `tools/pipeline.schema.json` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
 | `$defs.jsonUInt32List` | schema-default | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.jsonUInt32List` | schema-definition | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
 | `$defs.jsonUInt32OrList` | schema-default | `tools/pipeline.schema.json` | [5.3.1](./5.3.1/index.md) |  |
@@ -311,6 +368,15 @@ Every declared element that changed in at least one release pair, with the relea
 | `AdbControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `AdbControlUnitAPI::find_device` | public-function | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `AndroidNativeControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
+| `BindTargetParam` | type-definition | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam.bind_timeout` | struct-field | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam.win32` | struct-field | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam::Win32` | type-definition | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam::Win32.class_regex` | struct-field | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam::Win32.method` | struct-field | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindTargetParam::Win32.window_regex` | struct-field | `include/MaaControlUnit/BindTargetParam.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindableUnit` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [6.0.0](./6.0.0/index.md) |  |
+| `BindableUnit::bind_target` | public-function | `include/MaaControlUnit/ControlUnitAPI.h` | [6.0.0](./6.0.0/index.md) |  |
 | `ControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `ControlUnitAPI::click` | public-function | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `ControlUnitAPI::click_key` | public-function | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
@@ -334,6 +400,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `FullControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `GamepadControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `IOSControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.16.0](./5.16.0/index.md) |  |
+| `IOSDeviceAPI` | type-definition | `include/MaaControlUnit/IOSDeviceAPI.h` | [6.0.0](./6.0.0/index.md) |  |
+| `IOSDeviceAPI::discover` | public-function | `include/MaaControlUnit/IOSDeviceAPI.h` | [6.0.0](./6.0.0/index.md) |  |
 | `KWinControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.11.0](./5.11.0/index.md) |  |
 | `LinuxControlUnitAPI` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.13.0](./5.13.0/index.md) |  |
 | `MaaAdbControlUnitCreate` | public-function | `include/MaaControlUnit/AdbControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
@@ -355,6 +423,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaContextRunRecognitionDirect` | public-function | `include/MaaFramework/Instance/MaaContext.h` | [5.5.0](./5.5.0/index.md) |  |
 | `MaaContextSetAnchor` | public-function | `include/MaaFramework/Instance/MaaContext.h` | [5.1.0](./5.1.0/index.md) |  |
 | `MaaContextWaitFreezes` | public-function | `include/MaaFramework/Instance/MaaContext.h` | [5.6.0](./5.6.0/index.md) |  |
+| `MaaControlUnitGetVersion` | public-function | `include/MaaControlUnit/ControlUnitAPI.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaControlUnitHandle` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaControllerFeature_NoScalingTouchPoints` | constant | `include/MaaFramework/MaaDef.h` | [5.4.0](./5.4.0/index.md) |  |
 | `MaaControllerGetInfo` | public-function | `include/MaaFramework/Instance/MaaController.h` | [5.8.0](./5.8.0/index.md) |  |
@@ -380,6 +449,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaCustomControllerCallbacks.relative_move` | struct-field | `include/MaaFramework/Instance/MaaCustomController.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaCustomControllerCallbacks.scroll` | struct-field | `include/MaaFramework/Instance/MaaCustomController.h` | [5.1.0](./5.1.0/index.md) |  |
 | `MaaCustomControllerCallbacks.shell` | struct-field | `include/MaaFramework/Instance/MaaCustomController.h` | [5.10.0](./5.10.0/index.md) |  |
+| `MaaCustomControllerCreateFromLibrary` | public-function | `include/MaaFramework/Instance/MaaController.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaCustomControllerCreateV2` | public-function | `include/MaaFramework/Instance/MaaController.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaDbgControlUnitCreate` | public-function | `include/MaaControlUnit/DbgControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaDbgControlUnitDestroy` | public-function | `include/MaaControlUnit/DbgControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaDbgControlUnitGetVersion` | public-function | `include/MaaControlUnit/DbgControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
@@ -430,9 +501,16 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaGamepadType` | type-definition | `include/MaaFramework/MaaDef.h` | [5.4.0](./5.4.0/index.md) |  |
 | `MaaGamepadType_DualShock4` | constant | `include/MaaFramework/MaaDef.h` | [5.4.0](./5.4.0/index.md) |  |
 | `MaaGamepadType_Xbox360` | constant | `include/MaaFramework/MaaDef.h` | [5.4.0](./5.4.0/index.md) |  |
+| `MaaGlobalFlushPlugins` | public-function | `include/MaaFramework/Global/MaaGlobal.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaGlobalGetPluginList` | public-function | `include/MaaFramework/Global/MaaGlobal.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaGlobalOption_CaptureConfig` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaGlobalOption_DrawQuality` | enum-value | `include/MaaFramework/MaaDef.h` | [5.3.0](./5.3.0/index.md) |  |
+| `MaaGlobalOption_RecoImageCacheBytes` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaGlobalOption_RecoImageCacheLimit` | enum-value | `include/MaaFramework/MaaDef.h` | [5.3.0](./5.3.0/index.md) |  |
+| `MaaGlobalOption_RecoImageDraws` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaGlobalOption_RecoImageRaw` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaGlobalOption_SaveOnError` | enum-value | `include/MaaFramework/MaaDef.h` | [5.1.0](./5.1.0/index.md) |  |
+| `MaaGlobalShutdownPlugins` | public-function | `include/MaaFramework/Global/MaaGlobal.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaIOSConnectionMethod` | type-definition | `include/MaaFramework/MaaDef.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSConnectionMethodEnum` | type-definition | `include/MaaFramework/MaaDef.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSConnectionMethod_Auto` | enum-value | `include/MaaFramework/MaaDef.h` | [5.16.0](./5.16.0/index.md) |  |
@@ -440,6 +518,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaIOSConnectionMethod_WiFi` | enum-value | `include/MaaFramework/MaaDef.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSControlUnitCreate` | public-function | `include/MaaControlUnit/IOSControlUnitAPI.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSControlUnitDestroy` | public-function | `include/MaaControlUnit/IOSControlUnitAPI.h` | [5.16.0](./5.16.0/index.md) |  |
+| `MaaIOSControlUnitGetDeviceAPI` | public-function | `include/MaaControlUnit/IOSDeviceAPI.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaIOSControlUnitGetVersion` | public-function | `include/MaaControlUnit/IOSControlUnitAPI.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSControlUnitHandle` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.16.0](./5.16.0/index.md) |  |
 | `MaaIOSControllerCreate` | public-function | `include/MaaFramework/Instance/MaaController.h` | [5.16.0](./5.16.0/index.md) |  |
@@ -474,6 +553,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaLinuxScreencapMethod_ExtImage` | constant | `include/MaaFramework/MaaDef.h` | [5.13.0](./5.13.0/index.md) |  |
 | `MaaLinuxScreencapMethod_None` | constant | `include/MaaFramework/MaaDef.h` | [5.13.0](./5.13.0/index.md) |  |
 | `MaaLinuxScreencapMethod_PipeWire` | constant | `include/MaaFramework/MaaDef.h` | [5.13.0](./5.13.0/index.md) |  |
+| `MaaLinuxScreencapMethod_Weston` | constant | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaLinuxScreencapMethod_Wlr` | constant | `include/MaaFramework/MaaDef.h` | [5.13.0](./5.13.0/index.md) |  |
 | `MaaMacOSControlUnitCreate` | public-function | `include/MaaControlUnit/MacOSControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaMacOSControlUnitDestroy` | public-function | `include/MaaControlUnit/MacOSControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
@@ -491,18 +571,37 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaMacOSScreencapMethod` | type-definition | `include/MaaFramework/MaaDef.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaMacOSScreencapMethod_None` | constant | `include/MaaFramework/MaaDef.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaMacOSScreencapMethod_ScreenCaptureKit` | constant | `include/MaaFramework/MaaDef.h` | [5.10.0](./5.10.0/index.md) |  |
+| `MaaMsg_Context_Task_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Context_Task_Failed` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Context_Task_Starting` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Context_Task_Succeeded` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Controller_Created` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Controller_Destroying` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Node_ActionNode_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaMsg_Node_ActionNode_Failed` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_ActionNode_Starting` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_ActionNode_Succeeded` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
+| `MaaMsg_Node_Action_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Node_NextList_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Node_PipelineNode_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaMsg_Node_PipelineNode_Failed` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_PipelineNode_Starting` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_PipelineNode_Succeeded` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
+| `MaaMsg_Node_RecognitionNode_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaMsg_Node_RecognitionNode_Failed` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_RecognitionNode_Starting` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
 | `MaaMsg_Node_RecognitionNode_Succeeded` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.0.4](./5.0.4/index.md) |  |
+| `MaaMsg_Node_Recognition_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Node_Transition` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Node_WaitFreezes_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaMsg_Node_WaitFreezes_Failed` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaMsg_Node_WaitFreezes_Starting` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaMsg_Node_WaitFreezes_Succeeded` | callback-message | `include/MaaFramework/MaaMsg.h` | [5.10.0](./5.10.0/index.md) |  |
+| `MaaMsg_Resource_Created` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Resource_Destroying` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Tasker_Created` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Tasker_Destroying` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaMsg_Tasker_Task_Cancelled` | callback-message | `include/MaaFramework/MaaMsg.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaPlayCoverControlUnitCreate` | public-function | `include/MaaControlUnit/PlayCoverControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaPlayCoverControlUnitDestroy` | public-function | `include/MaaControlUnit/PlayCoverControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaPlayCoverControlUnitGetVersion` | public-function | `include/MaaControlUnit/PlayCoverControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
@@ -517,13 +616,17 @@ Every declared element that changed in at least one release pair, with the relea
 | `MaaReplayControlUnitGetVersion` | public-function | `include/MaaControlUnit/ReplayControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaReplayControlUnitHandle` | type-definition | `include/MaaControlUnit/ControlUnitAPI.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaReplayControllerCreate` | public-function | `include/MaaFramework/Instance/MaaController.h` | [5.10.0](./5.10.0/index.md) |  |
+| `MaaResOption_WeChatOCR` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaResourceGetCustomActionList` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.1.0](./5.1.0/index.md) |  |
 | `MaaResourceGetCustomRecognitionList` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.1.0](./5.1.0/index.md) |  |
 | `MaaResourceGetDefaultActionParam` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.5.0](./5.5.0/index.md) |  |
 | `MaaResourceGetDefaultRecognitionParam` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.5.0](./5.5.0/index.md) |  |
+| `MaaResourceGetLoadDetail` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaResourcePostImage` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.3.0](./5.3.0/index.md) |  |
 | `MaaResourcePostOcrModel` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.3.0](./5.3.0/index.md) |  |
 | `MaaResourcePostPipeline` | public-function | `include/MaaFramework/Instance/MaaResource.h` | [5.3.0](./5.3.0/index.md) |  |
+| `MaaStatus_Cancelled` | enum-value | `include/MaaFramework/MaaDef.h` | [6.0.0](./6.0.0/index.md) |  |
+| `MaaTaskerGetRecognitionImageStatus` | public-function | `include/MaaFramework/Instance/MaaTasker.h` | [6.0.0](./6.0.0/index.md) |  |
 | `MaaTaskerGetWaitFreezesDetail` | public-function | `include/MaaFramework/Instance/MaaTasker.h` | [5.10.0](./5.10.0/index.md) |  |
 | `MaaTaskerOverridePipeline` | public-function | `include/MaaFramework/Instance/MaaTasker.h` | [5.5.0](./5.5.0/index.md) |  |
 | `MaaTaskerPostAction` | public-function | `include/MaaFramework/Instance/MaaTasker.h` | [5.2.0](./5.2.0/index.md) |  |
@@ -673,6 +776,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `contact` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
 | `controller` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
 | `controller` | schema-required | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
+| `controller.type = "Custom"` | schema-enum | `tools/interface_config.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `controller.type = "IOS"` | schema-enum | `tools/interface_config.schema.json` | [5.16.0](./5.16.0/index.md) |  |
 | `controller.type = "Linux"` | schema-enum | `tools/interface_config.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `controller.type = "PlayCover"` | schema-enum | `tools/interface_config.schema.json` | [5.3.0](./5.3.0/index.md) |  |
@@ -738,6 +842,11 @@ Every declared element that changed in at least one release pair, with the relea
 | `definitions.controllerItem.adb.input` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.2](./5.1.2/index.md) removed |
 | `definitions.controllerItem.adb.screencap` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.2](./5.1.2/index.md) removed |
 | `definitions.controllerItem.attach_resource_path` | schema-property | `tools/interface.schema.json` | [5.6.0](./5.6.0/index.md) |  |
+| `definitions.controllerItem.custom` | schema-property | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `definitions.controllerItem.custom.config` | schema-default | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `definitions.controllerItem.custom.config` | schema-property | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `definitions.controllerItem.custom.library` | schema-property | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `definitions.controllerItem.custom.library` | schema-required | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.description` | schema-property | `tools/interface.schema.json` | [5.1.4](./5.1.4/index.md) |  |
 | `definitions.controllerItem.description` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
 | `definitions.controllerItem.display_expand` | schema-property | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
@@ -768,6 +877,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `definitions.controllerItem.gamepad.window_regex` | schema-property | `tools/interface.schema.json` | [5.4.0](./5.4.0/index.md) |  |
 | `definitions.controllerItem.icon` | schema-property | `tools/interface.schema.json` | [5.1.4](./5.1.4/index.md) |  |
 | `definitions.controllerItem.icon` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
+| `definitions.controllerItem.if.type` | schema-property | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
+| `definitions.controllerItem.if.type = "Custom"` | schema-enum | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.ios` | schema-property | `tools/interface.schema.json` | [5.16.0](./5.16.0/index.md) |  |
 | `definitions.controllerItem.ios.config` | schema-property | `tools/interface.schema.json` | [5.16.0](./5.16.0/index.md) |  |
 | `definitions.controllerItem.ios.config.hardware_decode` | schema-property | `tools/interface.schema.json` | [5.16.0](./5.16.0/index.md) |  |
@@ -795,10 +906,12 @@ Every declared element that changed in at least one release pair, with the relea
 | `definitions.controllerItem.linux.pipewire_source = "Gamescope"` | schema-enum | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `definitions.controllerItem.linux.pipewire_source = "Portal"` | schema-enum | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `definitions.controllerItem.linux.screencap` | schema-property | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
+| `definitions.controllerItem.linux.screencap = "ExtImage"` | schema-enum | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.linux.screencap = "PipeWire"` | schema-enum | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `definitions.controllerItem.linux.screencap = "Wlr"` | schema-enum | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `definitions.controllerItem.linux.use_win32_vk_code` | schema-default | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `definitions.controllerItem.linux.use_win32_vk_code` | schema-property | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
+| `definitions.controllerItem.linux.wlr_socket_path` | schema-property | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.macos` | schema-property | `tools/interface.schema.json` | [5.10.0](./5.10.0/index.md) |  |
 | `definitions.controllerItem.macos.input` | schema-property | `tools/interface.schema.json` | [5.10.0](./5.10.0/index.md) |  |
 | `definitions.controllerItem.macos.input = "GlobalEvent"` | schema-enum | `tools/interface.schema.json` | [5.10.0](./5.10.0/index.md) |  |
@@ -816,12 +929,14 @@ Every declared element that changed in at least one release pair, with the relea
 | `definitions.controllerItem.playcover` | schema-property | `tools/interface.schema.json` | [5.3.0](./5.3.0/index.md) |  |
 | `definitions.controllerItem.playcover.address` | schema-property | `tools/interface.schema.json` | [5.3.0](./5.3.0/index.md) | [5.3.1](./5.3.1/index.md) removed |
 | `definitions.controllerItem.playcover.uuid` | schema-property | `tools/interface.schema.json` | [5.3.0](./5.3.0/index.md) |  |
+| `definitions.controllerItem.then.custom` | schema-required | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.type` | schema-property | `tools/interface.schema.json` | [5.1.4](./5.1.4/index.md) |  |
 | `definitions.controllerItem.type` | schema-property | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
 | `definitions.controllerItem.type` | schema-required | `tools/interface.schema.json` | [5.1.4](./5.1.4/index.md) |  |
 | `definitions.controllerItem.type` | schema-required | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
 | `definitions.controllerItem.type = "Adb"` | schema-enum | `tools/interface.schema.json` | [5.1.4](./5.1.4/index.md) |  |
 | `definitions.controllerItem.type = "Adb"` | schema-enum | `tools/interface_v2.schema.json` | [5.1.1](./5.1.1/index.md) | [5.1.4](./5.1.4/index.md) removed |
+| `definitions.controllerItem.type = "Custom"` | schema-enum | `tools/interface.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `definitions.controllerItem.type = "Gamepad"` | schema-enum | `tools/interface.schema.json` | [5.4.0](./5.4.0/index.md) |  |
 | `definitions.controllerItem.type = "IOS"` | schema-enum | `tools/interface.schema.json` | [5.16.0](./5.16.0/index.md) |  |
 | `definitions.controllerItem.type = "Linux"` | schema-enum | `tools/interface.schema.json` | [5.13.0](./5.13.0/index.md) |  |
@@ -1337,37 +1452,50 @@ Every declared element that changed in at least one release pair, with the relea
 | `linux.eis_socket_path` | schema-property | `tools/interface_config.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `linux.uinput_screen_height` | schema-property | `tools/interface_config.schema.json` | [5.13.0](./5.13.0/index.md) |  |
 | `linux.uinput_screen_width` | schema-property | `tools/interface_config.schema.json` | [5.13.0](./5.13.0/index.md) |  |
+| `linux.weston_socket_path` | schema-property | `tools/interface_config.schema.json` | [6.0.0](./6.0.0/index.md) |  |
 | `linux.wlr_socket_path` | schema-property | `tools/interface_config.schema.json` | [5.13.0](./5.13.0/index.md) |  |
-| `maa.Action` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.2.1](./5.2.1/index.md) modified, [5.8.0](./5.8.0/index.md) modified |
-| `maa.ActionClick.pressure` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.12.1](./5.12.1/index.md) |  |
-| `maa.ActionClick.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionClick.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
+| `maa.Action` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.2.1](./5.2.1/index.md) modified, [5.8.0](./5.8.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionBindTarget` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ActionClick` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionClick.contact` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionClick.pressure` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.12.1](./5.12.1/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionClick.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionClick.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
 | `maa.ActionCommand` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.2.1](./5.2.1/index.md) modified, [5.3.0](./5.3.0/index.md) modified |
 | `maa.ActionCustom` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionLongPress.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionLongPress.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionMultiSwipe` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified |
-| `maa.ActionParam` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.9.0](./5.9.0/index.md) modified, [5.16.0](./5.16.0/index.md) modified |
+| `maa.ActionLongPress` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionLongPress.contact` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionLongPress.duration` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionLongPress.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionLongPress.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionMultiSwipe` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionParam` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.9.0](./5.9.0/index.md) modified, [5.16.0](./5.16.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
 | `maa.ActionScreencap` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.ActionScreencap.filename` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.ActionScreencap.format` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.ActionScreencap.quality` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.8.0](./5.8.0/index.md) |  |
-| `maa.ActionScroll` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) |  |
-| `maa.ActionScroll.dx` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) |  |
-| `maa.ActionScroll.dy` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) |  |
-| `maa.ActionScroll.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.5.0](./5.5.0/index.md) |  |
-| `maa.ActionScroll.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.5.0](./5.5.0/index.md) |  |
+| `maa.ActionScroll` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionScroll.dx` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionScroll.dy` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionScroll.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.5.0](./5.5.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionScroll.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.5.0](./5.5.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
 | `maa.ActionShell` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.2.1](./5.2.1/index.md) |  |
 | `maa.ActionSingleKey` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.14.0](./5.14.0/index.md) modified |
-| `maa.ActionSwipe.begin` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionSwipe.begin_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.ActionSwipe.duration` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.3.0](./5.3.0/index.md) modified |
-| `maa.ActionSwipe.end` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified |
-| `maa.ActionSwipe.end_hold` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) |  |
-| `maa.ActionSwipe.end_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified |
-| `maa.ActionSwipe.only_hover` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) |  |
-| `maa.ActionTouch` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.14.0](./5.14.0/index.md) modified |
-| `maa.ActionType` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.2.0](./5.2.0/index.md) | [5.3.0](./5.3.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified |
+| `maa.ActionSwipe` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionSwipe.begin` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.begin_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.contact` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.duration` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.3.0](./5.3.0/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.end` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.end_hold` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.end_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionSwipe.only_hover` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.ActionTarget` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ActionTouch` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.14.0](./5.14.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.ActionType` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.2.0](./5.2.0/index.md) | [5.3.0](./5.3.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.BindTargetParam` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.BindTargetParam.bind_timeout` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.BindTargetParam.win32` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.ClickKeyParam.auto_up` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.ClickParam.pressure` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.Client.custom_action_list` | binding-api | `source/binding/NodeJS/src/apis/client.d.ts` | [5.1.0](./5.1.0/index.md) |  |
@@ -1384,6 +1512,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.Context.run_recognition_direct` | binding-api | `source/binding/NodeJS/src/apis/context.d.ts` | [5.5.0](./5.5.0/index.md) |  |
 | `maa.Context.set_anchor` | binding-api | `source/binding/NodeJS/src/apis/context.d.ts` | [5.1.0](./5.1.0/index.md) | [5.1.4](./5.1.4/index.md) modified |
 | `maa.Context.wait_freezes` | binding-api | `source/binding/NodeJS/src/apis/context.d.ts` | [5.6.0](./5.6.0/index.md) |  |
+| `maa.ContextTaskNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Controller.background_managed_keys` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.3](./5.10.3/index.md) |  |
 | `maa.Controller.connected` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.4.2](./5.4.2/index.md) modified, [5.5.0](./5.5.0/index.md) modified |
 | `maa.Controller.info` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.8.0](./5.8.0/index.md) |  |
@@ -1396,7 +1525,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.Controller.resolution` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.Controller.screenshot_resize_method` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.Controller.screenshot_target_expand` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.13.0](./5.13.0/index.md) |  |
-| `maa.ControllerNotify` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.1.0](./5.1.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified, [5.9.0](./5.9.0/index.md) modified, [5.16.0](./5.16.0/index.md) modified |
+| `maa.ControllerNotify` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.1.0](./5.1.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified, [5.9.0](./5.9.0/index.md) modified, [5.16.0](./5.16.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.CustomController.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
 | `maa.CustomControllerActor.connected` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.4.0](./5.4.0/index.md) | [5.5.0](./5.5.0/index.md) removed |
 | `maa.CustomControllerActor.get_info` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.CustomControllerActor.inactive` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.8.0](./5.8.0/index.md) |  |
@@ -1421,13 +1551,20 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.General.repeat` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.General.repeat_delay` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.General.repeat_wait_freezes` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.Global.capture_config` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Global.draw_quality` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.Global.flush_plugins` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.Global.get_plugin_list` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Global.macos_check_permission` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.Global.macos_request_permission` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.Global.macos_reveal_permission_settings` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.10.0](./5.10.0/index.md) |  |
-| `maa.Global.reco_image_cache_limit` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.Global.reco_image_cache_bytes` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.Global.reco_image_cache_limit` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.3.0](./5.3.0/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.Global.reco_image_draws` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.Global.reco_image_raw` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Global.resize_image` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.5.0](./5.5.0/index.md) |  |
 | `maa.Global.save_on_error` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.1.0](./5.1.0/index.md) |  |
+| `maa.Global.shutdown_plugins` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Global.stdout_level` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | ≤ 5.0.0 | [5.9.0](./5.9.0/index.md) modified |
 | `maa.IOSConnectionMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.IOSController` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
@@ -1443,7 +1580,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.LinuxController.find_gamescope_instances` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.LinuxController.find_wlr_compositor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.LinuxInputMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | [5.13.0](./5.13.0/index.md) |  |
-| `maa.LinuxScreencapMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | [5.13.0](./5.13.0/index.md) |  |
+| `maa.LinuxScreencapMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | [5.13.0](./5.13.0/index.md) | [6.0.0](./6.0.0/index.md) modified |
 | `maa.LongPressParam.pressure` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.MacOSController` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.MacOSController.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.0](./5.10.0/index.md) |  |
@@ -1455,12 +1592,19 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.NodeAttr.anchor` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [5.4.1](./5.4.1/index.md) removed |
 | `maa.NodeAttr.jump_back` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [5.4.1](./5.4.1/index.md) removed |
 | `maa.NodeAttr.name` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.1.0](./5.1.0/index.md) | [5.4.1](./5.4.1/index.md) removed |
-| `maa.NotifyMessage` | binding-api | `source/binding/NodeJS/src/apis/types.d.ts` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.NodeTransitionNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.NotifyMessage` | binding-api | `source/binding/NodeJS/src/apis/types.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
 | `maa.OrderByMap.NeuralNetworkClassify` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified |
 | `maa.OrderByMap.NeuralNetworkDetect` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified |
 | `maa.OrderByMap.OCR` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified |
 | `maa.PlayCoverController` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.PlayCoverController.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.Plugin.add_controller_sink` | binding-api | `source/binding/NodeJS/src/apis/plugin.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.Plugin.add_resource_sink` | binding-api | `source/binding/NodeJS/src/apis/plugin.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.Plugin.add_tasker_sink` | binding-api | `source/binding/NodeJS/src/apis/plugin.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
+| `maa.PluginLifecycleNotify` | binding-api | `source/binding/NodeJS/src/apis/plugin.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.PluginLifecycleNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/plugin.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.PointMethod` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.PortalHelper` | binding-api | `source/binding/NodeJS/src/apis/portal.d.ts` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.PortalHelper.destroy` | binding-api | `source/binding/NodeJS/src/apis/portal.d.ts` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.PortalHelper.open_stream` | binding-api | `source/binding/NodeJS/src/apis/portal.d.ts` | [5.13.0](./5.13.0/index.md) |  |
@@ -1482,6 +1626,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.RecognitionNeuralNetworkDetect` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.13.0](./5.13.0/index.md) modified |
 | `maa.RecognitionOCR` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [5.6.0](./5.6.0/index.md) modified |
 | `maa.RecognitionOCR.color_filter` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.8.0](./5.8.0/index.md) |  |
+| `maa.RecognitionOCR.condition` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RecognitionOCR.engine` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.RecognitionOCR.expected` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.6.0](./5.6.0/index.md) |  |
 | `maa.RecognitionOCR.index` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.6.0](./5.6.0/index.md) |  |
 | `maa.RecognitionOCR.model` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | [5.6.0](./5.6.0/index.md) |  |
@@ -1506,16 +1652,40 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.RelativeMoveParam.dy` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.9.0](./5.9.0/index.md) |  |
 | `maa.ReplayController` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.ReplayController.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.Resource.configure_wechat_ocr` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Resource.custom_action_list` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.Resource.custom_recognition_list` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.Resource.get_default_action_param` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.5.0](./5.5.0/index.md) | [5.8.0](./5.8.0/index.md) modified |
 | `maa.Resource.get_default_recognition_param` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.5.0](./5.5.0/index.md) | [5.8.0](./5.8.0/index.md) modified |
+| `maa.Resource.get_load_detail` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.Resource.inference_execution_provider` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | ≤ 5.0.0 | [5.14.3](./5.14.3/index.md) modified, [5.15.0](./5.15.0/index.md) modified |
 | `maa.Resource.override_image` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | ≤ 5.0.0 | [5.3.1](./5.3.1/index.md) modified |
 | `maa.Resource.post_image` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.Resource.post_ocr_model` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.Resource.post_pipeline` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.ResourceLoadDetail` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.errors` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.hash` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.path` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.res_id` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.status` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadDetail.type` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.code` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.field` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.file` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.node` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.pointer` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceLoadError.target` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.ResourceNotify.errors` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.ResourceNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
+| `maa.ResourceNotify.status` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify.context_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify.parent` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify.parent_task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify.reason` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.RuntimeNotify.task_parent` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.ScrollParam` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.ScrollParam.dx` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.ScrollParam.dy` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.1.0](./5.1.0/index.md) |  |
@@ -1523,6 +1693,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.ShellParam` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.ShellParam.cmd` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.ShellParam.shell_timeout` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
+| `maa.Status` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts`, `source/binding/NodeJS/src/apis/types.d.ts` | ≤ 5.0.0 | [6.0.0](./6.0.0/index.md) modified |
 | `maa.StdoutLevel` | binding-api | `source/binding/NodeJS/src/apis/global.d.ts` | [5.9.0](./5.9.0/index.md) |  |
 | `maa.SwipeParam.pressure` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.TaskDetail.nodes` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | ≤ 5.0.0 | [5.7.0](./5.7.0/index.md) modified |
@@ -1530,49 +1701,65 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.Tasker.override_pipeline` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.5.0](./5.5.0/index.md) |  |
 | `maa.Tasker.post_action` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.Tasker.post_recognition` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.3.0](./5.3.0/index.md) |  |
-| `maa.TaskerContextActionNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify.action_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextActionNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNextListNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNextListNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNextListNotify.list` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [5.1.0](./5.1.0/index.md) modified |
-| `maa.TaskerContextNextListNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNextListNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNextListNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.TaskerContextPipelineNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextPipelineNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextPipelineNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextPipelineNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextPipelineNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextPipelineNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.anchor` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.10.0](./5.10.0/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.reco_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
-| `maa.TaskerContextRecognitionNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.Tasker.recognition_image_status` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.TaskerContextActionNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextActionNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextActionNotify.action_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextActionNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNextListNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextNextListNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNextListNotify.list` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [5.1.0](./5.1.0/index.md) modified, [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNextListNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNextListNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNextListNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextPipelineNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextPipelineNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextPipelineNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextPipelineNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextPipelineNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextPipelineNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNodeNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextRecognitionNodeNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNodeNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNodeNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNodeNotify.node_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNodeNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) modified |
+| `maa.TaskerContextRecognitionNotify.anchor` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.10.0](./5.10.0/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify.focus` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify.name` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify.reco_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextRecognitionNotify.task_id` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [5.0.4](./5.0.4/index.md) | [6.0.0](./6.0.0/index.md) removed |
+| `maa.TaskerContextWaitFreezesNotify` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.TaskerNotify.msg` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
+| `maa.TaskerNotify.reason` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.TaskerNotify.status` | binding-api | `source/binding/NodeJS/src/apis/tasker.d.ts` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.TouchParam.auto_up` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.WaitFreeze.target` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
 | `maa.WaitFreeze.target_offset` | binding-api | `source/binding/NodeJS/src/apis/pipeline.d.ts` | ≤ 5.0.0 | [5.0.4](./5.0.4/index.md) modified |
-| `maa.Win32Controller.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.9.0](./5.9.0/index.md) modified |
+| `maa.WeChatOCRConfig` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.max_pending_requests` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.ocr_path` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.protocol` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.request_timeout_ms` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.runtime_dir` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.scan_system` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.sdk_path` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.search_roots` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.startup_timeout_ms` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.temp_dir` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.WeChatOCRConfig.worker_path` | binding-api | `source/binding/NodeJS/src/apis/resource.d.ts` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.Win32Controller.constructor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | ≤ 5.0.0 | [5.9.0](./5.9.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
 | `maa.Win32InputMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | ≤ 5.0.0 | [5.1.3](./5.1.3/index.md) modified, [5.7.0](./5.7.0/index.md) modified, [5.12.1](./5.12.1/index.md) modified, [5.13.0](./5.13.0/index.md) modified |
 | `maa.Win32ScreencapMethod` | binding-api | `source/binding/NodeJS/src/apis/constant.d.ts` | ≤ 5.0.0 | [5.9.0](./5.9.0/index.md) modified |
 | `maa.WlRootsCompositor` | binding-api | `source/binding/NodeJS/src/apis/controller.d.ts` | [5.8.0](./5.8.0/index.md) |  |
@@ -1609,37 +1796,91 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.context:Context.run_task` | binding-api | `source/binding/Python/maa/context.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.context:Context.set_anchor` | binding-api | `source/binding/Python/maa/context.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.context:Context.wait_freezes` | binding-api | `source/binding/Python/maa/context.py` | [5.6.0](./5.6.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
+| `maa.context:ContextEventSink.ContextTaskDetail` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.entry` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.ContextTaskDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionDetail.node_id` | binding-api | `source/binding/Python/maa/context.py` | ≤ 5.0.0 | [5.0.2](./5.0.2/index.md) removed |
+| `maa.context:ContextEventSink.NodeActionDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.pipeline` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.reco_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionNodeDetail` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionNodeDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionNodeDetail.focus` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionNodeDetail.name` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionNodeDetail.node_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionNodeDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionNodeDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionNodeDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeActionNodeDetail.task_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeActionNodeDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.list_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.list_type` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeNextListDetail.next_list` | binding-api | `source/binding/Python/maa/context.py` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified |
+| `maa.context:ContextEventSink.NodeNextListDetail.node_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.reco_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.round` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.selected_index` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeNextListDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodePipelineNodeDetail` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodePipelineNodeDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodePipelineNodeDetail.focus` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodePipelineNodeDetail.name` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodePipelineNodeDetail.node_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodePipelineNodeDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodePipelineNodeDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodePipelineNodeDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodePipelineNodeDetail.task_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodePipelineNodeDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionDetail.anchor` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.pipeline` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionNodeDetail` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionNodeDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionNodeDetail.focus` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionNodeDetail.name` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionNodeDetail.node_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionNodeDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeRecognitionNodeDetail.task_id` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.NodeRecognitionNodeDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeWaitFreezesDetail.context_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.elapsed` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.focus` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.name` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.param` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
+| `maa.context:ContextEventSink.NodeWaitFreezesDetail.parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeWaitFreezesDetail.parent_task_id` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.phase` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeWaitFreezesDetail.reason` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.reco_ids` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.roi` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.task_id` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.context:ContextEventSink.NodeWaitFreezesDetail.task_parent` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.NodeWaitFreezesDetail.wf_id` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.context:ContextEventSink.on_context_task` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.on_node_action_node` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.on_node_pipeline_node` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
 | `maa.context:ContextEventSink.on_node_recognition_node` | binding-api | `source/binding/Python/maa/context.py` | [5.0.4](./5.0.4/index.md) |  |
+| `maa.context:ContextEventSink.on_node_transition` | binding-api | `source/binding/Python/maa/context.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.context:ContextEventSink.on_node_wait_freezes` | binding-api | `source/binding/Python/maa/context.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.context:ContextEventSink.on_raw_notification` | binding-api | `source/binding/Python/maa/context.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.controller:AdbController.__init__` | binding-api | `source/binding/Python/maa/controller.py` | ≤ 5.0.0 | [5.4.0](./5.4.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
@@ -1665,6 +1906,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.controller:CustomController.__init__` | binding-api | `source/binding/Python/maa/controller.py` | ≤ 5.0.0 | [5.4.0](./5.4.0/index.md) modified |
 | `maa.controller:CustomController.c_handle` | binding-api | `source/binding/Python/maa/controller.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.controller:CustomController.connected` | binding-api | `source/binding/Python/maa/controller.py` | [5.4.0](./5.4.0/index.md) |  |
+| `maa.controller:CustomController.from_library` | binding-api | `source/binding/Python/maa/controller.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.controller:CustomController.get_custom_info` | binding-api | `source/binding/Python/maa/controller.py` | [5.8.0](./5.8.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
 | `maa.controller:CustomController.inactive` | binding-api | `source/binding/Python/maa/controller.py` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.controller:CustomController.relative_move` | binding-api | `source/binding/Python/maa/controller.py` | [5.10.0](./5.10.0/index.md) |  |
@@ -1695,6 +1937,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.custom_recognition:CustomRecognition.c_handle` | binding-api | `source/binding/Python/maa/custom_recognition.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.define:ActionDetail.action` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.3.1](./5.3.1/index.md) modified |
 | `maa.define:ActionDetail.raw_detail` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
+| `maa.define:ActionEnum.BindTarget` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:ActionEnum.KeyDown` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ActionEnum.KeyUp` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ActionEnum.Scroll` | binding-api | `source/binding/Python/maa/define.py` | [5.3.0](./5.3.0/index.md) |  |
@@ -1702,13 +1945,16 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:ActionEnum.TouchDown` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ActionEnum.TouchMove` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ActionEnum.TouchUp` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
-| `maa.define:ActionResult` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.3.0](./5.3.0/index.md) modified, [5.3.1](./5.3.1/index.md) modified |
-| `maa.define:ActionResultDict` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.2.1](./5.2.1/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [5.3.1](./5.3.1/index.md) modified |
+| `maa.define:ActionResult` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.3.0](./5.3.0/index.md) modified, [5.3.1](./5.3.1/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
+| `maa.define:ActionResultDict` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.2.1](./5.2.1/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [5.3.1](./5.3.1/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
 | `maa.define:AlgorithmEnum.And` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:AlgorithmEnum.Or` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:AlgorithmResultDict` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.3.1](./5.3.1/index.md) modified |
 | `maa.define:AndRecognitionResult` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:AndRecognitionResult.sub_results` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) | [5.11.0](./5.11.0/index.md) modified |
+| `maa.define:BindTargetActionResult` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.define:BindTargetActionResult.bind_timeout` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.define:BindTargetActionResult.win32` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:ClickActionResult.contact` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ClickActionResult.pressure` | binding-api | `source/binding/Python/maa/define.py` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.define:ClickKeyActionResult.keycode` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
@@ -1720,6 +1966,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:MaaCtrlOptionEnum.MouseLockFollow` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.define:MaaCtrlOptionEnum.ScreenshotResizeMethod` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.define:MaaCtrlOptionEnum.ScreenshotTargetExpand` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
+| `maa.define:MaaCustomControllerCallbacks.ABI_VERSION` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaCustomControllerCallbacks.ConnectedFunc` | binding-api | `source/binding/Python/maa/define.py` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.define:MaaCustomControllerCallbacks.GetInfoFunc` | binding-api | `source/binding/Python/maa/define.py` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.define:MaaCustomControllerCallbacks.InactiveFunc` | binding-api | `source/binding/Python/maa/define.py` | [5.8.0](./5.8.0/index.md) |  |
@@ -1768,8 +2015,12 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:MaaGamepadTypeEnum` | binding-api | `source/binding/Python/maa/define.py` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.define:MaaGamepadTypeEnum.DualShock4` | binding-api | `source/binding/Python/maa/define.py` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.define:MaaGamepadTypeEnum.Xbox360` | binding-api | `source/binding/Python/maa/define.py` | [5.4.0](./5.4.0/index.md) |  |
+| `maa.define:MaaGlobalOptionEnum.CaptureConfig` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaGlobalOptionEnum.DrawQuality` | binding-api | `source/binding/Python/maa/define.py` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.define:MaaGlobalOptionEnum.RecoImageCacheBytes` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaGlobalOptionEnum.RecoImageCacheLimit` | binding-api | `source/binding/Python/maa/define.py` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.define:MaaGlobalOptionEnum.RecoImageDraws` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.define:MaaGlobalOptionEnum.RecoImageRaw` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaGlobalOptionEnum.SaveOnError` | binding-api | `source/binding/Python/maa/define.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.define:MaaIOSConnectionMethod` | binding-api | `source/binding/Python/maa/define.py` | [5.16.0](./5.16.0/index.md) |  |
 | `maa.define:MaaIOSConnectionMethodEnum` | binding-api | `source/binding/Python/maa/define.py` | [5.16.0](./5.16.0/index.md) |  |
@@ -1797,6 +2048,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:MaaLinuxScreencapMethodEnum.ExtImage` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.define:MaaLinuxScreencapMethodEnum.Null` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.define:MaaLinuxScreencapMethodEnum.PipeWire` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
+| `maa.define:MaaLinuxScreencapMethodEnum.Weston` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaLinuxScreencapMethodEnum.Wlr` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.define:MaaMacOSInputMethod` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.define:MaaMacOSInputMethodEnum` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
@@ -1811,6 +2063,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:MaaMacOSScreencapMethodEnum` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.define:MaaMacOSScreencapMethodEnum.Null` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.define:MaaMacOSScreencapMethodEnum.ScreenCaptureKit` | binding-api | `source/binding/Python/maa/define.py` | [5.10.0](./5.10.0/index.md) |  |
+| `maa.define:MaaResOptionEnum.WeChatOCR` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.define:MaaStatusEnum.cancelled` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:MaaToolkitGamescopeInstanceHandle` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.define:MaaToolkitGamescopeInstanceListHandle` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
 | `maa.define:MaaToolkitPortalHelperHandle` | binding-api | `source/binding/Python/maa/define.py` | [5.13.0](./5.13.0/index.md) |  |
@@ -1849,6 +2103,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.define:ShellActionResult.shell_timeout` | binding-api | `source/binding/Python/maa/define.py` | [5.8.0](./5.8.0/index.md) |  |
 | `maa.define:ShellActionResult.success` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:ShellActionResult.timeout` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) | [5.8.0](./5.8.0/index.md) removed |
+| `maa.define:Status.cancelled` | binding-api | `source/binding/Python/maa/define.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.define:SwipeActionResult.contact` | binding-api | `source/binding/Python/maa/define.py` | [5.3.1](./5.3.1/index.md) |  |
 | `maa.define:SwipeActionResult.duration` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.define:SwipeActionResult.end` | binding-api | `source/binding/Python/maa/define.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
@@ -1875,6 +2130,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.event_sink:EventSink` | binding-api | `source/binding/Python/maa/event_sink.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.event_sink:EventSink.c_callback` | binding-api | `source/binding/Python/maa/event_sink.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.event_sink:EventSink.on_unknown_notification` | binding-api | `source/binding/Python/maa/event_sink.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
+| `maa.event_sink:NotificationType.Cancelled` | binding-api | `source/binding/Python/maa/event_sink.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.job:Job.__init__` | binding-api | `source/binding/Python/maa/job.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.job:JobWithResult` | binding-api | `source/binding/Python/maa/job.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.job:JobWithResult.__init__` | binding-api | `source/binding/Python/maa/job.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
@@ -1897,8 +2153,9 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.library:Library.toolkit_libpath` | binding-api | `source/binding/Python/maa/library.py` | [5.11.0](./5.11.0/index.md) |  |
 | `maa.library:Library.version` | binding-api | `source/binding/Python/maa/library.py` | ≤ 5.0.0 | [5.3.2](./5.3.2/index.md) modified |
 | `maa.pipeline:JAction.type` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
-| `maa.pipeline:JActionParam` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified |
+| `maa.pipeline:JActionParam` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.1.0](./5.1.0/index.md) modified, [5.3.0](./5.3.0/index.md) modified, [5.8.0](./5.8.0/index.md) modified, [6.0.0](./6.0.0/index.md) modified |
 | `maa.pipeline:JActionType` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.2.0](./5.2.0/index.md) |  |
+| `maa.pipeline:JActionType.BindTarget` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JActionType.Click` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.2.0](./5.2.0/index.md) |  |
 | `maa.pipeline:JActionType.ClickKey` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.2.0](./5.2.0/index.md) |  |
 | `maa.pipeline:JActionType.Command` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.2.0](./5.2.0/index.md) |  |
@@ -1923,8 +2180,12 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JAnd` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.pipeline:JAnd.all_of` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JAnd.box_index` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.pipeline:JBindTarget` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.pipeline:JBindTarget.bind_timeout` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.pipeline:JBindTarget.win32` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JClick.pressure` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.pipeline:JClick.target` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
+| `maa.pipeline:JClick.target_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JClick.target_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JClickKey.key` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JColorMatch.connected` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
@@ -1960,6 +2221,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JLongPress.duration` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JLongPress.pressure` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.4.0](./5.4.0/index.md) |  |
 | `maa.pipeline:JLongPress.target` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
+| `maa.pipeline:JLongPress.target_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JLongPress.target_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JLongPressKey.duration` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JLongPressKey.key` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
@@ -1982,6 +2244,8 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JNodeAttr.jump_back` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.1.0](./5.1.0/index.md) | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JNodeAttr.name` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.pipeline:JOCR.color_filter` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.8.0](./5.8.0/index.md) |  |
+| `maa.pipeline:JOCR.condition` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.pipeline:JOCR.engine` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JOCR.expected` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JOCR.index` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JOCR.model` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
@@ -2013,6 +2277,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JPipelineData.repeat_wait_freezes` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.pipeline:JPipelineData.timeout` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JPipelineParser.parse_pipeline_data` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
+| `maa.pipeline:JPointMethod` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JRecognition.type` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JRecognitionParam` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.3.0](./5.3.0/index.md) modified |
 | `maa.pipeline:JRecognitionType` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.2.0](./5.2.0/index.md) |  |
@@ -2035,16 +2300,19 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JScroll.dx` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.pipeline:JScroll.dy` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.pipeline:JScroll.target` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.5.0](./5.5.0/index.md) |  |
+| `maa.pipeline:JScroll.target_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JScroll.target_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.5.0](./5.5.0/index.md) |  |
 | `maa.pipeline:JShell` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.pipeline:JShell.cmd` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.pipeline:JShell.shell_timeout` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.7.2](./5.7.2/index.md) |  |
 | `maa.pipeline:JShell.timeout` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.3.0](./5.3.0/index.md) | [5.7.2](./5.7.2/index.md) removed |
 | `maa.pipeline:JSwipe.begin` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
+| `maa.pipeline:JSwipe.begin_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JSwipe.begin_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JSwipe.duration` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JSwipe.end` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JSwipe.end_hold` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
+| `maa.pipeline:JSwipe.end_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JSwipe.end_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
 | `maa.pipeline:JSwipe.only_hover` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JSwipe.pressure` | binding-api | `source/binding/Python/maa/pipeline.py` | [5.4.0](./5.4.0/index.md) |  |
@@ -2061,6 +2329,7 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JTouch.contact` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JTouch.pressure` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JTouch.target` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
+| `maa.pipeline:JTouch.target_method` | binding-api | `source/binding/Python/maa/pipeline.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.pipeline:JTouch.target_offset` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JTouchUp.contact` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JWaitFreezes.method` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
@@ -2071,12 +2340,14 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.pipeline:JWaitFreezes.time` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.pipeline:JWaitFreezes.timeout` | binding-api | `source/binding/Python/maa/pipeline.py` | ≤ 5.0.0 | [5.2.0](./5.2.0/index.md) modified |
 | `maa.resource:Resource.__init__` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.4.0](./5.4.0/index.md) modified |
+| `maa.resource:Resource.configure_wechat_ocr` | binding-api | `source/binding/Python/maa/resource.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.resource:Resource.custom_action` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.resource:Resource.custom_action_list` | binding-api | `source/binding/Python/maa/resource.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.resource:Resource.custom_recognition` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.resource:Resource.custom_recognition_list` | binding-api | `source/binding/Python/maa/resource.py` | [5.1.0](./5.1.0/index.md) |  |
 | `maa.resource:Resource.get_default_action_param` | binding-api | `source/binding/Python/maa/resource.py` | [5.5.0](./5.5.0/index.md) |  |
 | `maa.resource:Resource.get_default_recognition_param` | binding-api | `source/binding/Python/maa/resource.py` | [5.5.0](./5.5.0/index.md) |  |
+| `maa.resource:Resource.get_load_detail` | binding-api | `source/binding/Python/maa/resource.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.resource:Resource.get_node_data` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.resource:Resource.override_next` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.resource:Resource.override_pipeline` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
@@ -2086,17 +2357,28 @@ Every declared element that changed in at least one release pair, with the relea
 | `maa.resource:Resource.use_coreml` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.14.3](./5.14.3/index.md) deprecated |
 | `maa.resource:Resource.use_ncnn` | binding-api | `source/binding/Python/maa/resource.py` | [5.15.0](./5.15.0/index.md) |  |
 | `maa.resource:Resource.use_webgpu` | binding-api | `source/binding/Python/maa/resource.py` | [5.14.3](./5.14.3/index.md) |  |
+| `maa.resource:ResourceEventSink.ResourceLoadingDetail.errors` | binding-api | `source/binding/Python/maa/resource.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.resource:ResourceEventSink.ResourceLoadingDetail.status` | binding-api | `source/binding/Python/maa/resource.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.resource:ResourceEventSink.ResourceLoadingDetail.type` | binding-api | `source/binding/Python/maa/resource.py` | [5.3.0](./5.3.0/index.md) |  |
 | `maa.resource:ResourceEventSink.on_raw_notification` | binding-api | `source/binding/Python/maa/resource.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.tasker:Tasker.__init__` | binding-api | `source/binding/Python/maa/tasker.py` | ≤ 5.0.0 | [5.4.0](./5.4.0/index.md) modified |
+| `maa.tasker:Tasker.flush_plugins` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.tasker:Tasker.get_plugin_list` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.tasker:Tasker.get_recognition_image_status` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.tasker:Tasker.get_wait_freezes_detail` | binding-api | `source/binding/Python/maa/tasker.py` | [5.10.0](./5.10.0/index.md) |  |
 | `maa.tasker:Tasker.override_pipeline` | binding-api | `source/binding/Python/maa/tasker.py` | [5.5.0](./5.5.0/index.md) | [5.11.0](./5.11.0/index.md) modified |
 | `maa.tasker:Tasker.post_action` | binding-api | `source/binding/Python/maa/tasker.py` | [5.2.0](./5.2.0/index.md) | [5.3.2](./5.3.2/index.md) modified, [5.5.0](./5.5.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
 | `maa.tasker:Tasker.post_recognition` | binding-api | `source/binding/Python/maa/tasker.py` | [5.2.0](./5.2.0/index.md) | [5.5.0](./5.5.0/index.md) modified |
 | `maa.tasker:Tasker.post_task` | binding-api | `source/binding/Python/maa/tasker.py` | ≤ 5.0.0 | [5.5.0](./5.5.0/index.md) modified, [5.11.0](./5.11.0/index.md) modified |
+| `maa.tasker:Tasker.set_capture_config` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.tasker:Tasker.set_draw_quality` | binding-api | `source/binding/Python/maa/tasker.py` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.tasker:Tasker.set_reco_image_cache_bytes` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.tasker:Tasker.set_reco_image_cache_limit` | binding-api | `source/binding/Python/maa/tasker.py` | [5.3.0](./5.3.0/index.md) |  |
+| `maa.tasker:Tasker.set_reco_image_draws` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.tasker:Tasker.set_reco_image_raw` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.tasker:Tasker.set_save_on_error` | binding-api | `source/binding/Python/maa/tasker.py` | [5.1.0](./5.1.0/index.md) |  |
+| `maa.tasker:Tasker.shutdown_plugins` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
+| `maa.tasker:TaskerEventSink.TaskerTaskDetail.reason` | binding-api | `source/binding/Python/maa/tasker.py` | [6.0.0](./6.0.0/index.md) |  |
 | `maa.tasker:TaskerEventSink.on_raw_notification` | binding-api | `source/binding/Python/maa/tasker.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.tasker:TaskerEventSink.on_tasker_task` | binding-api | `source/binding/Python/maa/tasker.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |
 | `maa.toolkit:AdbDevice.config` | binding-api | `source/binding/Python/maa/toolkit.py` | ≤ 5.0.0 | [5.11.0](./5.11.0/index.md) modified |

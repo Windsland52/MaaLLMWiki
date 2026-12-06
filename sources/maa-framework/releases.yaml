@@ -228,6 +228,10 @@ releases:
   tag: v5.16.1
   commit: ea944bd7b75f649851dc4807295966b3676bc821
   released_at: '2026-11-13'
+- version: 6.0.0
+  tag: v6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  released_at: '2026-12-06'
 prereleases:
 - version: 5.0.0-alpha.1
   tag: v5.0.0-alpha.1
@@ -614,3 +618,28 @@ prereleases:
   commit: a0ae79a9d28cba8f4efe4e841899964391cbb146
   released_at: '2026-11-05'
   included_in: 5.16.0
+- version: 6.0.0-alpha.1
+  tag: v6.0.0-alpha.1
+  commit: f498555e09526f200c8840d6eecce9c30e942ec4
+  released_at: '2026-11-14'
+  included_in: 6.0.0
+- version: 6.0.0-beta.1
+  tag: v6.0.0-beta.1
+  commit: 12df52b7ed87eb8e2c6a6f43a9fd2da8e420544c
+  released_at: '2026-11-17'
+  included_in: 6.0.0
+- version: 6.0.0-beta.2
+  tag: v6.0.0-beta.2
+  commit: 63db726d231e42b4769af679ab124a8a1b729612
+  released_at: '2026-11-17'
+  included_in: 6.0.0
+- version: 6.0.0-beta.3
+  tag: v6.0.0-beta.3
+  commit: 86853d162fe581611432f63087b0a432898bb95b
+  released_at: '2026-11-18'
+  included_in: 6.0.0
+- version: 6.0.0-beta.4
+  tag: v6.0.0-beta.4
+  commit: 0f3e71dbbcbec66c7978cc7d191c147965193b4a
+  released_at: '2026-12-03'
+  included_in: 6.0.0

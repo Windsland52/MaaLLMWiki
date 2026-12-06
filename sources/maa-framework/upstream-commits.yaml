@@ -7282,3 +7282,620 @@ commits:
   path_count: 1
   paths:
   - source/MaaFramework/Global/PluginMgr.cpp
+- version: 6.0.0
+  commit: a6fe6fdc391ee34290e3ec3344580d15e795a3b6
+  subject: 'feat: maintain compressed logs after task completion (#1621)'
+  pull_request: 1621
+  path_count: 5
+  paths:
+  - docs/en_us/5.1-Troubleshooting.md
+  - docs/zh_cn/5.1-问题反馈.md
+  - source/MaaFramework/Tasker/Tasker.cpp
+  - source/MaaUtils
+  - test/python/test_log_maintenance.py
+- version: 6.0.0
+  commit: f0d81cf3e79602fd58c633f3ac870585cb34bba4
+  subject: 'feat: add WeChatOCR with automatic local runtime discovery (#1619)'
+  pull_request: 1619
+  path_count: 37
+  paths:
+  - CMakeLists.txt
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+  - include/MaaFramework/MaaDef.h
+  - source/MaaFramework/Resource/OCRResMgr.cpp
+  - source/MaaFramework/Resource/OCRResMgr.h
+  - source/MaaFramework/Resource/PipelineDumper.cpp
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaFramework/Resource/PipelineTypesV2.h
+  - source/MaaFramework/Resource/ResourceMgr.cpp
+  - source/MaaFramework/Resource/ResourceMgr.h
+  - source/MaaFramework/Resource/WeChatOCRABI.h
+  - source/MaaFramework/Resource/WeChatOCRSession.cpp
+  - source/MaaFramework/Resource/WeChatOCRSession.h
+  - source/MaaFramework/Task/Component/Recognizer.cpp
+  - source/MaaFramework/Task/PipelineTask.cpp
+  - source/MaaFramework/Vision/OCRSession.h
+  - source/MaaFramework/Vision/OCRer.cpp
+  - source/MaaFramework/Vision/OCRer.h
+  - source/MaaFramework/Vision/VisionTypes.h
+- version: 6.0.0
+  commit: 8c3e17946d45bf3007cdadcd066af98dbbbb9cf3
+  subject: 'feat(MaaToolkit): 从 VBox 配置发现模拟器 ADB 地址 (#1620)'
+  pull_request: 1620
+  path_count: 17
+  paths:
+  - .github/workflows/test.yml
+  - 3rdparty/include/rapidxml/LICENSE_1_0.txt
+  - 3rdparty/include/rapidxml/README.md
+  - 3rdparty/include/rapidxml/rapidxml.hpp
+  - CMakeLists.txt
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - source/MaaToolkit/AdbDevice/AdbDeviceFinder.cpp
+  - source/MaaToolkit/AdbDevice/AdbDeviceFinder.h
+  - source/MaaToolkit/AdbDevice/AdbDeviceSerial.h
+  - source/MaaToolkit/AdbDevice/AdbDeviceWin32Finder.cpp
+  - source/MaaToolkit/AdbDevice/AdbDeviceWin32Finder.h
+  - source/MaaToolkit/AdbDevice/VBoxConfig.h
+  - source/MaaToolkit/AdbDevice/VBoxConfigDiscovery.h
+  - source/MaaToolkit/CMakeLists.txt
+  - test/toolkit_vbox/CMakeLists.txt
+  - test/toolkit_vbox/vbox_config_test.cpp
+- version: 6.0.0
+  commit: f498555e09526f200c8840d6eecce9c30e942ec4
+  subject: 'feat: add runtime observation APIs for plugins and tooling (#1622)'
+  pull_request: 1622
+  path_count: 88
+  paths:
+  - .github/workflows/test.yml
+  - 3rdparty/include/MaaPlugin/MaaPluginAPI.h
+  - CMakeLists.txt
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/en_us/2.3-CallbackProtocol.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - docs/zh_cn/2.3-回调协议.md
+  - include/MaaFramework/Global/MaaGlobal.h
+  - include/MaaFramework/Instance/MaaResource.h
+  - include/MaaFramework/Instance/MaaTasker.h
+  - include/MaaFramework/MaaDef.h
+  - include/MaaFramework/MaaMsg.h
+  - source/Common/MaaResource.cpp
+  - source/Common/MaaTasker.cpp
+  - source/MaaAgentClient/Client/AgentClient.cpp
+  - source/MaaAgentClient/Client/AgentClient.h
+  - source/MaaAgentServer/API/MaaAgentServerNotImpl.cpp
+  - source/MaaAgentServer/RemoteInstance/RemoteResource.cpp
+  - source/MaaAgentServer/RemoteInstance/RemoteResource.h
+  - source/MaaAgentServer/RemoteInstance/RemoteTasker.cpp
+- version: 6.0.0
+  commit: 868d4bdb38085bcf936de865df1c37318c957331
+  subject: 'fix: preserve diagnostics when package publishing fails'
+  path_count: 1
+  paths:
+  - .github/workflows/release.yml
+- version: 6.0.0
+  commit: 218bfabcc502bc5e152af36bceebe016792d9686
+  subject: 'chore: autopublish Sat Nov 14 23:06:53 UTC 2026'
+  path_count: 13
+  paths:
+  - source/MaaAgentClient/Client/AgentClient.cpp
+  - source/MaaFramework/Controller/ControllerAgent.cpp
+  - source/MaaFramework/Global/PluginMgr.cpp
+  - source/MaaFramework/Resource/PipelineChecker.cpp
+  - source/MaaFramework/Resource/PipelineResMgr.cpp
+  - source/MaaFramework/Resource/ResourceMgr.cpp
+  - source/MaaFramework/Resource/WeChatOCRSession.cpp
+  - source/MaaFramework/Task/TaskBase.cpp
+  - source/MaaFramework/Tasker/Tasker.cpp
+  - source/MaaFramework/Vision/OCRer.cpp
+  - test/pipeline/module/RuntimeCache.cpp
+  - test/pipeline/module/RuntimeEvents.cpp
+  - test/plugin/fixture.cpp
+- version: 6.0.0
+  commit: 758050e969abfb8383a2d02dface0c84e03c4d17
+  subject: 'fix(linux): clean up untransferred Portal resources (#1617)'
+  pull_request: 1617
+  path_count: 25
+  paths:
+  - CMakeLists.txt
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - source/MaaLinuxControlUnit/Manager/LinuxControlUnitMgr.cpp
+  - source/MaaLinuxControlUnit/Manager/LinuxControlUnitMgr.h
+  - source/MaaToolkit/API/MaaToolkitPortal.cpp
+  - source/MaaToolkit/Portal/PortalHelper.cpp
+  - source/MaaToolkit/Portal/PortalHelper.h
+  - test/linux_test/CMakeLists.txt
+  - test/linux_test/README.md
+  - test/linux_test/manager_cleanup/CMakeLists.txt
+  - test/linux_test/manager_cleanup/support/Backends.h
+  - test/linux_test/manager_cleanup/support/Input/EiInput.h
+  - test/linux_test/manager_cleanup/support/Input/NoneInput.h
+  - test/linux_test/manager_cleanup/support/Input/UInput.h
+  - test/linux_test/manager_cleanup/support/Input/WlrInput.h
+  - test/linux_test/manager_cleanup/support/MaaUtils/Logger.h
+  - test/linux_test/manager_cleanup/support/Screencap/NoneScreencap.h
+  - test/linux_test/manager_cleanup/support/Screencap/PipeWireScreencap.h
+  - test/linux_test/manager_cleanup/support/Screencap/WlrScreencap.h
+- version: 6.0.0
+  commit: 07354c4e2e09a43e7edc12b8cb377d9137e1f584
+  subject: 'feat(adb): 新增 ModAVDExtras 截图与输入（ModAVD） (#1624)'
+  pull_request: 1624
+  path_count: 16
+  paths:
+  - docs/en_us/2.4-ControlMethods.md
+  - docs/zh_cn/2.4-控制方式说明.md
+  - include/MaaFramework/MaaDef.h
+  - source/MaaAdbControlUnit/CMakeLists.txt
+  - source/MaaAdbControlUnit/EmulatorExtras/ModAVDExtras.cpp
+  - source/MaaAdbControlUnit/EmulatorExtras/ModAVDExtras.h
+  - source/MaaAdbControlUnit/Manager/InputAgent.cpp
+  - source/MaaAdbControlUnit/Manager/InputAgent.h
+  - source/MaaAdbControlUnit/Manager/ScreencapAgent.cpp
+  - source/MaaAdbControlUnit/Manager/ScreencapAgent.h
+  - source/MaaToolkit/AdbDevice/AdbDeviceFinder.cpp
+  - source/MaaToolkit/AdbDevice/AdbDeviceFinder.h
+  - source/MaaToolkit/AdbDevice/AdbDeviceWin32Finder.cpp
+  - source/MaaToolkit/AdbDevice/AdbDeviceWin32Finder.h
+  - source/binding/NodeJS/src/apis/constant.d.ts
+  - source/binding/Python/maa/define.py
+- version: 6.0.0
+  commit: 8a1b97806947bb2b9707a292cca658238253d612
+  subject: 'chore: autopublish Mon Nov 16 23:06:46 UTC 2026'
+  path_count: 6
+  paths:
+  - source/MaaToolkit/Portal/PortalHelper.cpp
+  - test/linux_test/manager_cleanup/support/Backends.h
+  - test/linux_test/manager_cleanup/support/MaaUtils/Logger.h
+  - test/linux_test/manager_cleanup_test.cpp
+  - test/linux_test/portal_cleanup/logging/MaaUtils/Logger.h
+  - test/linux_test/portal_fd_test.cpp
+- version: 6.0.0
+  commit: 1a3a1193cd7d48462c99849974380b7f03d55b7b
+  subject: 'fix: preserve OCR batch inference with a four-ROI threshold (#1626)'
+  pull_request: 1626
+  path_count: 25
+  paths:
+  - .github/workflows/test.yml
+  - .gitignore
+  - source/MaaFramework/Resource/FastDeployOCRSession.cpp
+  - source/MaaFramework/Resource/FastDeployOCRSession.h
+  - source/MaaFramework/Task/Component/Recognizer.cpp
+  - source/MaaFramework/Task/Component/Recognizer.h
+  - source/MaaFramework/Task/PipelineTask.cpp
+  - source/MaaFramework/Task/PipelineTask.h
+  - source/MaaFramework/Vision/InferenceCache.hpp
+  - source/MaaFramework/Vision/OCRSession.h
+  - source/MaaFramework/Vision/OCRer.cpp
+  - source/MaaFramework/Vision/OCRer.h
+  - test/TestingDataSet
+  - test/ocr_regression/validate_corpus.py
+  - test/pipeline/CMakeLists.txt
+  - test/pipeline/main.cpp
+  - test/pipeline/module/BatchOcrRepro.cpp
+  - test/pipeline/module/BatchOcrRepro.h
+  - test/pipeline/module/OCRCache.cpp
+  - test/pipeline/module/OCRCache.h
+- version: 6.0.0
+  commit: 91b7940e45b22f9d8e9d99d25204ce21d5f1f530
+  subject: 'chore: update OCR test submodule to merged dataset main (#1627)'
+  pull_request: 1627
+  path_count: 1
+  paths:
+  - test/TestingDataSet
+- version: 6.0.0
+  commit: c22be1fd081e4a1d61391380004cfa837c237b5c
+  subject: 'refactor: align OCR batching with vision class conventions (#1628)'
+  pull_request: 1628
+  path_count: 20
+  paths:
+  - source/MaaFramework/Resource/FastDeployOCRSession.cpp
+  - source/MaaFramework/Resource/FastDeployOCRSession.h
+  - source/MaaFramework/Resource/NcnnOCRSession.cpp
+  - source/MaaFramework/Resource/NcnnOCRSession.h
+  - source/MaaFramework/Resource/WeChatOCRSession.h
+  - source/MaaFramework/Task/Component/Recognizer.cpp
+  - source/MaaFramework/Task/Component/Recognizer.h
+  - source/MaaFramework/Task/PipelineTask.cpp
+  - source/MaaFramework/Task/PipelineTask.h
+  - source/MaaFramework/Task/TaskBase.h
+  - source/MaaFramework/Vision/OCRBatcher.cpp
+  - source/MaaFramework/Vision/OCRBatcher.h
+  - source/MaaFramework/Vision/OCRSession.h
+  - source/MaaFramework/Vision/OCRTypes.h
+  - source/MaaFramework/Vision/OCRUtils.hpp
+  - source/MaaFramework/Vision/OCRer.cpp
+  - source/MaaFramework/Vision/OCRer.h
+  - test/ocr_regression/validate_corpus.py
+  - test/pipeline/CMakeLists.txt
+  - test/pipeline/module/OCRCache.cpp
+- version: 6.0.0
+  commit: 5883ad7c030aefcc5f468162e0575572f3df6fc9
+  subject: 'docs(context): 说明 wait_freezes 默认目标与全屏等待方式 (#1629)'
+  pull_request: 1629
+  path_count: 4
+  paths:
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - source/binding/NodeJS/src/apis/context.d.ts
+  - source/binding/Python/maa/context.py
+- version: 6.0.0
+  commit: 12df52b7ed87eb8e2c6a6f43a9fd2da8e420544c
+  subject: 'feat(ocr): 支持正则捕获组的数值比较 (#1630)'
+  pull_request: 1630
+  path_count: 19
+  paths:
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+  - source/MaaFramework/Resource/PipelineDumper.cpp
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaFramework/Resource/PipelineTypesV2.h
+  - source/MaaFramework/Vision/OCRCondition.cpp
+  - source/MaaFramework/Vision/OCRCondition.h
+  - source/MaaFramework/Vision/OCRer.cpp
+  - source/MaaFramework/Vision/VisionTypes.h
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+  - source/binding/Python/maa/pipeline.py
+  - test/pipeline/CMakeLists.txt
+  - test/pipeline/main.cpp
+  - test/pipeline/module/OCRCondition.cpp
+  - test/pipeline/module/OCRCondition.h
+  - test/python/pipeline_test.py
+  - test/python/test_pipeline_contract.py
+  - test/python/test_schema_contract.py
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: 63db726d231e42b4769af679ab124a8a1b729612
+  subject: 'fix: 公开 ControlUnit SDK 并独立公共接口库 (#1631)'
+  pull_request: 1631
+  path_count: 30
+  paths:
+  - CMakeLists.txt
+  - cmake/MaaFrameworkConfig.cmake.in
+  - include/MaaControlUnit/ControlUnitAPI.h
+  - include/MaaControlUnit/IOSControlUnitAPI.h
+  - include/MaaControlUnit/IOSDeviceAPI.h
+  - include/MaaControlUnit/MaaControlUnitAPI.h
+  - source/CMakeLists.txt
+  - source/ControlUnitCommon/ControlUnitAPI.cpp
+  - source/LibraryHolder/CMakeLists.txt
+  - source/LibraryHolder/ControlUnit/ControlUnit.cpp
+  - source/MaaAdbControlUnit/CMakeLists.txt
+  - source/MaaAndroidNativeControlUnit/CMakeLists.txt
+  - source/MaaCustomControlUnit/CMakeLists.txt
+  - source/MaaDbgControlUnit/CMakeLists.txt
+  - source/MaaGamepadControlUnit/CMakeLists.txt
+  - source/MaaIOSControlUnit/API/IOSDeviceAPI.cpp
+  - source/MaaIOSControlUnit/CMakeLists.txt
+  - source/MaaLinuxControlUnit/CMakeLists.txt
+  - source/MaaMacOSControlUnit/CMakeLists.txt
+  - source/MaaPlayCoverControlUnit/CMakeLists.txt
+- version: 6.0.0
+  commit: 1724528b36dea03ba392f08c5f825d72dcb32b2a
+  subject: 'chore: autopublish Tue Nov 17 23:07:17 UTC 2026'
+  path_count: 6
+  paths:
+  - source/MaaFramework/Vision/InferenceCache.hpp
+  - source/MaaFramework/Vision/OCRTypes.h
+  - test/package/MaaCustomControlUnit.cpp
+  - test/pipeline/module/OCRCache.cpp
+  - test/pipeline/module/OCRCondition.cpp
+  - test/pipeline/module/OCRRegression.cpp
+- version: 6.0.0
+  commit: 86853d162fe581611432f63087b0a432898bb95b
+  subject: 'fix: 隐藏 MaaControlUnit 静态链接的 libc++，避免控制单元混用两份运行时 (#1632)'
+  pull_request: 1632
+  path_count: 1
+  paths:
+  - source/CMakeLists.txt
+- version: 6.0.0
+  commit: 366b5535a636283bba474afca0db974e4d91432e
+  subject: 'fix(win32): preserve child HWND when no popup is active (#1644)'
+  pull_request: 1644
+  path_count: 1
+  paths:
+  - source/MaaWin32ControlUnit/Input/MessageInput.cpp
+- version: 6.0.0
+  commit: bb5ea41b9cfe71dd128b740c9375f94bc0d6585f
+  subject: 'docs: 移除超过三个月未更新的应用程序'
+  path_count: 2
+  paths:
+  - README.md
+  - README_en.md
+- version: 6.0.0
+  commit: e4104a99742d8ce13f74e2f2f1612fa7e453375f
+  subject: 'docs: 社区项目列表新增 MaaEOV 衍生版（异象回声） (#1650)'
+  pull_request: 1650
+  path_count: 2
+  paths:
+  - README.md
+  - README_en.md
+- version: 6.0.0
+  commit: 930dca78fcf0e5ca1d0fd892ae4f363cf0727650
+  subject: 'fix: 修复 MuMu 转屏重连时重复释放共享连接 (#1651)'
+  pull_request: 1651
+  path_count: 2
+  paths:
+  - source/MaaAdbControlUnit/EmulatorExtras/MuMuPlayerExtras.cpp
+  - source/MaaAdbControlUnit/EmulatorExtras/MuMuPlayerExtras.h
+- version: 6.0.0
+  commit: 2c0570b3c8dc054b92c1cc6e6325c401c8be01e0
+  subject: 'docs: 社区项目列表新增 MDA (#1653)'
+  pull_request: 1653
+  path_count: 2
+  paths:
+  - README.md
+  - README_en.md
+- version: 6.0.0
+  commit: 8f1cf2523d8175e79f11369abeb0740e506967e2
+  subject: 'fix(win32): 游戏自有窗口在前台时不再强制切换前台 (#1646)'
+  pull_request: 1646
+  path_count: 2
+  paths:
+  - source/MaaWin32ControlUnit/Base/ForegroundUtils.h
+  - source/MaaWin32ControlUnit/Input/InterceptionInput.cpp
+- version: 6.0.0
+  commit: ebc606feb3a4b43d87cb87f368ddf32c619b0e24
+  subject: 'feat(pipeline): 支持按动作选择矩形取点方式 (#1638)'
+  pull_request: 1638
+  path_count: 19
+  paths:
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+  - source/MaaFramework/Resource/PipelineDumper.cpp
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaFramework/Resource/PipelineTypes.h
+  - source/MaaFramework/Resource/PipelineTypesV2.h
+  - source/MaaFramework/Task/Component/Actuator.cpp
+  - source/MaaFramework/Task/Component/Actuator.h
+  - source/MaaFramework/Task/Component/PointSampling.hpp
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+  - source/binding/Python/maa/pipeline.py
+  - test/pipeline/main.cpp
+  - test/pipeline/module/PointSampling.cpp
+  - test/pipeline/module/PointSampling.h
+  - test/python/pipeline_test.py
+  - test/python/test_pipeline_contract.py
+  - test/schema/pipeline.schema.correct.json
+  - test/schema/pipeline.schema.error.json
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: 26e8782fbdd0fef99ee9e7773e431c45d3b2540e
+  subject: 'fix(controller): 正确派发多指途经点、终点停留与触点压力 (#1654)'
+  pull_request: 1654
+  path_count: 10
+  paths:
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+  - source/MaaFramework/Controller/ControllerAgent.cpp
+  - source/MaaFramework/Controller/ControllerAgent.h
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaFramework/Task/Component/Actuator.cpp
+  - source/binding/NodeJS/src/apis/pipeline.d.ts
+  - test/python/pipeline_test.py
+  - test/schema/pipeline.schema.error.json
+  - tools/pipeline.schema.json
+- version: 6.0.0
+  commit: b70f3010cdfe941d7a04c874b0304b1af71ac723
+  subject: 'feat: 支持从 PI 声明的动态库创建自定义控制器 (#1655)'
+  pull_request: 1655
+  path_count: 30
+  paths:
+  - 3rdparty/CMakeLists.txt
+  - 3rdparty/include/MaaPlugin/MaaCustomControllerPlugin.h
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/en_us/3.3-ProjectInterfaceV2.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - docs/zh_cn/3.3-ProjectInterfaceV2协议.md
+  - include/MaaFramework/Instance/MaaController.h
+  - include/MaaFramework/Instance/MaaCustomController.h
+  - source/LibraryHolder/CMakeLists.txt
+  - source/LibraryHolder/ControlUnit/CustomControllerLibrary.cpp
+  - source/MaaAgentServer/API/MaaAgentServerNotImpl.cpp
+  - source/MaaFramework/API/MaaFramework.cpp
+  - source/MaaUtils
+  - source/binding/NodeJS/src/apis/controller.cpp
+  - source/binding/NodeJS/src/apis/controller.d.ts
+  - source/binding/NodeJS/src/foundation/spec/quickjs/class.h
+  - source/binding/NodeJS/src/foundation/spec/quickjs/instric.impl.h
+  - source/binding/Python/maa/controller.py
+  - source/include/LibraryHolder/ControlUnit.h
+  - source/modules/MaaFramework.cppm
+- version: 6.0.0
+  commit: 0f3e71dbbcbec66c7978cc7d191c147965193b4a
+  subject: 'feat(linux): 新增 ExtImage 截图模式（ext-image-copy-capture-v1 协议） (#1649)'
+  pull_request: 1649
+  path_count: 34
+  paths:
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/en_us/2.4-ControlMethods.md
+  - docs/en_us/3.3-ProjectInterfaceV2.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - docs/zh_cn/2.4-控制方式说明.md
+  - docs/zh_cn/3.3-ProjectInterfaceV2协议.md
+  - include/MaaFramework/Instance/MaaController.h
+  - include/MaaFramework/MaaDef.h
+  - source/MaaLinuxControlUnit/Input/WlrInput.cpp
+  - source/MaaLinuxControlUnit/Input/WlrInput.h
+  - source/MaaLinuxControlUnit/Manager/LinuxControlUnitMgr.cpp
+  - source/MaaLinuxControlUnit/Screencap/ExtImageScreencap.cpp
+  - source/MaaLinuxControlUnit/Screencap/ExtImageScreencap.h
+  - source/MaaLinuxControlUnit/Screencap/WlrScreencap.cpp
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-foreign-toplevel-list-priv.c
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-foreign-toplevel-list-v1.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-capture-source-priv.c
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-capture-source-v1.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-copy-capture-priv.c
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-copy-capture-v1.h
+- version: 6.0.0
+  commit: 96bb22e490bb792b64e725cfd3f58111d8cf21b5
+  subject: 'fix(resource): 按字段叠加 Pipeline 默认值并在 clear 时重置 (#1662)'
+  pull_request: 1662
+  path_count: 3
+  paths:
+  - source/MaaFramework/Resource/DefaultPipelineMgr.cpp
+  - source/MaaFramework/Resource/ResourceMgr.cpp
+  - test/python/test_pipeline_contract.py
+- version: 6.0.0
+  commit: 4931f45c76797a30e2e77a5fe9a99e58879f0b65
+  subject: 'feat(linux): 支持 Weston 截图 (#1652)'
+  pull_request: 1652
+  path_count: 35
+  paths:
+  - .github/workflows/test.yml
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/en_us/2.4-ControlMethods.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - docs/zh_cn/2.4-控制方式说明.md
+  - include/MaaFramework/Instance/MaaController.h
+  - include/MaaFramework/MaaDef.h
+  - source/MaaLinuxControlUnit/Base/Config.h
+  - source/MaaLinuxControlUnit/Base/MemfdBuffer.cpp
+  - source/MaaLinuxControlUnit/Base/MemfdBuffer.h
+  - source/MaaLinuxControlUnit/Manager/LinuxControlUnitMgr.cpp
+  - source/MaaLinuxControlUnit/Screencap/ExtImageScreencap.cpp
+  - source/MaaLinuxControlUnit/Screencap/ShmFormat.h
+  - source/MaaLinuxControlUnit/Screencap/WestonScreencap.cpp
+  - source/MaaLinuxControlUnit/Screencap/WestonScreencap.h
+  - source/MaaLinuxControlUnit/Screencap/WlrScreencap.cpp
+  - source/MaaLinuxControlUnit/Wayland/Protocol/weston-output-capture-priv.c
+  - source/MaaLinuxControlUnit/Wayland/Protocol/weston-output-capture.h
+  - source/MaaLinuxControlUnit/Wayland/WaylandClient.cpp
+  - source/MaaLinuxControlUnit/Wayland/WaylandClient.h
+- version: 6.0.0
+  commit: f9ee027840f99f044317284367cd7f7625942ed6
+  subject: 'chore: autopublish Thu Dec  3 23:10:24 UTC 2026'
+  path_count: 16
+  paths:
+  - source/LibraryHolder/ControlUnit/CustomControllerLibrary.cpp
+  - source/MaaFramework/API/MaaFramework.cpp
+  - source/MaaFramework/Resource/DefaultPipelineMgr.cpp
+  - source/MaaLinuxControlUnit/Manager/LinuxControlUnitMgr.cpp
+  - source/MaaLinuxControlUnit/Screencap/ExtImageScreencap.cpp
+  - source/MaaLinuxControlUnit/Screencap/WestonScreencap.cpp
+  - source/MaaLinuxControlUnit/Screencap/WestonScreencap.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-foreign-toplevel-list-v1.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-capture-source-v1.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/ext-image-copy-capture-v1.h
+  - source/MaaLinuxControlUnit/Wayland/Protocol/weston-output-capture.h
+  - source/MaaLinuxControlUnit/Wayland/WaylandClient.cpp
+  - source/MaaLinuxControlUnit/Wayland/WaylandClient.h
+  - test/linux_test/ext_image_screencap_bench.cpp
+  - test/linux_test/wayland_e2e_test.cpp
+  - test/package/controller_plugin.cpp
+- version: 6.0.0
+  commit: 3ae9cfc92d2c4839813b726b9099cf83c37d97a9
+  subject: 'docs: 更新中英文示例中的回调和资源加载函数名 (#1667)'
+  pull_request: 1667
+  path_count: 4
+  paths:
+  - docs/en_us/2.3-CallbackProtocol.md
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/2.3-回调协议.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+- version: 6.0.0
+  commit: e18da02785ff0a9a7c5ccbc6af9570aa73288b41
+  subject: 'feat: 支持 Win32 控制器延迟绑定和 Pipeline 切换目标 (#1640)'
+  pull_request: 1640
+  path_count: 34
+  paths:
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/en_us/2.3-CallbackProtocol.md
+  - docs/en_us/3.1-PipelineProtocol.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - docs/zh_cn/2.3-回调协议.md
+  - docs/zh_cn/3.1-任务流水线协议.md
+  - include/MaaControlUnit/BindTargetParam.h
+  - include/MaaControlUnit/ControlUnitAPI.h
+  - include/MaaFramework/Instance/MaaController.h
+  - source/ControlUnitCommon/ControlUnitAPI.cpp
+  - source/MaaFramework/API/MaaFramework.cpp
+  - source/MaaFramework/Controller/ControllerAgent.cpp
+  - source/MaaFramework/Controller/ControllerAgent.h
+  - source/MaaFramework/Resource/PipelineDumper.cpp
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaFramework/Resource/PipelineParser.h
+  - source/MaaFramework/Resource/PipelineTypes.h
+  - source/MaaFramework/Resource/PipelineTypesV2.h
+  - source/MaaFramework/Resource/ResourceMgr.cpp
+  - source/MaaFramework/Task/Component/Actuator.cpp
+- version: 6.0.0
+  commit: 6149165d2cabc1078567a3ade667462598f264bc
+  subject: 'fix(controller): 冻结旧回调表布局并新增带长度的创建入口 (#1668)'
+  pull_request: 1668
+  path_count: 14
+  paths:
+  - docs/en_us/2.2-IntegratedInterfaceOverview.md
+  - docs/zh_cn/2.2-集成接口一览.md
+  - include/MaaFramework/Instance/MaaController.h
+  - include/MaaFramework/Instance/MaaCustomController.h
+  - source/LibraryHolder/ControlUnit/CustomControllerLibrary.cpp
+  - source/MaaAgentServer/API/MaaAgentServerNotImpl.cpp
+  - source/MaaFramework/API/MaaFramework.cpp
+  - source/binding/NodeJS/src/apis/controller.cpp
+  - source/binding/Python/maa/controller.py
+  - source/binding/Python/maa/define.py
+  - source/include/LibraryHolder/ControlUnit.h
+  - source/modules/MaaFramework.cppm
+  - test/package/MaaCustomControlUnit.cpp
+  - test/python/test_c_api_contract.py
+- version: 6.0.0
+  commit: 344dcafcdbe6bb400ce2dfa47a2d67cbf9e3f749
+  subject: 'chore: autopublish Fri Dec  4 23:07:24 UTC 2026'
+  path_count: 2
+  paths:
+  - source/MaaFramework/Resource/PipelineParser.cpp
+  - source/MaaWin32ControlUnit/Manager/Win32ControlUnitMgr.cpp
+- version: 6.0.0
+  commit: 840bdcbd8398e7c7a07a4f8fcf14610e6eb6a80c
+  subject: 'docs: 移除尘白禁区小工具的链接 (#1670)'
+  pull_request: 1670
+  path_count: 2
+  paths:
+  - README.md
+  - README_en.md
+- version: 6.0.0
+  commit: edfd82f4bdc88eb459f82dc7b5e47a91e875552f
+  subject: 'fix(tasker): 统一外部停止后的任务终态 (#1660)'
+  pull_request: 1660
+  path_count: 30
+  paths:
+  - docs/en_us/2.3-CallbackProtocol.md
+  - docs/zh_cn/2.3-回调协议.md
+  - include/MaaFramework/MaaDef.h
+  - include/MaaFramework/MaaMsg.h
+  - source/MaaFramework/Base/AsyncRunner.hpp
+  - source/MaaFramework/Task/ActionTask.cpp
+  - source/MaaFramework/Task/Context.cpp
+  - source/MaaFramework/Task/PipelineTask.cpp
+  - source/MaaFramework/Task/PipelineTask.h
+  - source/MaaFramework/Task/RecognitionTask.cpp
+  - source/MaaFramework/Task/TaskBase.cpp
+  - source/MaaFramework/Task/TaskBase.h
+  - source/MaaFramework/Tasker/RuntimeCache.cpp
+  - source/MaaFramework/Tasker/RuntimeCache.h
+  - source/MaaFramework/Tasker/Tasker.cpp
+  - source/MaaFramework/Tasker/Tasker.h
+  - source/binding/NodeJS/release/maa-node/src/index-client.js
+  - source/binding/NodeJS/src/apis/constant.cpp
+  - source/binding/NodeJS/src/apis/constant.d.ts
+  - source/binding/NodeJS/src/apis/job.cpp
+- version: 6.0.0
+  commit: d432802eede75cf5a77d2391d7ed166519ee7842
+  subject: 'fix(win32): 目标窗口与控制线程 DPI 感知不一致时截图裁切、后台点击偏移 (#1669)'
+  pull_request: 1669
+  path_count: 4
+  paths:
+  - source/MaaWin32ControlUnit/Input/InputUtils.h
+  - source/MaaWin32ControlUnit/Input/MessageInput.cpp
+  - source/MaaWin32ControlUnit/Screencap/PrintWindowScreencap.cpp
+  - source/MaaWin32ControlUnit/Screencap/PrintWindowScreencap.h
+- version: 6.0.0
+  commit: eef3b7d052259603924e8079a87985ef9e9efbec
+  subject: 'docs: 社区项目列表新增 E7M (#1671)'
+  pull_request: 1671
+  path_count: 2
+  paths:
+  - README.md
+  - README_en.md

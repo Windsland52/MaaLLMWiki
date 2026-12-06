@@ -7,6 +7,11 @@ Pre-release tags recorded for traceability, pinned to their exact commits. Pre-r
 
 | Version | Date | Commit | Included in |
 | --- | --- | --- | --- |
+| 6.0.0-beta.4 | 2026-12-03 | [`0f3e71dbbcbe`](https://github.com/MaaXYZ/MaaFramework/commit/0f3e71dbbcbec66c7978cc7d191c147965193b4a) | [6.0.0](./6.0.0/index.md) |
+| 6.0.0-beta.3 | 2026-11-18 | [`86853d162fe5`](https://github.com/MaaXYZ/MaaFramework/commit/86853d162fe581611432f63087b0a432898bb95b) | [6.0.0](./6.0.0/index.md) |
+| 6.0.0-beta.2 | 2026-11-17 | [`63db726d231e`](https://github.com/MaaXYZ/MaaFramework/commit/63db726d231e42b4769af679ab124a8a1b729612) | [6.0.0](./6.0.0/index.md) |
+| 6.0.0-beta.1 | 2026-11-17 | [`12df52b7ed87`](https://github.com/MaaXYZ/MaaFramework/commit/12df52b7ed87eb8e2c6a6f43a9fd2da8e420544c) | [6.0.0](./6.0.0/index.md) |
+| 6.0.0-alpha.1 | 2026-11-14 | [`f498555e0952`](https://github.com/MaaXYZ/MaaFramework/commit/f498555e09526f200c8840d6eecce9c30e942ec4) | [6.0.0](./6.0.0/index.md) |
 | 5.16.0-beta.2 | 2026-11-05 | [`a0ae79a9d28c`](https://github.com/MaaXYZ/MaaFramework/commit/a0ae79a9d28cba8f4efe4e841899964391cbb146) | [5.16.0](./5.16.0/index.md) |
 | 5.16.0-beta.1 | 2026-11-04 | [`f5d2f0f7f68a`](https://github.com/MaaXYZ/MaaFramework/commit/f5d2f0f7f68a75e12455c37e3f9f4e3602d1bfef) | [5.16.0](./5.16.0/index.md) |
 | 5.15.0-beta.1 | 2026-10-16 | [`5f7c3d4fab3c`](https://github.com/MaaXYZ/MaaFramework/commit/5f7c3d4fab3c75f83f75a951f0869da407b17623) | [5.15.0](./5.15.0/index.md) |

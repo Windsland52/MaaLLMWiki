@@ -4,7 +4,7 @@ repositories:
   url: https://github.com/MaaXYZ/MaaFramework
   role: authoritative
   enabled: true
-  default_revision: ea944bd7b75f649851dc4807295966b3676bc821
+  default_revision: eef3b7d052259603924e8079a87985ef9e9efbec
   note: The default revision follows the latest indexed stable MaaFramework release.
 - id: maa-framework-go
   name: MaaFramework Go binding

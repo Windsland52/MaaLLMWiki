@@ -7,28 +7,29 @@ Quotes are upstream text with whitespace collapsed, cut at 300 characters; a mod
 
 [← Version index](./index.md) · [Symbols](./machine-symbols.md) · [Upstream commits](./upstream-commits.md) · [Topics](./topics.md)
 
-Source of truth: `sources/maa-framework/machine-changes.yaml` (2705 records over 39 releases).
+Source of truth: `sources/maa-framework/machine-changes.yaml` (3059 records over 40 releases).
 
 | Kind | Records |
 | --- | --- |
-| `binding-api` | 915 |
-| `callback-message` | 12 |
-| `constant` | 65 |
+| `binding-api` | 1149 |
+| `callback-message` | 31 |
+| `constant` | 66 |
 | `documentation-version` | 62 |
-| `enum-value` | 33 |
-| `public-function` | 151 |
-| `schema-branch` | 111 |
-| `schema-default` | 73 |
-| `schema-definition` | 82 |
-| `schema-enum` | 234 |
-| `schema-property` | 669 |
-| `schema-required` | 131 |
-| `struct-field` | 38 |
-| `type-definition` | 65 |
-| `unclassified` | 64 |
+| `enum-value` | 39 |
+| `public-function` | 162 |
+| `schema-branch` | 117 |
+| `schema-default` | 80 |
+| `schema-definition` | 87 |
+| `schema-enum` | 252 |
+| `schema-property` | 700 |
+| `schema-required` | 134 |
+| `struct-field` | 43 |
+| `type-definition` | 69 |
+| `unclassified` | 68 |
 
 | Release | added | removed | modified | deprecated | unclassified |
 | --- | --- | --- | --- | --- | --- |
+| [6.0.0](./6.0.0/index.md) | 268 | 52 | 30 | 0 | 4 |
 | [5.16.0](./5.16.0/index.md) | 100 | 0 | 4 | 0 | 6 |
 | [5.15.0](./5.15.0/index.md) | 39 | 0 | 2 | 0 | 2 |
 | [5.14.3](./5.14.3/index.md) | 12 | 0 | 1 | 3 | 2 |
@@ -68,6 +69,457 @@ Source of truth: `sources/maa-framework/machine-changes.yaml` (2705 records over
 | [5.1.0](./5.1.0/index.md) | 96 | 4 | 15 | 1 | 1 |
 | [5.0.4](./5.0.4/index.md) | 68 | 6 | 27 | 0 | 1 |
 | [5.0.2](./5.0.2/index.md) | 1 | 1 | 0 | 0 | 2 |
+
+## [6.0.0](./6.0.0/index.md)
+
+Revision: `eef3b7d052259603924e8079a87985ef9e9efbec`
+
+### [`include/MaaControlUnit/BindTargetParam.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaControlUnit/BindTargetParam.h)
+
+- added struct-field `BindTargetParam.bind_timeout`: `int32_t bind_timeout = 20000;`
+- added struct-field `BindTargetParam.win32`: `struct Win32 win32;`
+- added struct-field `BindTargetParam::Win32.class_regex`: `std::string class_regex;`
+- added struct-field `BindTargetParam::Win32.method`: `std::string method = "Window";`
+- added struct-field `BindTargetParam::Win32.window_regex`: `std::string window_regex;`
+- added type-definition `BindTargetParam`: `struct BindTargetParam`
+- added type-definition `BindTargetParam::Win32`: `struct Win32`
+
+### [`include/MaaControlUnit/ControlUnitAPI.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaControlUnit/ControlUnitAPI.h)
+
+- added public-function `BindableUnit::bind_target`: `virtual bool bind_target(const BindTargetParam& target, const std::atomic_bool& stop) = 0;`
+- added public-function `MaaControlUnitGetVersion`: `extern "C" MAA_CONTROL_UNIT_TYPES_API const char* MaaControlUnitGetVersion();`
+- added type-definition `BindableUnit`: `class MAA_CONTROL_UNIT_TYPES_API BindableUnit`
+
+### [`include/MaaControlUnit/IOSControlUnitAPI.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaControlUnit/IOSControlUnitAPI.h)
+
+- modified file: include/MaaControlUnit/IOSControlUnitAPI.h changed without changing any declared element
+
+### [`include/MaaControlUnit/IOSDeviceAPI.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaControlUnit/IOSDeviceAPI.h)
+
+- added public-function `IOSDeviceAPI::discover`: `virtual MaaBool discover( MaaIOSConnectionMethod connection_method, const char* options_json, MaaToolkitIOSDeviceCancelCallback cancel_callback, void* userdata, MaaStringBuffer* result) = 0;`
+- added public-function `MaaIOSControlUnitGetDeviceAPI`: `extern "C" MAA_CONTROL_UNIT_API MAA_CTRL_UNIT_NS::IOSDeviceAPI* MaaIOSControlUnitGetDeviceAPI();`
+- added type-definition `IOSDeviceAPI`: `class MAA_CONTROL_UNIT_TYPES_API IOSDeviceAPI`
+
+### [`include/MaaControlUnit/MaaControlUnitAPI.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaControlUnit/MaaControlUnitAPI.h)
+
+- modified file: include/MaaControlUnit/MaaControlUnitAPI.h changed without changing any declared element
+
+### [`include/MaaFramework/Global/MaaGlobal.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/Global/MaaGlobal.h)
+
+- added public-function `MaaGlobalFlushPlugins`: `MAA_FRAMEWORK_API MaaBool MaaGlobalFlushPlugins(void);`
+- added public-function `MaaGlobalGetPluginList`: `MAA_FRAMEWORK_API MaaBool MaaGlobalGetPluginList(MaaStringListBuffer* buffer);`
+- added public-function `MaaGlobalShutdownPlugins`: `MAA_FRAMEWORK_API MaaBool MaaGlobalShutdownPlugins(void);`
+
+### [`include/MaaFramework/Instance/MaaController.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/Instance/MaaController.h)
+
+- added public-function `MaaCustomControllerCreateFromLibrary`: `MAA_FRAMEWORK_API MaaController* MaaCustomControllerCreateFromLibrary(const char* library_path, const char* config_json);`
+- added public-function `MaaCustomControllerCreateV2`: `MAA_FRAMEWORK_API MaaController* MaaCustomControllerCreateV2( const MaaCustomControllerCallbacks* controller, void* controller_arg, uint32_t abi_version, MaaSize struct_size);`
+
+### [`include/MaaFramework/Instance/MaaCustomController.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/Instance/MaaCustomController.h)
+
+- modified file: include/MaaFramework/Instance/MaaCustomController.h changed without changing any declared element
+
+### [`include/MaaFramework/Instance/MaaResource.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/Instance/MaaResource.h)
+
+- added public-function `MaaResourceGetLoadDetail`: `MAA_FRAMEWORK_API MaaBool MaaResourceGetLoadDetail(const MaaResource* res, MaaResId res_id, MaaStringBuffer* buffer);`
+
+### [`include/MaaFramework/Instance/MaaTasker.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/Instance/MaaTasker.h)
+
+- added public-function `MaaTaskerGetRecognitionImageStatus`: `MAA_FRAMEWORK_API MaaBool MaaTaskerGetRecognitionImageStatus(const MaaTasker* tasker, MaaRecoId reco_id, MaaStringBuffer* buffer);`
+
+### [`include/MaaFramework/MaaDef.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/MaaDef.h)
+
+- added constant `MaaLinuxScreencapMethod_Weston`: `#define MaaLinuxScreencapMethod_Weston (1ULL << 3)`
+- added enum-value `MaaGlobalOption_CaptureConfig`: `MaaGlobalOption_CaptureConfig = 13`
+- added enum-value `MaaGlobalOption_RecoImageCacheBytes`: `MaaGlobalOption_RecoImageCacheBytes = 12`
+- added enum-value `MaaGlobalOption_RecoImageDraws`: `MaaGlobalOption_RecoImageDraws = 11`
+- added enum-value `MaaGlobalOption_RecoImageRaw`: `MaaGlobalOption_RecoImageRaw = 10`
+- added enum-value `MaaResOption_WeChatOCR`: `MaaResOption_WeChatOCR = 3`
+- added enum-value `MaaStatus_Cancelled`: `MaaStatus_Cancelled = 6000`
+
+### [`include/MaaFramework/MaaMsg.h`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/include/MaaFramework/MaaMsg.h)
+
+- added callback-message `MaaMsg_Context_Task_Cancelled`: `#define MaaMsg_Context_Task_Cancelled ("Context.Task.Cancelled")`
+- added callback-message `MaaMsg_Context_Task_Failed`: `#define MaaMsg_Context_Task_Failed ("Context.Task.Failed")`
+- added callback-message `MaaMsg_Context_Task_Starting`: `#define MaaMsg_Context_Task_Starting ("Context.Task.Starting")`
+- added callback-message `MaaMsg_Context_Task_Succeeded`: `#define MaaMsg_Context_Task_Succeeded ("Context.Task.Succeeded")`
+- added callback-message `MaaMsg_Controller_Created`: `#define MaaMsg_Controller_Created ("Controller.Created")`
+- added callback-message `MaaMsg_Controller_Destroying`: `#define MaaMsg_Controller_Destroying ("Controller.Destroying")`
+- added callback-message `MaaMsg_Node_ActionNode_Cancelled`: `#define MaaMsg_Node_ActionNode_Cancelled ("Node.ActionNode.Cancelled")`
+- added callback-message `MaaMsg_Node_Action_Cancelled`: `#define MaaMsg_Node_Action_Cancelled ("Node.Action.Cancelled")`
+- added callback-message `MaaMsg_Node_NextList_Cancelled`: `#define MaaMsg_Node_NextList_Cancelled ("Node.NextList.Cancelled")`
+- added callback-message `MaaMsg_Node_PipelineNode_Cancelled`: `#define MaaMsg_Node_PipelineNode_Cancelled ("Node.PipelineNode.Cancelled")`
+- added callback-message `MaaMsg_Node_RecognitionNode_Cancelled`: `#define MaaMsg_Node_RecognitionNode_Cancelled ("Node.RecognitionNode.Cancelled")`
+- added callback-message `MaaMsg_Node_Recognition_Cancelled`: `#define MaaMsg_Node_Recognition_Cancelled ("Node.Recognition.Cancelled")`
+- added callback-message `MaaMsg_Node_Transition`: `#define MaaMsg_Node_Transition ("Node.Transition")`
+- added callback-message `MaaMsg_Node_WaitFreezes_Cancelled`: `#define MaaMsg_Node_WaitFreezes_Cancelled ("Node.WaitFreezes.Cancelled")`
+- added callback-message `MaaMsg_Resource_Created`: `#define MaaMsg_Resource_Created ("Resource.Created")`
+- added callback-message `MaaMsg_Resource_Destroying`: `#define MaaMsg_Resource_Destroying ("Resource.Destroying")`
+- added callback-message `MaaMsg_Tasker_Created`: `#define MaaMsg_Tasker_Created ("Tasker.Created")`
+- added callback-message `MaaMsg_Tasker_Destroying`: `#define MaaMsg_Tasker_Destroying ("Tasker.Destroying")`
+- added callback-message `MaaMsg_Tasker_Task_Cancelled`: `#define MaaMsg_Tasker_Task_Cancelled ("Tasker.Task.Cancelled")`
+
+### [`source/binding/NodeJS/src/apis/constant.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/constant.d.ts)
+
+- modified binding-api `maa.LinuxScreencapMethod`: `const LinuxScreencapMethod: Record< | 'Wlr' | 'ExtImage' | 'PipeWire' | 'Weston', ScreencapOrInputMethods >` (was `const LinuxScreencapMethod: Record< | 'Wlr' | 'ExtImage' | 'PipeWire', ScreencapOrInputMethods >`)
+- modified binding-api `maa.Status`: `const Status: Record<'Invalid' | 'Pending' | 'Running' | 'Succeeded' | 'Failed' | 'Cancelled', Status> | type Status = number & { __brand: 'Status' }` (was `const Status: Record<'Invalid' | 'Pending' | 'Running' | 'Succeeded' | 'Failed', Status> | type Status = number & { __brand: 'Status' }`) — also in `source/binding/NodeJS/src/apis/types.d.ts`
+
+### [`source/binding/NodeJS/src/apis/context.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/context.d.ts)
+
+- modified file: source/binding/NodeJS/src/apis/context.d.ts changed without changing any declared element
+
+### [`source/binding/NodeJS/src/apis/controller.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/controller.d.ts)
+
+- modified binding-api `maa.ActionParam`: `type ActionParam = | {} | ClickParam | LongPressParam | SwipeParam | MultiSwipeParam | TouchParam | ClickKeyParam | LongPressKeyParam | InputTextParam | BindTargetParam | AppParam | ScrollParam | Rel…` (was `type ActionParam = | {} | ClickParam | LongPressParam | SwipeParam | MultiSwipeParam | TouchParam | ClickKeyParam | LongPressKeyParam | InputTextParam | AppParam | ScrollParam | RelativeMoveParam | S…`)
+- added binding-api `maa.BindTargetParam`: `type BindTargetParam = { win32: { method: 'Window' | 'Desktop'; class_regex: string; window_regex: string } bind_timeout: number }`
+- added binding-api `maa.BindTargetParam.bind_timeout`: `bind_timeout: number`
+- added binding-api `maa.BindTargetParam.win32`: `win32: { method: 'Window' | 'Desktop'; class_regex: string; window_regex: string }`
+- modified binding-api `maa.ControllerNotify`: `…m: null } | { action: 'inactive' param: null } | { action: 'bind_target' param: BindTargetParam } | { action: 'start_app' | 'stop_app' param: AppParam } | { action: 'scroll' param: ScrollParam } | {…` (was `…m: null } | { action: 'inactive' param: null } | { action: 'start_app' | 'stop_app' param: AppParam } | { action: 'scroll' param: ScrollParam } | { action: 'shell' param: ShellParam } )`)
+- modified binding-api `maa.CustomController.constructor`: `constructor(actor: CustomControllerActor) | constructor(library_path: string, config?: string)` (was `constructor(actor: CustomControllerActor)`)
+- modified binding-api `maa.Win32Controller.constructor`: `constructor( hwnd: DesktopHandle | null, screencap_method: ScreencapOrInputMethods, mouse_method: ScreencapOrInputMethods, keyboard_method: ScreencapOrInputMethods, )` (was `constructor( hwnd: DesktopHandle, screencap_method: ScreencapOrInputMethods, mouse_method: ScreencapOrInputMethods, keyboard_method: ScreencapOrInputMethods, )`)
+
+### [`source/binding/NodeJS/src/apis/global.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/global.d.ts)
+
+- added binding-api `maa.Global.capture_config`: `set capture_config(value: boolean)`
+- added binding-api `maa.Global.flush_plugins`: `flush_plugins(): boolean`
+- added binding-api `maa.Global.get_plugin_list`: `get_plugin_list(): string[] | null`
+- added binding-api `maa.Global.reco_image_cache_bytes`: `set reco_image_cache_bytes(value: string)`
+- modified binding-api `maa.Global.reco_image_cache_limit`: `set reco_image_cache_limit(value: string)` (was `set reco_image_cache_limit(value: number)`)
+- added binding-api `maa.Global.reco_image_draws`: `set reco_image_draws(value: boolean)`
+- added binding-api `maa.Global.reco_image_raw`: `set reco_image_raw(value: boolean)`
+- added binding-api `maa.Global.shutdown_plugins`: `shutdown_plugins(): boolean`
+
+### [`source/binding/NodeJS/src/apis/pipeline.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/pipeline.d.ts)
+
+- modified binding-api `maa.Action`: `type Action<Mode> = | RemoveIfDump< { action?: { type?: never param?: never } }, Mode > | MixAct<'DoNothing', ActionDoNothing, Mode> | MixAct<'Click', ActionClick<Mode>, Mode> | MixAct<'LongPress', A…` (was `type Action<Mode> = | RemoveIfDump< { action?: { type?: never param?: never } }, Mode > | MixAct<'DoNothing', ActionDoNothing, Mode> | MixAct<'Click', ActionClick, Mode> | MixAct<'LongPress', ActionL…`)
+- added binding-api `maa.ActionBindTarget`: `type ActionBindTarget<Mode> = Mode extends ModeDump ? BindTargetParam : { win32?: Partial<BindTargetParam['win32']>; bind_timeout?: number }`
+- modified binding-api `maa.ActionClick`: `type ActionClick<Mode = ModeFragment> = { target?: ActionTarget<Mode> target_offset?: Rect target_method?: PointMethod contact?: number pressure?: number }` (was `type ActionClick = { target?: true | NodeName | Rect target_offset?: Rect contact?: number pressure?: number }`)
+- removed binding-api `maa.ActionClick.contact`: `contact?: number`
+- removed binding-api `maa.ActionClick.pressure`: `pressure?: number`
+- removed binding-api `maa.ActionClick.target`: `target?: true | NodeName | Rect`
+- removed binding-api `maa.ActionClick.target_offset`: `target_offset?: Rect`
+- modified binding-api `maa.ActionLongPress`: `type ActionLongPress<Mode = ModeFragment> = { target?: ActionTarget<Mode> target_offset?: Rect target_method?: PointMethod duration?: number contact?: number pressure?: number }` (was `type ActionLongPress = { target?: true | NodeName | Rect target_offset?: Rect duration?: number contact?: number }`)
+- removed binding-api `maa.ActionLongPress.contact`: `contact?: number`
+- removed binding-api `maa.ActionLongPress.duration`: `duration?: number`
+- removed binding-api `maa.ActionLongPress.target`: `target?: true | NodeName | Rect`
+- removed binding-api `maa.ActionLongPress.target_offset`: `target_offset?: Rect`
+- modified binding-api `maa.ActionMultiSwipe`: `type ActionMultiSwipe<Mode> = RequiredIfStrict< { swipes?: (ActionSwipe<Mode> & { starting?: number })[] }, 'swipes', Mode >` (was `type ActionMultiSwipe<Mode> = RequiredIfStrict< { swipes?: { starting?: number begin?: true | NodeName | Rect begin_offset?: Rect end?: true | NodeName | Rect | (true | NodeName | Rect)[] end_offset?…`)
+- modified binding-api `maa.ActionScroll`: `type ActionScroll<Mode = ModeFragment> = { target?: ActionTarget<Mode> target_offset?: Rect target_method?: PointMethod dx?: number dy?: number }` (was `type ActionScroll = { target?: true | NodeName | Rect target_offset?: Rect dx?: number dy?: number }`)
+- removed binding-api `maa.ActionScroll.dx`: `dx?: number`
+- removed binding-api `maa.ActionScroll.dy`: `dy?: number`
+- removed binding-api `maa.ActionScroll.target`: `target?: true | NodeName | Rect`
+- removed binding-api `maa.ActionScroll.target_offset`: `target_offset?: Rect`
+- modified binding-api `maa.ActionSwipe`: `type ActionSwipe<Mode = ModeFragment> = { begin?: ActionTarget<Mode> begin_offset?: Rect begin_method?: PointMethod end?: MaybeArray<ActionTarget<Mode>, Mode> end_offset?: Rect | Rect[] end_method?: …` (was `type ActionSwipe = { begin?: true | NodeName | Rect begin_offset?: Rect end?: true | NodeName | Rect | (true | NodeName | Rect)[] end_offset?: Rect | Rect[] duration?: number | number[] end_hold?: nu…`)
+- removed binding-api `maa.ActionSwipe.begin`: `begin?: true | NodeName | Rect`
+- removed binding-api `maa.ActionSwipe.begin_offset`: `begin_offset?: Rect`
+- removed binding-api `maa.ActionSwipe.contact`: `contact?: number`
+- removed binding-api `maa.ActionSwipe.duration`: `duration?: number | number[]`
+- removed binding-api `maa.ActionSwipe.end`: `end?: true | NodeName | Rect | (true | NodeName | Rect)[]`
+- removed binding-api `maa.ActionSwipe.end_hold`: `end_hold?: number | number[]`
+- removed binding-api `maa.ActionSwipe.end_offset`: `end_offset?: Rect | Rect[]`
+- removed binding-api `maa.ActionSwipe.only_hover`: `only_hover?: boolean`
+- added binding-api `maa.ActionTarget`: `type ActionTarget<Mode> = true | NodeName | Rect | RemoveIfDump<Point, Mode>`
+- modified binding-api `maa.ActionTouch`: `type ActionTouch<Mode> = RequiredIfStrict< { contact?: number target?: ActionTarget<Mode> target_offset?: Rect target_method?: PointMethod pressure?: number auto_up?: boolean }, never, Mode >` (was `type ActionTouch<Mode> = RequiredIfStrict< { contact?: number target?: true | NodeName | Rect target_offset?: Rect pressure?: number auto_up?: boolean }, never, Mode >`)
+- modified binding-api `maa.ActionType`: `type ActionType = | 'DoNothing' | 'Click' | 'LongPress' | 'Swipe' | 'MultiSwipe' | 'TouchDown' | 'TouchMove' | 'TouchUp' | 'Key' | 'ClickKey' | 'LongPressKey' | 'KeyDown' | 'KeyUp' | 'InputText' | 'B…` (was `type ActionType = | 'DoNothing' | 'Click' | 'LongPress' | 'Swipe' | 'MultiSwipe' | 'TouchDown' | 'TouchMove' | 'TouchUp' | 'Key' | 'ClickKey' | 'LongPressKey' | 'KeyDown' | 'KeyUp' | 'InputText' | 'S…`)
+- added binding-api `maa.PointMethod`: `type PointMethod = 'Gaussian' | 'Uniform' | 'UniformInset' | 'Center'`
+- added binding-api `maa.RecognitionOCR.condition`: `condition?: string`
+- added binding-api `maa.RecognitionOCR.engine`: `engine?: 'Default' | 'WeChatOCR'`
+
+### [`source/binding/NodeJS/src/apis/plugin.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/plugin.d.ts)
+
+- modified binding-api `maa.Plugin.add_controller_sink`: `add_controller_sink( cb: (ctrl: Controller, msg: ControllerNotify | PluginLifecycleNotify) => MaybePromise<void>, ): void` (was `add_controller_sink( cb: (ctrl: Controller, msg: ControllerNotify) => MaybePromise<void>, ): void`)
+- modified binding-api `maa.Plugin.add_resource_sink`: `add_resource_sink(cb: (res: Resource, msg: ResourceNotify | PluginLifecycleNotify) => MaybePromise<void>): void` (was `add_resource_sink(cb: (res: Resource, msg: ResourceNotify) => MaybePromise<void>): void`)
+- modified binding-api `maa.Plugin.add_tasker_sink`: `add_tasker_sink(cb: (tsk: Tasker, msg: TaskerNotify | PluginLifecycleNotify) => MaybePromise<void>): void` (was `add_tasker_sink(cb: (tsk: Tasker, msg: TaskerNotify) => MaybePromise<void>): void`)
+- added binding-api `maa.PluginLifecycleNotify`: `type PluginLifecycleNotify = { msg: 'Created' | 'Destroying' }`
+- added binding-api `maa.PluginLifecycleNotify.msg`: `msg: 'Created' | 'Destroying'`
+
+### [`source/binding/NodeJS/src/apis/resource.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/resource.d.ts)
+
+- added binding-api `maa.Resource.configure_wechat_ocr`: `configure_wechat_ocr(config?: WeChatOCRConfig | string): boolean`
+- added binding-api `maa.Resource.get_load_detail`: `get_load_detail(id: ResId): ResourceLoadDetail | null`
+- added binding-api `maa.ResourceLoadDetail`: `type ResourceLoadDetail = { res_id: number path: string type: 'Bundle' | 'OcrModel' | 'Pipeline' | 'Image' hash: string status: Status errors: ResourceLoadError[] }`
+- added binding-api `maa.ResourceLoadDetail.errors`: `errors: ResourceLoadError[]`
+- added binding-api `maa.ResourceLoadDetail.hash`: `hash: string`
+- added binding-api `maa.ResourceLoadDetail.path`: `path: string`
+- added binding-api `maa.ResourceLoadDetail.res_id`: `res_id: number`
+- added binding-api `maa.ResourceLoadDetail.status`: `status: Status`
+- added binding-api `maa.ResourceLoadDetail.type`: `type: 'Bundle' | 'OcrModel' | 'Pipeline' | 'Image'`
+- added binding-api `maa.ResourceLoadError`: `type ResourceLoadError = { code: string file?: string node?: string pointer?: string field?: string target?: string }`
+- added binding-api `maa.ResourceLoadError.code`: `code: string`
+- added binding-api `maa.ResourceLoadError.field`: `field?: string`
+- added binding-api `maa.ResourceLoadError.file`: `file?: string`
+- added binding-api `maa.ResourceLoadError.node`: `node?: string`
+- added binding-api `maa.ResourceLoadError.pointer`: `pointer?: string`
+- added binding-api `maa.ResourceLoadError.target`: `target?: string`
+- added binding-api `maa.ResourceNotify.errors`: `errors?: ResourceLoadError[]`
+- added binding-api `maa.ResourceNotify.status`: `status?: Status`
+- added binding-api `maa.WeChatOCRConfig`: `type WeChatOCRConfig = { sdk_path?: string runtime_dir?: string ocr_path?: string worker_path?: string temp_dir?: string protocol?: 0 | 3 | 4 startup_timeout_ms?: number request_timeout_ms?: number m…`
+- added binding-api `maa.WeChatOCRConfig.max_pending_requests`: `max_pending_requests?: number`
+- added binding-api `maa.WeChatOCRConfig.ocr_path`: `ocr_path?: string`
+- added binding-api `maa.WeChatOCRConfig.protocol`: `protocol?: 0 | 3 | 4`
+- added binding-api `maa.WeChatOCRConfig.request_timeout_ms`: `request_timeout_ms?: number`
+- added binding-api `maa.WeChatOCRConfig.runtime_dir`: `runtime_dir?: string`
+- added binding-api `maa.WeChatOCRConfig.scan_system`: `scan_system?: boolean`
+- added binding-api `maa.WeChatOCRConfig.sdk_path`: `sdk_path?: string`
+- added binding-api `maa.WeChatOCRConfig.search_roots`: `search_roots?: string[]`
+- added binding-api `maa.WeChatOCRConfig.startup_timeout_ms`: `startup_timeout_ms?: number`
+- added binding-api `maa.WeChatOCRConfig.temp_dir`: `temp_dir?: string`
+- added binding-api `maa.WeChatOCRConfig.worker_path`: `worker_path?: string`
+
+### [`source/binding/NodeJS/src/apis/tasker.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/tasker.d.ts)
+
+- added binding-api `maa.ContextTaskNotify`: `type ContextTaskNotify = RuntimeNotify & { msg: NotifyMessage<'Context.Task'> task_id: number entry: string }`
+- added binding-api `maa.NodeTransitionNotify`: `type NodeTransitionNotify = RuntimeNotify & { msg: 'Transition' task_id: number from_node_id: number to_node_id: number from: string to: string reason: 'entry' | 'next' | 'on_error' | 'jump_back' }`
+- added binding-api `maa.RuntimeNotify`: `type RuntimeNotify = { context_id?: number parent_task_id?: number task_parent?: { kind: string; id: number } | null parent?: { kind: string; id: number } | null reason?: string }`
+- added binding-api `maa.RuntimeNotify.context_id`: `context_id?: number`
+- added binding-api `maa.RuntimeNotify.parent`: `parent?: { kind: string; id: number } | null`
+- added binding-api `maa.RuntimeNotify.parent_task_id`: `parent_task_id?: number`
+- added binding-api `maa.RuntimeNotify.reason`: `reason?: string`
+- added binding-api `maa.RuntimeNotify.task_parent`: `task_parent?: { kind: string; id: number } | null`
+- added binding-api `maa.Tasker.recognition_image_status`: `recognition_image_status(id: RecoId): | 'available' | 'not_captured' | 'disabled' | 'budget_exceeded' | 'evicted' | null`
+- modified binding-api `maa.TaskerContextActionNodeNotify`: `type TaskerContextActionNodeNotify = RuntimeNotify & { msg: NotifyMessage<'ActionNode'> task_id: number node_id: number name: string focus: unknown }` (was `type TaskerContextActionNodeNotify = { msg: NotifyMessage<'ActionNode'> task_id: number node_id: number name: string focus: unknown }`)
+- removed binding-api `maa.TaskerContextActionNodeNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextActionNodeNotify.msg`: `msg: NotifyMessage<'ActionNode'>`
+- removed binding-api `maa.TaskerContextActionNodeNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextActionNodeNotify.node_id`: `node_id: number`
+- removed binding-api `maa.TaskerContextActionNodeNotify.task_id`: `task_id: number`
+- modified binding-api `maa.TaskerContextActionNotify`: `type TaskerContextActionNotify = RuntimeNotify & { msg: NotifyMessage<'Action'> reco_id?: number task_id: number action_id: number name: string focus: unknown pipeline?: Record<string, unknown> }` (was `type TaskerContextActionNotify = { msg: NotifyMessage<'Action'> task_id: number action_id: number name: string focus: unknown }`)
+- removed binding-api `maa.TaskerContextActionNotify.action_id`: `action_id: number`
+- removed binding-api `maa.TaskerContextActionNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextActionNotify.msg`: `msg: NotifyMessage<'Action'>`
+- removed binding-api `maa.TaskerContextActionNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextActionNotify.task_id`: `task_id: number`
+- modified binding-api `maa.TaskerContextNextListNotify`: `type TaskerContextNextListNotify = RuntimeNotify & { msg: NotifyMessage<'NextList'> list_id?: number node_id?: number round?: number list_type?: 'entry' | 'next' | 'on_error' selected_index?: number …` (was `type TaskerContextNextListNotify = { msg: NotifyMessage<'NextList'> task_id: number name: string list: { name: string jump_back: boolean anchor: boolean }[] focus: unknown }`)
+- removed binding-api `maa.TaskerContextNextListNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextNextListNotify.list`: `list: { name: string jump_back: boolean anchor: boolean }[]`
+- removed binding-api `maa.TaskerContextNextListNotify.msg`: `msg: NotifyMessage<'NextList'>`
+- removed binding-api `maa.TaskerContextNextListNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextNextListNotify.task_id`: `task_id: number`
+- modified binding-api `maa.TaskerContextNotify`: `type TaskerContextNotify = | TaskerContextWaitFreezesNotify | ContextTaskNotify | NodeTransitionNotify | TaskerContextPipelineNodeNotify | TaskerContextRecognitionNodeNotify | TaskerContextActionNode…` (was `type TaskerContextNotify = | TaskerContextPipelineNodeNotify | TaskerContextRecognitionNodeNotify | TaskerContextActionNodeNotify | TaskerContextNextListNotify | TaskerContextRecognitionNotify | Task…`)
+- modified binding-api `maa.TaskerContextPipelineNodeNotify`: `type TaskerContextPipelineNodeNotify = RuntimeNotify & { msg: NotifyMessage<'PipelineNode'> task_id: number node_id: number name: string focus: unknown }` (was `type TaskerContextPipelineNodeNotify = { msg: NotifyMessage<'PipelineNode'> task_id: number node_id: number name: string focus: unknown }`)
+- removed binding-api `maa.TaskerContextPipelineNodeNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextPipelineNodeNotify.msg`: `msg: NotifyMessage<'PipelineNode'>`
+- removed binding-api `maa.TaskerContextPipelineNodeNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextPipelineNodeNotify.node_id`: `node_id: number`
+- removed binding-api `maa.TaskerContextPipelineNodeNotify.task_id`: `task_id: number`
+- modified binding-api `maa.TaskerContextRecognitionNodeNotify`: `type TaskerContextRecognitionNodeNotify = RuntimeNotify & { msg: NotifyMessage<'RecognitionNode'> task_id: number node_id: number name: string focus: unknown }` (was `type TaskerContextRecognitionNodeNotify = { msg: NotifyMessage<'RecognitionNode'> task_id: number node_id: number name: string focus: unknown }`)
+- removed binding-api `maa.TaskerContextRecognitionNodeNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextRecognitionNodeNotify.msg`: `msg: NotifyMessage<'RecognitionNode'>`
+- removed binding-api `maa.TaskerContextRecognitionNodeNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextRecognitionNodeNotify.node_id`: `node_id: number`
+- removed binding-api `maa.TaskerContextRecognitionNodeNotify.task_id`: `task_id: number`
+- modified binding-api `maa.TaskerContextRecognitionNotify`: `type TaskerContextRecognitionNotify = RuntimeNotify & { msg: NotifyMessage<'Recognition'> task_id: number reco_id: number name: string focus: unknown anchor?: string pipeline?: Record<string, unknown…` (was `type TaskerContextRecognitionNotify = { msg: NotifyMessage<'Recognition'> task_id: number reco_id: number name: string focus: unknown anchor?: string }`)
+- removed binding-api `maa.TaskerContextRecognitionNotify.anchor`: `anchor?: string`
+- removed binding-api `maa.TaskerContextRecognitionNotify.focus`: `focus: unknown`
+- removed binding-api `maa.TaskerContextRecognitionNotify.msg`: `msg: NotifyMessage<'Recognition'>`
+- removed binding-api `maa.TaskerContextRecognitionNotify.name`: `name: string`
+- removed binding-api `maa.TaskerContextRecognitionNotify.reco_id`: `reco_id: number`
+- removed binding-api `maa.TaskerContextRecognitionNotify.task_id`: `task_id: number`
+- added binding-api `maa.TaskerContextWaitFreezesNotify`: `type TaskerContextWaitFreezesNotify = RuntimeNotify & { msg: NotifyMessage<'WaitFreezes'> task_id: number wf_id: number name: string phase: 'pre' | 'post' | 'repeat' | 'context' roi: Rect param: { ti…`
+- added binding-api `maa.TaskerNotify.reason`: `reason?: string`
+- added binding-api `maa.TaskerNotify.status`: `status?: Status`
+
+### [`source/binding/NodeJS/src/apis/types.d.ts`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/NodeJS/src/apis/types.d.ts)
+
+- modified binding-api `maa.NotifyMessage`: `` type NotifyMessage<Category extends string> = | `${Category}.Starting` | `${Category}.Succeeded` | `${Category}.Failed` | `${Category}.Cancelled` `` (was `` type NotifyMessage<Category extends string> = | `${Category}.Starting` | `${Category}.Succeeded` | `${Category}.Failed` ``)
+
+### [`source/binding/Python/maa/context.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/context.py)
+
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail`: `@dataclass class ContextTaskDetail`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.entry`: `entry: str`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.task_id`: `task_id: int`
+- added binding-api `maa.context:ContextEventSink.ContextTaskDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.pipeline`: `pipeline: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.reco_id`: `reco_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionNodeDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionNodeDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionNodeDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionNodeDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeActionNodeDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.list_id`: `list_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.list_type`: `list_type: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.node_id`: `node_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.reco_id`: `reco_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.round`: `round: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.selected_index`: `selected_index: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeNextListDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodePipelineNodeDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodePipelineNodeDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodePipelineNodeDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodePipelineNodeDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodePipelineNodeDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.pipeline`: `pipeline: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionNodeDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionNodeDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionNodeDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeRecognitionNodeDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeWaitFreezesDetail.context_id`: `context_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeWaitFreezesDetail.parent`: `parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.NodeWaitFreezesDetail.parent_task_id`: `parent_task_id: Optional[int] = None`
+- added binding-api `maa.context:ContextEventSink.NodeWaitFreezesDetail.reason`: `reason: Optional[str] = None`
+- added binding-api `maa.context:ContextEventSink.NodeWaitFreezesDetail.task_parent`: `task_parent: Optional[dict[str, Any]] = None`
+- added binding-api `maa.context:ContextEventSink.on_context_task`: `def on_context_task(self, context: Context, noti_type: NotificationType, detail: ContextTaskDetail)`
+- added binding-api `maa.context:ContextEventSink.on_node_transition`: `def on_node_transition(self, context: Context, details: dict[str, Any])`
+
+### [`source/binding/Python/maa/controller.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/controller.py)
+
+- added binding-api `maa.controller:CustomController.from_library`: `@staticmethod def from_library(library_path: Union[str, Path], config: Optional[dict[str, Any]] = None) -> Controller`
+
+### [`source/binding/Python/maa/define.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/define.py)
+
+- added binding-api `maa.define:ActionEnum.BindTarget`: `BindTarget = "BindTarget"`
+- modified binding-api `maa.define:ActionResult`: `ActionResult = Union[ ClickActionResult, LongPressActionResult, SwipeActionResult, MultiSwipeActionResult, ClickKeyActionResult, LongPressKeyActionResult, InputTextActionResult, BindTargetActionResul…` (was `ActionResult = Union[ ClickActionResult, LongPressActionResult, SwipeActionResult, MultiSwipeActionResult, ClickKeyActionResult, LongPressKeyActionResult, InputTextActionResult, AppActionResult, Scro…`)
+- modified binding-api `maa.define:ActionResultDict`: `…lt, ActionEnum.InputText: InputTextActionResult, ActionEnum.BindTarget: BindTargetActionResult, ActionEnum.StartApp: AppActionResult, ActionEnum.StopApp: AppActionResult, ActionEnum.Scroll: ScrollAc…` (was `…lt, ActionEnum.InputText: InputTextActionResult, ActionEnum.StartApp: AppActionResult, ActionEnum.StopApp: AppActionResult, ActionEnum.Scroll: ScrollActionResult, ActionEnum.TouchDown: TouchActionRe…`)
+- added binding-api `maa.define:BindTargetActionResult`: `@dataclass class BindTargetActionResult`
+- added binding-api `maa.define:BindTargetActionResult.bind_timeout`: `bind_timeout: int`
+- added binding-api `maa.define:BindTargetActionResult.win32`: `win32: dict[str, str]`
+- added binding-api `maa.define:MaaCustomControllerCallbacks.ABI_VERSION`: `ABI_VERSION = 1`
+- added binding-api `maa.define:MaaGlobalOptionEnum.CaptureConfig`: `CaptureConfig = 13`
+- added binding-api `maa.define:MaaGlobalOptionEnum.RecoImageCacheBytes`: `RecoImageCacheBytes = 12`
+- added binding-api `maa.define:MaaGlobalOptionEnum.RecoImageDraws`: `RecoImageDraws = 11`
+- added binding-api `maa.define:MaaGlobalOptionEnum.RecoImageRaw`: `RecoImageRaw = 10`
+- added binding-api `maa.define:MaaLinuxScreencapMethodEnum.Weston`: `Weston = 1 << 3`
+- added binding-api `maa.define:MaaResOptionEnum.WeChatOCR`: `WeChatOCR = 3`
+- added binding-api `maa.define:MaaStatusEnum.cancelled`: `cancelled = 6000`
+- added binding-api `maa.define:Status.cancelled`: `@property def cancelled(self) -> bool`
+
+### [`source/binding/Python/maa/event_sink.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/event_sink.py)
+
+- added binding-api `maa.event_sink:NotificationType.Cancelled`: `Cancelled = 4`
+
+### [`source/binding/Python/maa/pipeline.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/pipeline.py)
+
+- modified binding-api `maa.pipeline:JActionParam`: `JActionParam = Union[ JDoNothing, JClick, JLongPress, JSwipe, JMultiSwipe, JTouch, JTouchUp, JClickKey, JLongPressKey, JKey, JInputText, JBindTarget, JStartApp, JStopApp, JStopTask, JScroll, JCommand…` (was `JActionParam = Union[ JDoNothing, JClick, JLongPress, JSwipe, JMultiSwipe, JTouch, JTouchUp, JClickKey, JLongPressKey, JKey, JInputText, JStartApp, JStopApp, JStopTask, JScroll, JCommand, JShell, JSc…`)
+- added binding-api `maa.pipeline:JActionType.BindTarget`: `BindTarget = "BindTarget"`
+- added binding-api `maa.pipeline:JBindTarget`: `@dataclass class JBindTarget`
+- added binding-api `maa.pipeline:JBindTarget.bind_timeout`: `bind_timeout: int = 20000`
+- added binding-api `maa.pipeline:JBindTarget.win32`: `win32: dict[str, str] = field(default_factory=dict)`
+- added binding-api `maa.pipeline:JClick.target_method`: `target_method: JPointMethod = "Gaussian"`
+- added binding-api `maa.pipeline:JLongPress.target_method`: `target_method: JPointMethod = "Gaussian"`
+- added binding-api `maa.pipeline:JOCR.condition`: `condition: str = ""`
+- added binding-api `maa.pipeline:JOCR.engine`: `engine: str = "Default"`
+- added binding-api `maa.pipeline:JPointMethod`: `JPointMethod = Literal["Gaussian", "Uniform", "UniformInset", "Center"]`
+- added binding-api `maa.pipeline:JScroll.target_method`: `target_method: JPointMethod = "Gaussian"`
+- added binding-api `maa.pipeline:JSwipe.begin_method`: `begin_method: JPointMethod = "Gaussian"`
+- added binding-api `maa.pipeline:JSwipe.end_method`: `end_method: JPointMethod = "Gaussian"`
+- added binding-api `maa.pipeline:JTouch.target_method`: `target_method: JPointMethod = "Gaussian"`
+
+### [`source/binding/Python/maa/resource.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/resource.py)
+
+- added binding-api `maa.resource:Resource.configure_wechat_ocr`: `def configure_wechat_ocr(self, config: Optional[dict[str, Any]] = None) -> bool`
+- added binding-api `maa.resource:Resource.get_load_detail`: `def get_load_detail(self, res_id: int) -> Optional[dict[str, Any]]`
+- added binding-api `maa.resource:ResourceEventSink.ResourceLoadingDetail.errors`: `errors: Optional[list[dict[str, Any]]] = None`
+- added binding-api `maa.resource:ResourceEventSink.ResourceLoadingDetail.status`: `status: Optional[int] = None`
+
+### [`source/binding/Python/maa/tasker.py`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/source/binding/Python/maa/tasker.py)
+
+- added binding-api `maa.tasker:Tasker.flush_plugins`: `@staticmethod def flush_plugins() -> bool`
+- added binding-api `maa.tasker:Tasker.get_plugin_list`: `@staticmethod def get_plugin_list() -> list[str]`
+- added binding-api `maa.tasker:Tasker.get_recognition_image_status`: `def get_recognition_image_status(self, reco_id: int) -> Optional[str]`
+- added binding-api `maa.tasker:Tasker.set_capture_config`: `@staticmethod def set_capture_config(enabled: bool) -> bool`
+- added binding-api `maa.tasker:Tasker.set_reco_image_cache_bytes`: `@staticmethod def set_reco_image_cache_bytes(limit: int) -> bool`
+- added binding-api `maa.tasker:Tasker.set_reco_image_draws`: `@staticmethod def set_reco_image_draws(enabled: bool) -> bool`
+- added binding-api `maa.tasker:Tasker.set_reco_image_raw`: `@staticmethod def set_reco_image_raw(enabled: bool) -> bool`
+- added binding-api `maa.tasker:Tasker.shutdown_plugins`: `@staticmethod def shutdown_plugins() -> bool`
+- added binding-api `maa.tasker:TaskerEventSink.TaskerTaskDetail.reason`: `reason: Optional[str] = None`
+
+### [`tools/interface.schema.json`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/tools/interface.schema.json)
+
+- added schema-default `definitions.controllerItem.custom.config`: `{}`
+- added schema-enum `definitions.controllerItem.if.type = "Custom"`: `"Custom"`
+- added schema-enum `definitions.controllerItem.linux.screencap = "ExtImage"`: `"ExtImage"`
+- added schema-enum `definitions.controllerItem.type = "Custom"`: `"Custom"`
+- added schema-property `definitions.controllerItem.custom`: `{"additionalProperties": false, "required": ["library"], "title": "自定义控制器配置", "type": "object"}`
+- added schema-property `definitions.controllerItem.custom.config`: `{"default": {}, "description": "创建控制器时作为 JSON 对象传给动态库，字段由项目定义", "title": "控制器初始化参数", "type": "object"}`
+- added schema-property `definitions.controllerItem.custom.library`: `{"description": "相对于入口 interface.json 所在目录的动态库文件路径，包含文件名和平台扩展名", "minLength": 1, "title": "控制器动态库", "type": "string"}`
+- added schema-property `definitions.controllerItem.if.type`: `{"const": "Custom"}`
+- added schema-property `definitions.controllerItem.linux.wlr_socket_path`: `{"description": "可选。Wayland socket 路径（如 /run/user/1000/wayland-0）。当 screencap 为 Wlr 或 ExtImage，或 input 为 Wlr 时必须提供", "title": "Wayland Socket 路径", "type": "string"}`
+- added schema-required `definitions.controllerItem.custom.library`: `"library"`
+- added schema-required `definitions.controllerItem.then.custom`: `"custom"`
+
+### [`tools/interface_config.schema.json`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/tools/interface_config.schema.json)
+
+- added schema-enum `controller.type = "Custom"`: `"Custom"`
+- added schema-property `linux.weston_socket_path`: `{"title": "Weston Wayland Socket 路径", "type": "string"}`
+
+### [`tools/pipeline.schema.json`](https://github.com/MaaXYZ/MaaFramework/blob/eef3b7d052259603924e8079a87985ef9e9efbec/tools/pipeline.schema.json)
+
+- added schema-branch `$defs.ActionV1.anyOf[#/$defs/BindTargetV1]`: `{"$ref": "#/$defs/BindTargetV1"}`
+- added schema-branch `$defs.ActionV2.action.anyOf[#/$defs/BindTargetV2]`: `{"$ref": "#/$defs/BindTargetV2"}`
+- added schema-branch `$defs.BindTargetV1.allOf[#/$defs/BindTarget]`: `{"$ref": "#/$defs/BindTarget"}`
+- added schema-branch `$defs.BindTargetV2.param.allOf[#/$defs/BindTarget]`: `{"$ref": "#/$defs/BindTarget"}`
+- added schema-branch `$defs.BindTargetV2.param.allOf[#/$defs/jsonComments]`: `{"$ref": "#/$defs/jsonComments"}`
+- added schema-branch `$defs.RecognitionPropertyFields.engine.anyOf[#/$defs/Ocr/properties/engine]`: `{"$ref": "#/$defs/Ocr/properties/engine"}`
+- added schema-default `$defs.BindTarget.bind_timeout`: `20000`
+- added schema-default `$defs.BindTarget.win32.method`: `"Window"`
+- added schema-default `$defs.Ocr.condition`: `""`
+- added schema-default `$defs.Ocr.engine`: `"Default"`
+- added schema-default `$defs.jsonPointMethod`: `"Gaussian"`
+- removed schema-default `$defs.jsonTargetList`: `[]`
+- added schema-definition `$defs.BindTarget`: `{"type": "object"}`
+- added schema-definition `$defs.BindTargetV1`: `{}`
+- added schema-definition `$defs.BindTargetV2`: `{}`
+- added schema-definition `$defs.jsonPointMethod`: `{"default": "Gaussian", "enum": ["Gaussian", "Uniform", "UniformInset", "Center"], "enumDescriptions": ["中心附近命中概率更高的高斯随机点。", "矩形内每个像素等概率。", "左右各留出四分之一宽度，上下各留出四分之一高度（向下取整），在剩余矩形内均匀取点。", "矩形中心像素。"], "t…`
+- modified schema-definition `$defs.jsonTargetList`: `{"minItems": 1, "type": "array"}` (was `{"default": [], "type": "array"}`)
+- added schema-enum `$defs.ActionEnum = "BindTarget"`: `"BindTarget"`
+- added schema-enum `$defs.BindTarget.win32.method = "Desktop"`: `"Desktop"`
+- added schema-enum `$defs.BindTarget.win32.method = "Window"`: `"Window"`
+- added schema-enum `$defs.BindTargetV1.action = "BindTarget"`: `"BindTarget"`
+- added schema-enum `$defs.BindTargetV2.type = "BindTarget"`: `"BindTarget"`
+- added schema-enum `$defs.Ocr.engine = "Default"`: `"Default"`
+- added schema-enum `$defs.Ocr.engine = "WeChatOCR"`: `"WeChatOCR"`
+- added schema-enum `$defs.Ocr.if.engine = "WeChatOCR"`: `"WeChatOCR"`
+- added schema-enum `$defs.Ocr.then.model = ""`: `""`
+- added schema-enum `$defs.Ocr.then.only_rec = false`: `false`
+- added schema-enum `$defs.jsonPointMethod = "Center"`: `"Center"`
+- added schema-enum `$defs.jsonPointMethod = "Gaussian"`: `"Gaussian"`
+- added schema-enum `$defs.jsonPointMethod = "Uniform"`: `"Uniform"`
+- added schema-enum `$defs.jsonPointMethod = "UniformInset"`: `"UniformInset"`
+- added schema-property `$defs.ActionPropertyFields.begin_method`: `{"$ref": "#/$defs/Swipe/properties/begin_method"}`
+- added schema-property `$defs.ActionPropertyFields.bind_timeout`: `{"$ref": "#/$defs/BindTarget/properties/bind_timeout"}`
+- added schema-property `$defs.ActionPropertyFields.end_method`: `{"$ref": "#/$defs/Swipe/properties/end_method"}`
+- added schema-property `$defs.ActionPropertyFields.target_method`: `{"$ref": "#/$defs/Click/properties/target_method"}`
+- added schema-property `$defs.ActionPropertyFields.win32`: `{"$ref": "#/$defs/BindTarget/properties/win32"}`
+- added schema-property `$defs.BindTarget.bind_timeout`: `{"$ref": "#/$defs/jsonNInt32", "default": 20000, "description": "等待目标出现的最长毫秒数。0 表示只查找一次。", "title": "Bind Timeout"}`
+- added schema-property `$defs.BindTarget.win32`: `{"$ref": "#/$defs/jsonComments", "title": "Win32 Target", "type": "object", "unevaluatedProperties": false}`
+- added schema-property `$defs.BindTarget.win32.class_regex`: `{"$ref": "#/$defs/jsonRegex", "description": "用于搜索窗口类名的正则表达式。", "title": "Window Class Regex"}`
+- added schema-property `$defs.BindTarget.win32.method`: `{"default": "Window", "description": "Window 按正则表达式查找窗口，Desktop 绑定整个桌面。", "enum": ["Window", "Desktop"], "title": "Win32 Target Method"}`
+- added schema-property `$defs.BindTarget.win32.window_regex`: `{"$ref": "#/$defs/jsonRegex", "description": "用于搜索窗口标题的正则表达式。", "title": "Window Title Regex"}`
+- added schema-property `$defs.BindTargetV1.action`: `{"const": "BindTarget"}`
+- added schema-property `$defs.BindTargetV2.param`: `{"unevaluatedProperties": false}`
+- added schema-property `$defs.BindTargetV2.type`: `{"const": "BindTarget"}`
+- added schema-property `$defs.Click.target_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认 Gaussian。", "title": "Target Method Property"}`
+- added schema-property `$defs.LongPress.target_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认 Gaussian。", "title": "Target Method Property"}`
+- added schema-property `$defs.Ocr.condition`: `` {"default": "", "description": "数值比较条件，如 $2 > 50 或 $1 == $2。$0 为整个正则匹配，$1、$2 等为捕获组。可选，空字符串表示不比较。", "examples": ["$2 > 50", "$1 == $2", "$0 >= -1.5"], "markdownDescription": "*string*\n\n数值比较条件，格式为 `数… ``
+- added schema-property `$defs.Ocr.engine`: `{"default": "Default", "description": "OCR 引擎。可选，默认 Default（PPOCR），推荐用于常规场景。WeChatOCR 在大多数场景下效果不如 PPOCR，仅供少数特殊场景按实际效果尝试。", "enum": ["Default", "WeChatOCR"], "markdownDescription": "*string*\n\nOCR 引擎…`
+- added schema-property `$defs.Ocr.if.engine`: `{"const": "WeChatOCR"}`
+- added schema-property `$defs.Ocr.then.model`: `{"const": ""}`
+- added schema-property `$defs.Ocr.then.only_rec`: `{"const": false}`
+- added schema-property `$defs.RecognitionPropertyFields.engine`: `{}`
+- added schema-property `$defs.Scroll.target_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认 Gaussian。", "title": "Target Method Property"}`
+- added schema-property `$defs.Swipe.begin_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在滑动起点矩形内取点的方法。默认 Gaussian。", "title": "Begin Method Property"}`
+- added schema-property `$defs.Swipe.end_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在滑动的所有途经点和终点矩形内使用同一种方法取点。默认 Gaussian。", "title": "End Method Property"}`
+- added schema-property `$defs.Touch.target_method`: `{"$ref": "#/$defs/jsonPointMethod", "description": "应用偏移后，在目标矩形内取点的方法。默认 Gaussian。", "title": "Target Method Property"}`
+- added schema-required `$defs.Ocr.if.engine`: `"engine"`
 
 ## [5.16.0](./5.16.0/index.md)
 
