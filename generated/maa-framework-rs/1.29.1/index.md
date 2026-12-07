@@ -27,6 +27,7 @@ Revision: `bf977ee31d081fde0cdfae4d3836ef436e9b7d7d`
 
 - [All versions](../index.md)
 - Previous release: [1.29.0](../1.29.0/index.md)
+- Next release: [2.0.0](../2.0.0/index.md)
 - [Prereleases](../prereleases.md)
 
 ## Sources

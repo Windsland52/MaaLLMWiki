@@ -1,0 +1,145 @@
+source_id: maa-framework-rs
+version: 2.0.0
+revision: e4d85be630ef5436234995b14acb4cd186918bac
+artifacts:
+- path: Cargo.toml
+  kind: package-manifest
+  blob: 4f20174d153c9ff1ccc3bbf7d3d21fb05607c090
+  title: Cargo.toml
+  summary: Package and dependency metadata for the Rust binding.
+- path: README.md
+  kind: documentation
+  blob: bf3b83d09663d3540f8240c546c6e5cd3a6a0d50
+  title: MaaFramework Rust Binding
+  summary: Rust bindings for MaaFramework, a next-generation automation framework
+    based on image recognition.
+- path: README_zh.md
+  kind: documentation
+  blob: f4fef3a15d540d16b030eeedfc7b8b79e492573f
+  title: MaaFramework Rust Binding
+  summary: MaaFramework 的 Rust 绑定，基于图像识别的新一代自动化框架。
+- path: maa-framework-sys/Cargo.toml
+  kind: package-manifest
+  blob: 32c541cbf3dde207e84c3aefbd35597245037d14
+  title: Cargo.toml
+  summary: Package and dependency metadata for the Rust binding.
+- path: maa-framework-sys/src/bindings/dynamic_bindings.rs
+  kind: binding-api
+  blob: 7f127565faad7ca4884d77dce602aa2d727b62e4
+  title: dynamic_bindings.rs
+  summary: Public Rust binding declarations for the dynamic_bindings module.
+- path: maa-framework-sys/src/bindings/shims.rs
+  kind: binding-api
+  blob: 99089011a1958527fd0e3092f3e39097410189a2
+  title: shims.rs
+  summary: Public Rust binding declarations for the shims module.
+- path: maa-framework-sys/src/bindings/static_bindings.rs
+  kind: binding-api
+  blob: 89875ba943248e40b8892298980a586ca07cccc3
+  title: static_bindings.rs
+  summary: Public Rust binding declarations for the static_bindings module.
+- path: maa-framework-sys/src/lib.rs
+  kind: binding-api
+  blob: 3b576d18e64b8f12ff131d04b8b9e79a52e10663
+  title: lib.rs
+  summary: Public Rust binding declarations for the lib module.
+- path: maa-framework/Cargo.toml
+  kind: package-manifest
+  blob: 45ff1af052d189adb4c13d5f5e4087f1591f7427
+  title: Cargo.toml
+  summary: Package and dependency metadata for the Rust binding.
+- path: maa-framework/src/agent_client.rs
+  kind: binding-api
+  blob: e85c316849b47940e12fc7622a72a7b24ae48381
+  title: agent_client.rs
+  summary: Public Rust binding declarations for the agent_client module.
+- path: maa-framework/src/agent_server.rs
+  kind: binding-api
+  blob: ac6ead7ec719348625a6458e71a200fa9dfb6c03
+  title: agent_server.rs
+  summary: Public Rust binding declarations for the agent_server module.
+- path: maa-framework/src/buffer.rs
+  kind: binding-api
+  blob: ebb43a70835166eaa12509b18a01fb4a7487d520
+  title: buffer.rs
+  summary: Public Rust binding declarations for the buffer module.
+- path: maa-framework/src/callback.rs
+  kind: binding-api
+  blob: dbfcd63938d12b4416a78fa3c22e3704f91ebe9b
+  title: callback.rs
+  summary: Public Rust binding declarations for the callback module.
+- path: maa-framework/src/common.rs
+  kind: binding-api
+  blob: 598515e61afc719da9eaf234784afee7826eef7f
+  title: common.rs
+  summary: Public Rust binding declarations for the common module.
+- path: maa-framework/src/context.rs
+  kind: binding-api
+  blob: dbece6aba1d73c5d0f2df830ca94c0ef65a34ab8
+  title: context.rs
+  summary: Public Rust binding declarations for the context module.
+- path: maa-framework/src/controller.rs
+  kind: binding-api
+  blob: 191ec8ade9fb3a10113dc19b77a76e0652386f89
+  title: controller.rs
+  summary: Public Rust binding declarations for the controller module.
+- path: maa-framework/src/custom.rs
+  kind: binding-api
+  blob: 3a0a1ac747326c771d1191b6bbea30277503413c
+  title: custom.rs
+  summary: Public Rust binding declarations for the custom module.
+- path: maa-framework/src/custom_controller.rs
+  kind: binding-api
+  blob: 52f2d3f67c6593ee6352bf9e997eccfeb420ad05
+  title: custom_controller.rs
+  summary: Public Rust binding declarations for the custom_controller module.
+- path: maa-framework/src/error.rs
+  kind: binding-api
+  blob: c705a4232f1a6844f970f7d8129b5b114d092f02
+  title: error.rs
+  summary: Public Rust binding declarations for the error module.
+- path: maa-framework/src/event_sink.rs
+  kind: binding-api
+  blob: 187bf27781bcafe24c0998f1e8dec92dc29203a0
+  title: event_sink.rs
+  summary: Public Rust binding declarations for the event_sink module.
+- path: maa-framework/src/job.rs
+  kind: binding-api
+  blob: aa32c4c2a1704fdf3c1e41a592c57a0f25379e6a
+  title: job.rs
+  summary: Public Rust binding declarations for the job module.
+- path: maa-framework/src/lib.rs
+  kind: binding-api
+  blob: d5e1838b91a8783aa915878d5e92c539d9954aae
+  title: lib.rs
+  summary: Public Rust binding declarations for the lib module.
+- path: maa-framework/src/notification.rs
+  kind: binding-api
+  blob: 9dfbc565bfff0f6ef21dab65ba9ac0de732348f9
+  title: notification.rs
+  summary: Public Rust binding declarations for the notification module.
+- path: maa-framework/src/pipeline.rs
+  kind: binding-api
+  blob: 3fafe53b8913fd131a9740a433e531105dbd1016
+  title: pipeline.rs
+  summary: Public Rust binding declarations for the pipeline module.
+- path: maa-framework/src/resource.rs
+  kind: binding-api
+  blob: b77c607b993f33f1f050420092ba3fb3007541ef
+  title: resource.rs
+  summary: Public Rust binding declarations for the resource module.
+- path: maa-framework/src/tasker.rs
+  kind: binding-api
+  blob: 35d49f0da343570d03a3a66d54debdef7c6205e8
+  title: tasker.rs
+  summary: Public Rust binding declarations for the tasker module.
+- path: maa-framework/src/toolkit.rs
+  kind: binding-api
+  blob: 46a2f36a7cf1d6b8b4ac8cfc9eb194722e2cdc1d
+  title: toolkit.rs
+  summary: Public Rust binding declarations for the toolkit module.
+- path: maa-framework/src/util.rs
+  kind: binding-api
+  blob: b572a1cd349e3d7cb21b04abc0b13b356ed1ceb5
+  title: util.rs
+  summary: Public Rust binding declarations for the util module.

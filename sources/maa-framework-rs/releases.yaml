@@ -156,4 +156,8 @@ releases:
   tag: v1.29.1
   commit: bf977ee31d081fde0cdfae4d3836ef436e9b7d7d
   released_at: '2026-11-14'
+- version: 2.0.0
+  tag: v2.0.0
+  commit: e4d85be630ef5436234995b14acb4cd186918bac
+  released_at: '2026-12-07'
 prereleases: []
