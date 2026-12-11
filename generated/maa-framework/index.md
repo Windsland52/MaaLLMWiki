@@ -7,7 +7,7 @@ Select a version before using framework facts or APIs.
 
 - Latest indexed release: [6.0.0](./6.0.0/index.md)
 - Indexed releases: 58
-- Registered prereleases: 83
+- Registered prereleases: 84
 
 ## Releases
 
