@@ -168,6 +168,10 @@ releases:
   tag: v4.0.0
   commit: c958c7bebd312c804c4e603325a4072bc854fa1f
   released_at: '2026-10-11'
+- version: 4.1.0
+  tag: v4.1.0
+  commit: b578f6cc2b8ca87256735c15e2408911c1a9a3b6
+  released_at: '2026-12-12'
 prereleases:
 - version: 3.6.0-beta.1
   tag: v3.6.0-beta.1

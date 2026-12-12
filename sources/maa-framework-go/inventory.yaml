@@ -1,31 +1,29 @@
 source_id: maa-framework-go
-version: 4.0.0
-revision: c958c7bebd312c804c4e603325a4072bc854fa1f
+version: 4.1.0
+revision: b578f6cc2b8ca87256735c15e2408911c1a9a3b6
 artifacts:
-- path: CHANGELOG.md
-  kind: documentation
-  blob: 8d56171ae307d8874c3afd1162132373778d3055
-  title: Changelog
-  summary: 本节记录 `v4.0.0-beta.19` → `v4.0.0` 的净变化。升级操作见 迁移指南。
 - path: README.md
   kind: documentation
-  blob: cf1d673559fe7eede3cdda15bfd4d0fa93344d6a
+  blob: 6e038180683a940957ad17471c49f76dc54a3626
   title: MaaFramework Go Binding
   summary: Go binding for MaaFramework, a cross-platform automation testing framework
-    based on image recognition.
+    based on image recognition. The binding is implemented in pure Go using purego,
+    so no Cgo is required on desktop platforms; Android builds are the exception —
+    see...
 - path: README_zh.md
   kind: documentation
-  blob: 768b0920a59b0296a77899ff9206d55130d4f4e1
+  blob: 82878846a7675acd4b13df54d7ff0acdf07a9bca
   title: MaaFramework Go 绑定
-  summary: MaaFramework 的 Go 语言绑定。MaaFramework 是一个基于图像识别的跨平台自动化测试框架。
+  summary: MaaFramework 的 Go 语言绑定。MaaFramework 是一个基于图像识别的跨平台自动化测试框架。本绑定基于 purego 实现，桌面平台无需
+    Cgo；Android 构建是例外，详见 Android 构建指南。
 - path: action.go
   kind: binding-api
-  blob: 7f0e6c027352662d7951201bb05bb5e3c3e48414
+  blob: 073785f8c37a343f2a0e20e47a5a909b2992bf7e
   title: action.go
   summary: Public Go binding declarations for the action module.
 - path: action_result.go
   kind: binding-api
-  blob: 92083861af80038176f5cd189e602524d16d005f
+  blob: b1d1a2d6051113cff43c8e5354aef3176ca77bc6
   title: action_result.go
   summary: Public Go binding declarations for the action_result module.
 - path: agent_client.go
@@ -60,12 +58,12 @@ artifacts:
   summary: Public Go binding declarations for the context_state module.
 - path: controller.go
   kind: binding-api
-  blob: 7649a3896608700bf159e569b41d8f20236dc0e0
+  blob: 5dd3dc70ef7133ec101857bde3404f4e9d3e4f1e
   title: controller.go
   summary: Public Go binding declarations for the controller module.
 - path: controller/adb/adb.go
   kind: binding-api
-  blob: 51058c1378977348691f4e88cdfee7f35a6630eb
+  blob: 35d560366480e2927c94d6c094f0d6c084cb4185
   title: adb.go
   summary: Public Go binding declarations for the adb module.
 - path: controller/gamepad/gamepad.go
@@ -73,9 +71,24 @@ artifacts:
   blob: bc665e85356c688cbe479b5ee8fc0a2834c4c738
   title: gamepad.go
   summary: Public Go binding declarations for the gamepad module.
+- path: controller/harmonyos/harmonyos.go
+  kind: binding-api
+  blob: aeb01933e4ef29d062b2b1d3d92202e928088611
+  title: harmonyos.go
+  summary: Public Go binding declarations for the harmonyos module.
+- path: controller/ios/ios.go
+  kind: binding-api
+  blob: 3d9d5ab1e7eb1d25bf88838e596c8858ab2cb35c
+  title: ios.go
+  summary: Public Go binding declarations for the ios module.
+- path: controller/linux/linux.go
+  kind: binding-api
+  blob: f669af6210e01970f036fda34d8dbbb6fc996476
+  title: linux.go
+  summary: Public Go binding declarations for the linux module.
 - path: controller/macos/macos.go
   kind: binding-api
-  blob: bfe16302587ca6fa533cf8a35aaa39a4c0441465
+  blob: 9b22ff45e7ce5e15ff67b4c77069a125eba621e1
   title: macos.go
   summary: Public Go binding declarations for the macos module.
 - path: controller/win32/win32.go
@@ -83,6 +96,21 @@ artifacts:
   blob: 014f8a572df0ef13a66794c1968be19997ca7695
   title: win32.go
   summary: Public Go binding declarations for the win32 module.
+- path: controller_hdc.go
+  kind: binding-api
+  blob: 45df888e02d74375b98946a195b099900b7f7bd0
+  title: controller_hdc.go
+  summary: Public Go binding declarations for the controller_hdc module.
+- path: controller_ios_device.go
+  kind: binding-api
+  blob: 004d091a0d51c79a74b00e131efd117409944929
+  title: controller_ios_device.go
+  summary: Public Go binding declarations for the controller_ios_device module.
+- path: controller_ipc.go
+  kind: binding-api
+  blob: fc82dc97eb10b7ecad00e9ebd0108cc13701e23d
+  title: controller_ipc.go
+  summary: Public Go binding declarations for the controller_ipc module.
 - path: custom_action.go
   kind: binding-api
   blob: 1b3dfab17a92460ab742399fbcc7647d4ad6f260
@@ -90,7 +118,7 @@ artifacts:
   summary: Public Go binding declarations for the custom_action module.
 - path: custom_controller.go
   kind: binding-api
-  blob: 911c322e87752a4577c7e50e4f0eea1f63f64f09
+  blob: f3810f4f67712bd54608f70e337af4b03195e7c0
   title: custom_controller.go
   summary: Public Go binding declarations for the custom_controller module.
 - path: custom_recognition.go
@@ -105,7 +133,7 @@ artifacts:
   summary: Public Go binding declarations for the doc module.
 - path: event.go
   kind: binding-api
-  blob: bcf1604f876b1d6d2e6eb23e34f500b4f82e988b
+  blob: 8a2773271d06d54fb9ff3725c8d65d36a498ce63
   title: event.go
   summary: Public Go binding declarations for the event module.
 - path: go.mod
@@ -120,7 +148,7 @@ artifacts:
   summary: Public Go binding declarations for the handle_state module.
 - path: job.go
   kind: binding-api
-  blob: 62d3ef83dd701ce09f54d17a5c0a5420005f8570
+  blob: 1131a1d101c0db2131c23085c9fc20eed9069b79
   title: job.go
   summary: Public Go binding declarations for the job module.
 - path: json_codec.go
@@ -130,7 +158,7 @@ artifacts:
   summary: Public Go binding declarations for the json_codec module.
 - path: maa.go
   kind: binding-api
-  blob: 7fb0adb209be578d9b0e40948f55abb2a0dac55b
+  blob: 3e7b7350f5fc135477b7de360d871ec00b69725a
   title: maa.go
   summary: Public Go binding declarations for the maa module.
 - path: millis.go
@@ -155,7 +183,7 @@ artifacts:
   summary: Public Go binding declarations for the raw_param module.
 - path: recognition.go
   kind: binding-api
-  blob: 189c17a1e6fc35e9a8ede7bcec82e0a8f61fca41
+  blob: a51b6c4a2d6faa6445f0f3d20ad856ca54137aba
   title: recognition.go
   summary: Public Go binding declarations for the recognition module.
 - path: recognition_result.go
@@ -170,12 +198,12 @@ artifacts:
   summary: Public Go binding declarations for the rect module.
 - path: resource.go
   kind: binding-api
-  blob: bb75ba3102fb903cc811d48427ca5bdf7feed51a
+  blob: 4555a219d71c8147400f3eb4f9c5c7cc25628b2e
   title: resource.go
   summary: Public Go binding declarations for the resource module.
 - path: status.go
   kind: binding-api
-  blob: 2043581e878892ccc0330cf47af42ee23a8d8ee5
+  blob: 8af8a2209637d05c1291a99a163926acb6c7bbd2
   title: status.go
   summary: Public Go binding declarations for the status module.
 - path: string_list.go
@@ -190,7 +218,7 @@ artifacts:
   summary: Public Go binding declarations for the target module.
 - path: tasker.go
   kind: binding-api
-  blob: 7f944c1d7dae38ed9d67a41fa849461257d94437
+  blob: 443a0909ba319913072925b6a492805f9d272356
   title: tasker.go
   summary: Public Go binding declarations for the tasker module.
 - path: toolkit.go
@@ -198,6 +226,16 @@ artifacts:
   blob: 6d7c0d49dec2aa04f986ecb6fab8481acfa641d2
   title: toolkit.go
   summary: Public Go binding declarations for the toolkit module.
+- path: toolkit_ios_device.go
+  kind: binding-api
+  blob: 79b13d59455153b5525f99ea0b4df6641d04a234
+  title: toolkit_ios_device.go
+  summary: Public Go binding declarations for the toolkit_ios_device module.
+- path: toolkit_win32_child_session.go
+  kind: binding-api
+  blob: dffe3e924ea62042b024a91ee3f79d2121fc461a
+  title: toolkit_win32_child_session.go
+  summary: Public Go binding declarations for the toolkit_win32_child_session module.
 - path: version.go
   kind: binding-api
   blob: 47d4b43ab15b91f7e4f3b92a0fe8f2099aaa374b

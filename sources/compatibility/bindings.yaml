@@ -408,6 +408,15 @@ bindings:
   - README.md
   note: The binding README release link points at MaaFramework v5.14.3; runtime compatibility
     has not been independently verified.
+- source_id: maa-framework-go
+  binding_version: 4.1.0
+  binding_revision: b578f6cc2b8ca87256735c15e2408911c1a9a3b6
+  framework_version: 6.1.0-beta.2
+  status: declared
+  evidence_paths:
+  - README.md
+  note: The binding README release link points at MaaFramework v6.1.0-beta.2; runtime
+    compatibility has not been independently verified.
 - source_id: maa-framework-rs
   binding_version: 0.2.1
   binding_revision: bc01af847b489f6cde96a500ee3d58c3a94a6977

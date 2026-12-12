@@ -11,7 +11,7 @@ repositories:
   url: https://github.com/MaaXYZ/maa-framework-go
   role: authoritative
   enabled: true
-  default_revision: c958c7bebd312c804c4e603325a4072bc854fa1f
+  default_revision: b578f6cc2b8ca87256735c15e2408911c1a9a3b6
   note: The default revision follows the latest indexed stable Go binding release.
 - id: maa-framework-rs
   name: MaaFramework Rust binding
