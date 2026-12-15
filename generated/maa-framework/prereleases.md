@@ -7,6 +7,7 @@ Pre-release tags recorded for traceability, pinned to their exact commits. Pre-r
 
 | Version | Date | Commit | Included in |
 | --- | --- | --- | --- |
+| 6.1.0-rc.1 | 2026-12-15 | [`166dad1d0678`](https://github.com/MaaXYZ/MaaFramework/commit/166dad1d067860fc83b380cba1b2bfc8e226ee56) | not merged |
 | 6.1.0-beta.2 | 2026-12-11 | [`82c22f422c9a`](https://github.com/MaaXYZ/MaaFramework/commit/82c22f422c9a6ce9039188e17d5cc3dfa37a3d92) | not merged |
 | 6.1.0-beta.1 | 2026-12-09 | [`e4206a539206`](https://github.com/MaaXYZ/MaaFramework/commit/e4206a539206b2cc8dc78808997752bcd714c641) | not merged |
 | 6.0.0-beta.4 | 2026-12-03 | [`0f3e71dbbcbe`](https://github.com/MaaXYZ/MaaFramework/commit/0f3e71dbbcbec66c7978cc7d191c147965193b4a) | [6.0.0](./6.0.0/index.md) |

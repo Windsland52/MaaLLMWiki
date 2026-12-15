@@ -653,3 +653,8 @@ prereleases:
   commit: 82c22f422c9a6ce9039188e17d5cc3dfa37a3d92
   released_at: '2026-12-11'
   included_in: null
+- version: 6.1.0-rc.1
+  tag: v6.1.0-rc.1
+  commit: 166dad1d067860fc83b380cba1b2bfc8e226ee56
+  released_at: '2026-12-15'
+  included_in: null
