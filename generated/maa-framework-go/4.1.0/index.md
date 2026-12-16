@@ -53,6 +53,7 @@ Revision: `b578f6cc2b8ca87256735c15e2408911c1a9a3b6`
 
 - [All versions](../index.md)
 - Previous release: [4.0.0](../4.0.0/index.md)
+- Next release: [4.2.0](../4.2.0/index.md)
 - [Prereleases](../prereleases.md)
 
 ## Sources

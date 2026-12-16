@@ -5,7 +5,8 @@ Binding versions are independent from MaaFramework versions. Select compatibilit
 
 ## Releases
 
-- [4.1.0](./4.1.0/index.md) `b578f6cc2b8ca87256735c15e2408911c1a9a3b6` (latest)
+- [4.2.0](./4.2.0/index.md) `9763d2fec1100f06d10fe2b99a1693436ae4d26b` (latest)
+- [4.1.0](./4.1.0/index.md) `b578f6cc2b8ca87256735c15e2408911c1a9a3b6`
 - [4.0.0](./4.0.0/index.md) `c958c7bebd312c804c4e603325a4072bc854fa1f`
 - [3.5.1](./3.5.1/index.md) `2a6d70566b51b1372e07d04c355114ac443b0065`
 - [3.5.0](./3.5.0/index.md) `12fa39e1bdd5cee550ffc9a8724c77b8f62f5fc1`
